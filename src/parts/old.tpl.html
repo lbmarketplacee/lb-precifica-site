@@ -763,7 +763,7 @@ $("formCadastro").onsubmit = async (e) => {
     if (!d.success) { $("avisoCadastro").textContent = d.error || "Confira os dados."; return; }
     window.lbPixel && lbPixel("CompleteRegistration", { content_name: "precifica_gratis", status: d.quente ? "quente" : "normal" });
     await abrirApp();
-    if (d.brinde) toast(`Pronto! A calculadora é sua grátis até 30/11 e você ganhou ${d.brinde} créditos de IA.`);
+    toast(d.brinde ? `Pronto! A calculadora é sua grátis até 12/12 e você ganhou ${d.brinde} créditos de IA.` : "Pronto! A calculadora é sua grátis até 12/12.");
   } catch {} finally { $("btnCadastro").disabled = false; }
 };
 
@@ -816,7 +816,7 @@ function montarTrava() {
   w.querySelector(".lock-card")?.remove();
   $("faixaGratis")?.remove();
   const fim = (iso) => iso ? new Date(iso).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }) : "";
-  if (perfil.acesso === "gratis") w.insertAdjacentHTML("beforebegin", `<div class="faixa-gratis" id="faixaGratis"><b>Calculadora grátis até 30/11.</b> Depois, R$ 19,99/mês com 30 créditos de IA inclusos.</div>`);
+  if (perfil.acesso === "gratis") w.insertAdjacentHTML("beforebegin", `<div class="faixa-gratis" id="faixaGratis"><b>Calculadora grátis até 12/12.</b> Depois, R$ 19,99/mês com 30 créditos de IA inclusos.</div>`);
   if (perfil.acesso === "mensal") w.insertAdjacentHTML("beforebegin", `<div class="faixa-gratis" id="faixaGratis">Plano mensal ativo até <b>${fim(perfil.acessoAte)}</b>.</div>`);
   if (!travado) return;
   const m = precos?.mensal || { valor: 19.99, creditos: 30 };
