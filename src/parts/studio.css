@@ -242,3 +242,7 @@ main.app{max-width:1180px;padding-top:4px}
 .faixa-gratis b{color:#7fe0a8}
 .aceite{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted);cursor:pointer;line-height:1.45}
 .aceite input{margin-top:3px;width:18px;height:18px;accent-color:var(--gold);flex:none}
+
+.arm{margin:0;font-size:12.5px;line-height:1.5;color:var(--ink2);border-left:2px solid var(--gold);padding-left:10px}
+.sub-r .nm{font-weight:400!important;color:var(--muted);padding-left:36px}
+.dims{margin-top:14px}.dims .c3{grid-template-columns:repeat(3,1fr);gap:8px}

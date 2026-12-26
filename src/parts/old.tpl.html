@@ -493,6 +493,7 @@ main.app{padding-top:28px;padding-bottom:64px}
                 <label class="f"><span>Imposto</span><div class="inp"><input id="cImp" type="number" inputmode="decimal" min="0" step="0.1" placeholder="0"><em class="suf">%</em></div></label>
                 <label class="f"><span>Peso com embalagem</span><div class="inp"><input id="cPeso" type="number" inputmode="decimal" min="0" step="0.05" value="0.5"><em class="suf">kg</em></div></label>
               </div>
+              <div class="f dims"><span>Tamanho da caixa <i>(opcional, muda o frete do Mercado Livre)</i></span><div class="row c3"><div class="inp"><input id="cC" type="number" inputmode="decimal" min="0" placeholder="Compr."><em class="suf">cm</em></div><div class="inp"><input id="cL" type="number" inputmode="decimal" min="0" placeholder="Larg."><em class="suf">cm</em></div><div class="inp"><input id="cA" type="number" inputmode="decimal" min="0" placeholder="Alt."><em class="suf">cm</em></div></div></div>
             </div>
             <div class="fs">
               <div class="fs-h"><b>2</b>Promoções e anúncios</div>
@@ -504,10 +505,12 @@ main.app{padding-top:28px;padding-bottom:64px}
             <div class="fs">
               <div class="fs-h"><b>3</b>Regras de cada marketplace</div>
               <div class="mpcfg">
-                <div class="r">{{L_SHOPEE_26}}<span class="nm">Shopee</span><div class="inp"><select id="rShopee"><option value="cnpj">Vendedor CNPJ</option><option value="cpf">Vendedor CPF</option></select></div></div>
+                <div class="r">{{L_SHOPEE_26}}<span class="nm">Shopee</span><div class="inp"><select id="rShopee"><option value="cnpj">CNPJ</option><option value="cpf">CPF</option><option value="cpf450">CPF, +450 pedidos</option></select></div></div>
                 <div class="r">{{L_ML_26}}<span class="nm">Mercado Livre</span><div class="inp"><select id="rMl"><option value="classico">Clássico</option><option value="premium">Premium</option></select></div></div>
-                <div class="r">{{L_TIKTOK_26}}<span class="nm">TikTok Shop</span><div class="inp"><select id="rTt"><option value="0">Sem frete grátis</option><option value="1">Frete grátis (+6%)</option></select></div></div>
-                <div class="r">{{L_SHEIN_26}}<span class="nm">Shein</span><div class="inp"><select id="rShein"><option value="16">Comissão 16%</option><option value="18">Comissão 18%</option><option value="20" selected>Comissão 20%</option></select></div></div>
+<div class="r sub-r"><span class="nm">Sua reputação no ML</span><div class="inp"><select id="rMlRep"><option value="verde">Verde ou loja nova</option><option value="amarela">Amarela</option><option value="vermelha">Laranja ou vermelha</option></select></div></div>
+                <div class="r">{{L_TIKTOK_26}}<span class="nm">TikTok Shop</span><div class="inp"><select id="rTt"><option value="0">Sem programa de frete</option><option value="1">Com frete (+6%)</option></select></div></div>
+                <div class="r">{{L_SHEIN_26}}<span class="nm">Shein</span><div class="inp"><select id="rShein"><option value="20">Roupa feminina 20%</option><option value="18">Outras 18%</option></select></div></div>
+<div class="r sub-r"><span class="nm">Frete da Shein por peça</span><div class="inp"><em>R$</em><input id="rSheinFrete" type="number" inputmode="decimal" min="0" step="0.5" value="4"></div></div>
               </div>
               <div class="sw" style="margin-top:10px"><label class="tog"><input type="checkbox" id="cArred" checked><span></span></label><label class="t" for="cArred">Terminar o preço em ,99</label></div>
               <div class="sw"><label class="tog"><input type="checkbox" id="cDeOn" checked><span></span></label><label class="t" for="cDeOn">Preço "de" (riscado)</label><div class="inp"><input id="cDe" type="number" value="30" step="5"><em class="suf">%</em></div></div>
@@ -520,7 +523,7 @@ main.app{padding-top:28px;padding-bottom:64px}
           <div class="res-bar"><b>Resultado</b><button class="btn sm" type="button" id="btnSalvarCalc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Salvar cálculo</button></div>
           <div class="best hidden" id="melhor"></div>
           <div class="res-grid" id="resultados"></div>
-          <p class="note">Taxas de dezembro de 2026. Shopee: comissão e taxa fixa por faixa de preço (CNPJ e CPF). Mercado Livre: comissão oficial da categoria e frete grátis obrigatório a partir de R$ 79 pelo peso. TikTok Shop: 10% + R$ 4 até R$ 49,99 e 6% + R$ 6 acima; frete grátis opcional de 6% (até R$ 50). Shein: 16% a 20% conforme a categoria, sem taxa fixa. Confira sempre no painel do seu marketplace.</p>
+          <p class="note">Taxas conferidas em 26/12/2026. Shopee: 20% + R$ 4,50 até R$ 79,99 e 14% + R$ 16, R$ 20 ou R$ 26 acima. Mercado Livre: comissão da categoria mais o frete do vendedor, pelo peso e pelo preço. TikTok Shop: 10% + R$ 4 abaixo de R$ 50 e 6% + R$ 6 a partir daí. Shein: 20% em roupa feminina e 18% no resto; o frete por peça é uma estimativa, troque pelo valor do seu painel.</p>
         </div>
       </div>
       </div>
@@ -669,10 +672,12 @@ main.app{padding-top:28px;padding-bottom:64px}
           <div class="fs">
             <div class="fs-h"><b>6</b>Regras de cada marketplace</div>
             <div class="mpcfg">
-              <div class="r">{{L_SHOPEE_26}}<span class="nm">Shopee</span><div class="inp"><select id="pShopee"><option value="cnpj">Vendedor CNPJ</option><option value="cpf">Vendedor CPF</option></select></div></div>
+              <div class="r">{{L_SHOPEE_26}}<span class="nm">Shopee</span><div class="inp"><select id="pShopee"><option value="cnpj">CNPJ</option><option value="cpf">CPF</option><option value="cpf450">CPF, +450 pedidos</option></select></div></div>
               <div class="r">{{L_ML_26}}<span class="nm">Mercado Livre</span><div class="inp"><select id="pMl"><option value="classico">Clássico</option><option value="premium">Premium</option></select></div></div>
-              <div class="r">{{L_TIKTOK_26}}<span class="nm">TikTok Shop</span><div class="inp"><select id="pTt"><option value="0">Sem frete grátis</option><option value="1">Frete grátis (+6%)</option></select></div></div>
-              <div class="r">{{L_SHEIN_26}}<span class="nm">Shein</span><div class="inp"><select id="pShein"><option value="16">Comissão 16%</option><option value="18">Comissão 18%</option><option value="20">Comissão 20%</option></select></div></div>
+<div class="r sub-r"><span class="nm">Sua reputação no ML</span><div class="inp"><select id="pMlRep"><option value="verde">Verde ou loja nova</option><option value="amarela">Amarela</option><option value="vermelha">Laranja ou vermelha</option></select></div></div>
+              <div class="r">{{L_TIKTOK_26}}<span class="nm">TikTok Shop</span><div class="inp"><select id="pTt"><option value="0">Sem programa de frete</option><option value="1">Com frete (+6%)</option></select></div></div>
+              <div class="r">{{L_SHEIN_26}}<span class="nm">Shein</span><div class="inp"><select id="pShein"><option value="20">Roupa feminina 20%</option><option value="18">Outras 18%</option></select></div></div>
+<div class="r sub-r"><span class="nm">Frete da Shein por peça</span><div class="inp"><em>R$</em><input id="pSheinFrete" type="number" inputmode="decimal" min="0" step="0.5" value="4"></div></div>
             </div>
             <div class="sw" style="margin-top:10px"><label class="tog"><input type="checkbox" id="pArred"><span></span></label><label class="t" for="pArred">Terminar o preço em ,99</label></div>
             <div class="sw"><label class="tog"><input type="checkbox" id="pDeOn"><span></span></label><label class="t" for="pDeOn">Preço "de" (riscado)</label><div class="inp"><input id="pDe" type="number" step="5"><em class="suf">%</em></div></div>
@@ -761,9 +766,9 @@ $("formCadastro").onsubmit = async (e) => {
   try {
     const { d } = await api("/api/cadastro", { method: "POST", body: JSON.stringify(corpo) });
     if (!d.success) { $("avisoCadastro").textContent = d.error || "Confira os dados."; return; }
-    window.lbPixel && lbPixel("CompleteRegistration", { content_name: "precifica_gratis", status: d.quente ? "quente" : "normal" });
+    window.lbPixel && lbPixel("CompleteRegistration", { content_name: "precifica", status: d.quente ? "quente" : "normal" });
     await abrirApp();
-    toast(d.brinde ? `Pronto! A calculadora é sua grátis até 12/12 e você ganhou ${d.brinde} créditos de IA.` : "Pronto! A calculadora é sua grátis até 12/12.");
+    toast("Cadastro pronto. Agora é só assinar pra liberar a calculadora.");
   } catch {} finally { $("btnCadastro").disabled = false; }
 };
 
@@ -816,14 +821,13 @@ function montarTrava() {
   w.querySelector(".lock-card")?.remove();
   $("faixaGratis")?.remove();
   const fim = (iso) => iso ? new Date(iso).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }) : "";
-  if (perfil.acesso === "gratis") w.insertAdjacentHTML("beforebegin", `<div class="faixa-gratis" id="faixaGratis"><b>Calculadora grátis até 12/12.</b> Depois, R$ 19,99/mês com 30 créditos de IA inclusos.</div>`);
   if (perfil.acesso === "mensal") w.insertAdjacentHTML("beforebegin", `<div class="faixa-gratis" id="faixaGratis">Plano mensal ativo até <b>${fim(perfil.acessoAte)}</b>.</div>`);
   if (!travado) return;
   const m = precos?.mensal || { valor: 19.99, creditos: 30 };
   const vencido = perfil.acesso === "vencido";
   w.insertAdjacentHTML("beforeend", `<div class="lock-card"><div class="card lock-box">
     <span class="pill" style="color:#7a5a17;background:var(--goldbg);border-color:#ecdcb4">Plano mensal</span>
-    <h2 style="font-size:24px;margin-top:14px">${vencido ? "Seu plano venceu" : "O período grátis acabou"}</h2>
+    <h2 style="font-size:24px;margin-top:14px">${vencido ? "Seu plano venceu" : "Assine pra usar a calculadora"}</h2>
     <div class="valor">${brl(m.valor)}<small style="font-size:16px;color:var(--muted)">/mês</small></div><div style="color:var(--muted);font-size:13px">sem fidelidade · renova quando você pagar</div>
     <ul><li>${CHECK}Shopee, Mercado Livre, TikTok Shop e Shein lado a lado</li><li>${CHECK}Taxas sempre atualizadas</li><li>${CHECK}${m.creditos} créditos de IA por mês</li></ul>
     <button class="btn gold lg" style="width:100%" id="btnComprarAcesso">${vencido ? "Renovar" : "Assinar"} por ${brl(m.valor)}</button>
@@ -869,41 +873,18 @@ async function esperarPagamento(id) {
 }
 
 // ---------- Calculadora (todas as taxas como desconto sobre o preço de venda) ----------
-const ML_FRETE = [[0.3,[6.46,7.49,8.86,14.82,17.22,19.74,22.14,25.14]],[0.5,[6.80,7.60,8.97,15.90,18.54,21.18,23.82,27.06]],[1,[6.91,7.71,9.09,16.62,19.38,22.14,24.90,28.38]],[1.5,[7.03,7.83,9.20,16.98,19.74,22.62,25.38,29.58]],[2,[7.14,7.94,9.31,17.34,20.22,23.10,25.98,29.58]],[3,[7.26,9.09,9.77,18.90,22.02,25.26,28.38,31.50]],[4,[7.37,9.31,10.23,20.46,23.82,27.18,30.66,34.02]],[5,[7.49,9.54,11.14,22.14,25.86,29.58,33.30,36.90]],[6,[7.60,9.77,11.37,30.54,34.26,39.18,42.90,47.70]],[7,[7.71,10.00,11.60,32.46,37.26,43.26,48.06,52.86]],[8,[7.83,10.23,11.83,34.62,40.38,46.14,51.90,57.66]],[9,[7.94,10.46,12.06,35.58,41.46,47.46,53.34,59.22]],[11,[8.06,10.91,12.51,49.50,57.66,65.94,74.10,82.38]],[13,[8.17,11.37,12.97,50.58,59.10,67.50,75.90,84.30]],[15,[8.29,11.60,13.20,54.06,62.94,71.94,80.94,89.94]],[17,[8.40,11.83,13.43,58.26,67.26,76.26,84.90,94.38]],[20,[8.51,12.06,13.66,65.70,76.62,87.54,98.46,109.38]],[999,[8.74,12.51,13.89,76.86,90.06,101.70,114.42,127.14]]];
-const faixaMl = (p) => p < 19 ? 0 : p < 49 ? 1 : p < 79 ? 2 : p < 100 ? 3 : p < 120 ? 4 : p < 150 ? 5 : p < 200 ? 6 : 7;
-const freteMl = (peso, p) => { if (p < 79) return 0; const row = ML_FRETE.find((r) => peso <= r[0]) || ML_FRETE[ML_FRETE.length - 1]; return row[1][faixaMl(p)]; }; // frete grátis obrigatório a partir de R$ 79
-const SHOPEE = { cnpj: [[79.99, 0.20, 4.5], [99.99, 0.14, 16], [199.99, 0.14, 20], [Infinity, 0.14, 26]], cpf: [[79.99, 0.20, 7.5], [99.99, 0.14, 19], [199.99, 0.14, 23], [Infinity, 0.14, 29]] };
+/*TAXAS*/
 let mlComissao = null, mlCategoria = null; // vem da API oficial do ML
 
 function regras() {
   const n = (id) => Number($(id).value) || 0, on = (id) => $(id).checked;
-  return { custo: n("cCusto"), emb: n("cEmb"), oper: n("cOper"), imp: n("cImp") / 100, peso: n("cPeso") || 0.5, de: on("cDeOn") ? n("cDe") / 100 : 0,
+  return { custo: n("cCusto"), emb: n("cEmb"), oper: n("cOper"), imp: n("cImp") / 100, peso: n("cPeso") || 0.5, dims: [n("cC"), n("cL"), n("cA")], de: on("cDeOn") ? n("cDe") / 100 : 0,
     extras: (on("oCupom") ? n("vCupom") : 0) + (on("oRel") ? n("vRel") : 0) + (on("oAds") ? n("vAds") : 0) + (on("oAfil") ? n("vAfil") : 0),
-    shopee: $("rShopee").value, ml: $("rMl").value, ttFrete: $("rTt").value === "1", shein: n("rShein") / 100, arred: on("cArred") };
+    shopee: $("rShopee").value, ml: $("rMl").value, mlRep: $("rMlRep").value, mlComissao, ttFrete: $("rTt").value === "1", shein: n("rShein") / 100, sheinFrete: n("rSheinFrete"), arred: on("cArred") };
 }
-// Quanto cada marketplace tira de um preço P (tudo subtraído do preço)
-function taxas(mp, P, R) {
-  let comissao = 0, fixa = 0, frete = 0;
-  if (mp === "shopee") { const f = SHOPEE[R.shopee].find((x) => P <= x[0]); comissao = P * f[1]; fixa = f[2]; }
-  if (mp === "ml") { comissao = P * ((mlComissao ?? (R.ml === "premium" ? 19 : 14)) / 100); frete = freteMl(R.peso, P); }
-  if (mp === "tiktok") { const ate50 = P < 50; comissao = P * (ate50 ? 0.10 : 0.06); fixa = ate50 ? 4 : 6; if (R.ttFrete) frete = Math.min(P * 0.06, 50); }
-  if (mp === "shein") comissao = P * R.shein;
-  const promo = P * R.extras / 100, imposto = P * R.imp;
-  const custos = R.custo + R.emb + R.oper;
-  const recebe = P - comissao - fixa - frete - promo - imposto;
-  return { P, comissao, fixa, frete, promo, imposto, custos, recebe, lucro: recebe - custos, margem: P > 0 ? (recebe - custos) / P : 0 };
-}
-// Menor preço que atinge o objetivo (as faixas fazem a conta "pular", por isso procura centavo a centavo até R$ 3 mil)
-function precoPara(mp, R, objetivo) {
-  const atinge = (P) => { const t = taxas(mp, P, R); return objetivo.tipo === "receber" ? t.recebe >= objetivo.v : objetivo.tipo === "rs" ? t.lucro >= objetivo.v : t.lucro >= objetivo.v * P; };
-  for (let c = 1; c <= 300000; c++) if (atinge(c / 100)) return c / 100;
-  let lo = 3000, hi = 1e6; if (!atinge(hi)) return null;
-  for (let i = 0; i < 60; i++) { const m = (lo + hi) / 2; atinge(m) ? hi = m : lo = m; }
-  return hi;
-}
-const ate99 = (p) => { const r = Math.floor(p) + 0.99; return r >= p ? r : r + 1; };
+const taxas = TAXAS.calcular, precoPara = TAXAS.precoPara, ate99 = TAXAS.ate99;
 const NOMES = { shopee: "Shopee", ml: "Mercado Livre", tiktok: "TikTok Shop", shein: "Shein" };
-const SUBT = (mp, R) => mp === "shopee" ? `Vendedor ${R.shopee.toUpperCase()}` : mp === "ml" ? (R.ml === "premium" ? "Anúncio Premium" : "Anúncio Clássico") : mp === "tiktok" ? (R.ttFrete ? "Com frete grátis" : "Sem frete grátis") : `Comissão ${Math.round(R.shein * 100)}%`;
+const SUBT = (mp, R) => mp === "shopee" ? `Vendedor ${R.shopee === "cnpj" ? "CNPJ" : "CPF"}` : mp === "ml" ? (R.ml === "premium" ? "Anúncio Premium" : "Anúncio Clássico") : mp === "tiktok" ? (R.ttFrete ? "Com frete grátis" : "Sem frete grátis") : `Comissão ${Math.round(R.shein * 100)}%`;
 const CORES = { taxa: "#9a9384", frete: "#5b7fbf", promo: "#e0a24a", imp: "#a074c4", custo: "#5d5a52", lucro: "#2f9e63" };
 let modo = "lucro";
 $("calcModo").onclick = (e) => { const b = e.target.closest("button"); if (!b) return; modo = b.dataset.m; [...$("calcModo").children].forEach((x) => x.classList.toggle("on", x === b));
@@ -939,18 +920,20 @@ function calcular() {
     const t = res[mp];
     const head = `<div class="res-h">${LOGO[mp](36)}<div><h3>${NOMES[mp]}</h3><small>${SUBT(mp, R)}</small></div>${melhor && melhor[0] === mp ? `<span class="badge">${modo === "preco" ? "Mais lucro" : "Melhor preço"}</span>` : ""}</div>`;
     if (!t) return `<div class="res">${head}<div class="res-b"><p class="empty">${modo === "preco" ? "Digite o preço de venda pra ver quanto sobra." : modo === "receber" ? "Digite quanto quer receber por venda." : "Preencha o custo do produto pra calcular o preço."}</p></div></div>`;
+    const arm = TAXAS.armadilha(mp, t.P, R);
     const de = R.de > 0 ? ate99(t.P * (1 + R.de)) : null;
     const pc = (v) => Math.max(0, v) / t.P * 100;
     const seg = [[CORES.taxa, t.comissao + t.fixa], [CORES.frete, t.frete], [CORES.promo, t.promo], [CORES.imp, t.imposto], [CORES.custo, Math.min(t.custos, Math.max(0, t.recebe))], [CORES.lucro, t.lucro]];
     const ln = (r, v, k = "") => v ? `<span class="k">${r}</span><span class="v neg">− ${brl(v)}</span>` : "";
-    const comRot = mp === "ml" && mlCategoria ? `Comissão ${mlComissao}%` : mp === "shopee" ? `Comissão ${t.P <= 79.99 ? 20 : 14}%` : mp === "tiktok" ? `Comissão ${t.P < 50 ? 10 : 6}%` : mp === "shein" ? `Comissão ${Math.round(R.shein * 100)}%` : `Comissão ${R.ml === "premium" ? 19 : 14}%`;
+    const comRot = `Comissão ${String(Math.round(t.pct * 1000) / 10).replace(".", ",")}%`;
     return `<div class="res ${melhor && melhor[0] === mp ? "top" : ""}">${head}<div class="res-b">
       <div class="price"><b class="num">${brl(t.P)}</b>${de ? `<s class="num">${brl(de)}</s>` : ""}</div>
       <div><div class="stack">${seg.map(([c, v]) => v > 0 ? `<i style="width:${pc(v)}%;background:${c}"></i>` : "").join("")}</div>
         <div class="legend" style="margin-top:8px"><span><i style="background:${CORES.taxa}"></i>Taxas</span>${t.frete ? `<span><i style="background:${CORES.frete}"></i>Frete</span>` : ""}${t.promo ? `<span><i style="background:${CORES.promo}"></i>Promoções</span>` : ""}${t.imposto ? `<span><i style="background:${CORES.imp}"></i>Imposto</span>` : ""}${t.custos ? `<span><i style="background:${CORES.custo}"></i>Custos</span>` : ""}<span><i style="background:${CORES.lucro}"></i>Lucro</span></div></div>
-      <div class="lines">${ln(comRot, t.comissao)}${ln("Taxa fixa", t.fixa)}${ln(mp === "tiktok" ? "Frete grátis" : "Frete grátis (ML)", t.frete)}${ln("Cupom, oferta, Ads e afiliados", t.promo)}${ln("Imposto", t.imposto)}
+      <div class="lines">${ln(comRot, t.comissao)}${ln("Taxa por item", t.fixa)}${ln(mp === "tiktok" ? "Programa de frete" : mp === "ml" ? `Frete do vendedor (${TAXAS.pesoCobrado(R.peso, R.dims).toLocaleString("pt-BR", { maximumFractionDigits: 2 })} kg)` : "Frete (estimado)", t.frete)}${ln("Cupom, oferta, Ads e afiliados", t.promo)}${ln("Imposto", t.imposto)}
         <span class="sub">Você recebe</span><span class="v sub">${brl(t.recebe)}</span>${ln("Produto, embalagem e operação", t.custos)}</div>
       <div class="profit ${t.lucro < 0 ? "neg" : ""}"><span>${t.lucro < 0 ? "Prejuízo" : "Lucro"} por venda</span><span><b class="num">${brl(t.lucro)}</b><em>${(t.margem * 100).toFixed(1)}%</em></span></div>
+      ${arm ? `<p class="arm">A <b>${brl(arm.P)}</b> você recebe <b>${brl(arm.ganho)} a mais</b>: esse preço passou de uma faixa de taxa.</p>` : ""}
     </div></div>`;
   }).join("");
 }
@@ -987,14 +970,14 @@ function aplicarPrefs() {
   setV("cMeta", p.meta); setV("cMetaTipo", p.metaTipo);
   setV("cEmb", p.emb || ""); setV("cOper", p.oper || ""); setV("cImp", p.imp || ""); setV("cPeso", p.peso);
   for (const [k, o, v] of PROMOS) { setV(o, p[k]?.on); setV(v, p[k]?.v); disparar(o); }
-  setV("rShopee", p.shopee); setV("rMl", p.ml); setV("rTt", p.ttFrete ? "1" : "0"); setV("rShein", String(p.shein));
+  setV("rShopee", p.shopee); setV("rMl", p.ml); setV("rMlRep", p.mlRep || "verde"); setV("rTt", p.ttFrete ? "1" : "0"); setV("rShein", String(p.shein === 16 ? 18 : p.shein)); setV("rSheinFrete", p.sheinFrete ?? 4);
   setV("cArred", p.arred); setV("cDeOn", p.deOn); setV("cDe", p.de); disparar("cArred"); disparar("cDeOn");
   calcular();
 }
 function pintarPills() {
   const R = regras(), n = (id) => Number($(id).value) || 0, on = (id) => $(id).checked, pc = (v) => `${String(v).replace(".", ",")}%`;
   const ps = [];
-  if (mpsAtivos().includes("shopee")) ps.push(`Shopee ${R.shopee.toUpperCase()}`);
+  if (mpsAtivos().includes("shopee")) ps.push(`Shopee ${R.shopee === "cnpj" ? "CNPJ" : "CPF"}`);
   if (mpsAtivos().includes("ml")) ps.push(`ML ${R.ml === "premium" ? "Premium" : "Clássico"}`);
   if (R.emb) ps.push(`Embalagem ${brl(R.emb)}`);
   if (R.oper) ps.push(`Operação ${brl(R.oper)}`);
@@ -1011,7 +994,7 @@ $("btnAjustes").onclick = () => abrirAjustes();
 function prefsDaCalc() {
   const n = (id) => Number($(id).value) || 0;
   const p = { ...(prefs || {}), modo, meta: n("cMeta"), metaTipo: $("cMetaTipo").value, emb: n("cEmb"), oper: n("cOper"), imp: n("cImp"), peso: n("cPeso") || 0.5,
-    shopee: $("rShopee").value, ml: $("rMl").value, ttFrete: $("rTt").value === "1", shein: n("rShein"), arred: $("cArred").checked, deOn: $("cDeOn").checked, de: n("cDe") };
+    shopee: $("rShopee").value, ml: $("rMl").value, mlRep: $("rMlRep").value, ttFrete: $("rTt").value === "1", shein: n("rShein"), sheinFrete: n("rSheinFrete"), arred: $("cArred").checked, deOn: $("cDeOn").checked, de: n("cDe") };
   for (const [k, o, v] of PROMOS) p[k] = { on: $(o).checked, v: n(v) };
   return p;
 }
@@ -1041,7 +1024,7 @@ function preencherLoja() {
   setV("pLoja", p.loja); setV("pMeta", p.meta ?? 20); setV("pMetaTipo", p.metaTipo || "pct");
   setV("pEmb", p.emb || ""); setV("pOper", p.oper || ""); setV("pImp", p.imp || ""); setV("pPeso", p.peso ?? 0.5);
   for (const [k] of PROMOS) { const K = k[0].toUpperCase() + k.slice(1); setV(`p${K}On`, p[k]?.on); setV(`p${K}`, p[k]?.v ?? { cupom: 3, rel: 5, ads: 10, afil: 5 }[k]); }
-  setV("pShopee", p.shopee || "cnpj"); setV("pMl", p.ml || "classico"); setV("pTt", p.ttFrete ? "1" : "0"); setV("pShein", String(p.shein || 20));
+  setV("pShopee", p.shopee || "cnpj"); setV("pMl", p.ml || "classico"); setV("pTt", p.ttFrete ? "1" : "0"); setV("pShein", String(p.shein === 16 ? 18 : p.shein || 20)); setV("pMlRep", p.mlRep || "verde"); setV("pSheinFrete", p.sheinFrete ?? 4);
   setV("pArred", p.arred !== false); setV("pDeOn", p.deOn !== false); setV("pDe", p.de ?? 30);
   $("avisoLoja").textContent = "";
   pintarLojaChips();
@@ -1056,7 +1039,7 @@ $("btnSalvarLoja").onclick = async () => {
   const n = (id) => Number($(id).value) || 0;
   const dados = { loja: $("pLoja").value, cor: pCor, vende: pVende, modo: pModo, meta: n("pMeta"), metaTipo: $("pMetaTipo").value,
     emb: n("pEmb"), oper: n("pOper"), imp: n("pImp"), peso: n("pPeso") || 0.5,
-    shopee: $("pShopee").value, ml: $("pMl").value, ttFrete: $("pTt").value === "1", shein: n("pShein"), arred: $("pArred").checked, deOn: $("pDeOn").checked, de: n("pDe") };
+    shopee: $("pShopee").value, ml: $("pMl").value, mlRep: $("pMlRep").value, ttFrete: $("pTt").value === "1", shein: n("pShein"), sheinFrete: n("pSheinFrete"), arred: $("pArred").checked, deOn: $("pDeOn").checked, de: n("pDe") };
   for (const [k] of PROMOS) { const K = k[0].toUpperCase() + k.slice(1); dados[k] = { on: $(`p${K}On`).checked, v: n(`p${K}`) }; }
   if (await gravarPrefs(dados, $("btnSalvarLoja"))) { toast("Padrão salvo. A calculadora já está usando."); irAba("calc"); }
 };
@@ -1069,7 +1052,8 @@ $("btnSalvarCalc").onclick = async () => {
   if (!validos.length) { toast("Preencha o cálculo antes de salvar."); return; }
   const n = (id) => Number($(id).value) || 0;
   const calculo = { nome, entradas: { produto: nome, modo, meta: n("cMeta"), metaTipo: $("cMetaTipo").value, receber: n("cReceber"), preco: n("cPreco"),
-    custo: n("cCusto"), emb: n("cEmb"), oper: n("cOper"), imp: n("cImp"), peso: n("cPeso") },
+    custo: n("cCusto"), emb: n("cEmb"), oper: n("cOper"), imp: n("cImp"), peso: n("cPeso"), dims: [n("cC"), n("cL"), n("cA")] },
+    regras: (({ extras, shopee, ml, mlRep, mlComissao, ttFrete, shein, sheinFrete }) => ({ extras, shopee, ml, mlRep, mlComissao, ttFrete, shein, sheinFrete }))(regras()),
     resultado: Object.fromEntries(validos.map(([m, t]) => [m, { P: t.P, lucro: t.lucro, recebe: t.recebe }])) };
   $("btnSalvarCalc").disabled = true;
   try { const { d } = await api("/api/minha-loja", { method: "POST", body: JSON.stringify({ acao: "salvar_calculo", calculo }) });
@@ -1101,7 +1085,7 @@ $("listaCalculos").onclick = async (e) => {
     const c = calculos.find((x) => x.id === ab.dataset.abrir); if (!c) return; const en = c.entradas || {};
     irAba("calc"); $("calcModo").querySelector(`[data-m="${en.modo || "lucro"}"]`)?.click();
     setV("cProduto", en.produto || c.nome); setV("cCusto", en.custo || ""); setV("cMeta", en.meta); setV("cMetaTipo", en.metaTipo || "pct");
-    setV("cReceber", en.receber || ""); setV("cPreco", en.preco || ""); setV("cEmb", en.emb || ""); setV("cOper", en.oper || ""); setV("cImp", en.imp || ""); setV("cPeso", en.peso || 0.5);
+    setV("cReceber", en.receber || ""); setV("cPreco", en.preco || ""); setV("cEmb", en.emb || ""); setV("cOper", en.oper || ""); setV("cImp", en.imp || ""); setV("cPeso", en.peso || 0.5); ["cC", "cL", "cA"].forEach((id, i) => setV(id, en.dims?.[i] || ""));
     buscarTaxaMl(); toast("Recalculado com as taxas de hoje.");
   }
   if (ap) {
