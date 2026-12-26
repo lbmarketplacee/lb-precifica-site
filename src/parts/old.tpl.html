@@ -437,49 +437,49 @@ main.app{padding-top:28px;padding-bottom:64px}
  <div class="studio">
   <aside class="side">
     <a class="marca"><img src="data:image/jpeg;base64,{{LOGO}}" alt=""><b>LB <span>Precifica</span></b></a>
-    <button class="side-loja" id="sideLoja" type="button"><span class="dotc"></span><span><small>Sua loja</small><b id="sideLojaNome">Configurar minha loja</b></span></button>
+    <button class="side-loja" id="sideLoja" type="button"><span class="dotc" id="sideIni">L</span><span><small>Sua loja</small><b id="sideLojaNome">Configurar minha loja</b></span></button>
     <nav class="tabs">
-      <small class="side-lbl">Preço</small>
-      <button class="tab on" data-aba="calc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h8M8 16h3"/></svg><span>Calculadora</span></button>
-      <button class="tab" data-aba="calculos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg><span>Meus cálculos</span></button>
+      <button class="tab on" data-aba="inicio"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Início</span></button>
+      <button class="tab" data-aba="calc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h8M8 16h3"/></svg><span>Calculadora</span></button>
+      <button class="tab" data-aba="calculos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg><span>Produtos</span></button>
       <small class="side-lbl">Criar</small>
       <button class="tab" data-aba="ia"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3 1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></svg><span>Anúncio com IA</span></button>
       <button class="tab" data-aba="raiox"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M3 12h18"/></svg><span>Raio-X</span></button>
       <small class="side-lbl">Conta</small>
-      <button class="tab" data-aba="loja"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l1.5-5h15L21 9M3 9h18M3 9v11h18V9M9 20v-6h6v6"/></svg><span>Minha loja</span></button>
-      <button class="tab" data-aba="creditos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4"/></svg><span>Créditos</span></button>
+      <button class="tab so-pc" data-aba="loja"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l1.5-5h15L21 9M3 9h18M3 9v11h18V9M9 20v-6h6v6"/></svg><span>Minha loja</span></button>
+      <button class="tab so-pc" data-aba="creditos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4"/></svg><span>Plano e créditos</span></button>
     </nav>
     <div class="side-cred"><small>Créditos de IA</small><b class="num" id="saldoSide">—</b><button class="btn gold sm" id="btnRecarregar" type="button">Recarregar</button></div>
   </aside>
   <div class="studio-main">
   <header class="app-top"><div class="wrap">
     <a class="marca mob"><img src="data:image/jpeg;base64,{{LOGO}}" alt=""><b>LB <span>Precifica</span></b></a>
+    <div class="busca" id="busca"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="buscaTxt" type="search" placeholder="Buscar produto" aria-label="Buscar produto salvo" autocomplete="off"><div class="achados hidden" id="achados"></div></div>
     <div class="user">
+      <button class="ic-b" id="btnTema" type="button" aria-label="Trocar entre claro e escuro"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button>
       <span class="creds" id="saldo" title="Seus créditos de IA">—</span>
       <div class="menu"><button class="btn ghost" id="btnMenu" style="padding:0" aria-label="Conta"><img class="avatar" id="avatar" alt=""></button>
-        <div class="menu-box hidden" id="menuBox"><div class="who"><b id="menuNome"></b><span id="menuEmail" style="color:var(--muted)"></span></div><button id="btnSair">Sair da conta</button></div></div>
+        <div class="menu-box hidden" id="menuBox"><div class="who"><b id="menuNome"></b><span id="menuEmail" style="color:var(--muted)"></span></div><button id="mLoja">Minha loja</button><button id="mPlano">Plano e créditos</button><button id="btnSair">Sair da conta</button></div></div>
     </div>
   </div></header>
 
   <main class="app wrap">
+    <!-- INÍCIO -->
+    <section id="abaInicio" class="hidden"><div class="page-h"><h1 id="iniTit">Início</h1><button class="btn gold" type="button" data-novo>Calcular produto</button></div><div id="iniCorpo"></div></section>
     <!-- CALCULADORA -->
-    <section id="abaCalc">
-      <div class="st-hero">
-        <span class="badge-top" id="calcSaud"><span class="dotc"></span>Calculadora da sua loja</span>
-        <h1>Qual o preço <span class="serif">certo</span>?</h1>
-        <p>Shopee, Mercado Livre, TikTok Shop e Shein lado a lado. As taxas saem do preço, do jeito que o marketplace cobra.</p>
-      </div>
+    <section id="abaCalc" class="hidden">
+      <div class="page-h"><h1>Calculadora</h1></div><span class="hidden" id="calcSaud"></span>
       <div id="calcWrap">
       <div class="calc">
         <div id="calcForm">
           <div class="prompt">
-            <div class="seg" id="calcModo"><button data-m="lucro" class="on">Quero lucrar</button><button data-m="receber">Quero receber</button><button data-m="preco">Já tenho o preço</button></div>
+            <div class="seg" id="calcModo"><button data-m="lucro" class="on">Quero lucrar</button><button data-m="receber">Quero receber</button><button data-m="preco">Tenho o preço</button></div>
             <div class="prompt-g">
-              <label class="f big" id="campoMeta"><span id="metaRot">Lucro desejado</span><div class="inp"><input id="cMeta" type="number" inputmode="decimal" min="0" step="0.5" value="20"><select id="cMetaTipo" style="width:142px;flex:none;border-left:1px solid var(--line)"><option value="pct">% da venda</option><option value="rs">R$ fixo</option></select></div></label>
+              <label class="f big" id="campoMeta"><span id="metaRot">Quanto você quer lucrar</span><div class="inp"><input id="cMeta" type="number" inputmode="decimal" min="0" step="0.5" value="20"><select id="cMetaTipo" style="width:142px;flex:none;border-left:1px solid var(--line)"><option value="pct">% da venda</option><option value="rs">R$ fixo</option></select></div></label>
               <label class="f big hidden" id="campoReceber"><span>Quero receber por venda</span><div class="inp"><em>R$</em><input id="cReceber" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0,00"></div></label>
               <label class="f big hidden" id="campoPreco"><span>Preço de venda</span><div class="inp"><em>R$</em><input id="cPreco" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0,00"></div></label>
               <label class="f big"><span>Custo do produto</span><div class="inp"><em>R$</em><input id="cCusto" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0,00"></div></label>
-              <label class="f big wide"><span>Nome do produto <i>(acha a taxa do Mercado Livre)</i></span><div class="inp"><input id="cProduto" placeholder="Ex.: vestido midi tule"></div><div class="cat-ml" id="notaMl"></div></label>
+              <label class="f big wide"><span>Nome do produto <i>(acha a comissão do Mercado Livre)</i></span><div class="inp"><input id="cProduto" placeholder="Ex.: vestido midi tule"></div><div class="cat-ml" id="notaMl"></div></label>
             </div>
             <div class="pills-row"><div class="pills" id="calcPills"></div><button class="btn ghost sm" type="button" id="btnAjustes">Ajustes<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg></button></div>
           </div>
@@ -520,9 +520,7 @@ main.app{padding-top:28px;padding-bottom:64px}
           </div>
         </div>
         <div class="res-area">
-          <div class="res-bar"><b>Resultado</b><button class="btn sm" type="button" id="btnSalvarCalc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Salvar cálculo</button></div>
-          <div class="best hidden" id="melhor"></div>
-          <div class="res-grid" id="resultados"></div>
+          <div class="q quadro-res"><div class="qr-h"><div><h2 id="melhor">Resultado</h2><p id="melhorSub">Preencha o custo pra ver o preço em cada marketplace.</p></div><button class="btn" type="button" id="btnSalvarCalc">Salvar produto</button></div><div id="resultados"></div></div>
           <p class="note">Taxas conferidas em 26/12/2026. Shopee: 20% + R$ 4,50 até R$ 79,99 e 14% + R$ 16, R$ 20 ou R$ 26 acima. Mercado Livre: comissão da categoria mais o frete do vendedor, pelo peso e pelo preço. TikTok Shop: 10% + R$ 4 abaixo de R$ 50 e 6% + R$ 6 a partir daí. Shein: 20% em roupa feminina e 18% no resto; o frete por peça é uma estimativa, troque pelo valor do seu painel.</p>
         </div>
       </div>
@@ -531,8 +529,8 @@ main.app{padding-top:28px;padding-bottom:64px}
 
     <!-- MEUS CÁLCULOS -->
     <section id="abaCalculos" class="hidden">
-      <div class="page-h"><div><h1>Meus <span class="serif">cálculos</span></h1><p>Os preços que você salvou. Abra pra recalcular com as taxas de hoje.</p></div></div>
-      <div class="calc-list" id="listaCalculos"></div>
+      <div class="page-h"><div><h1>Produtos</h1></div><button class="btn gold" type="button" data-novo>Calcular produto</button></div>
+      <div id="listaCalculos"></div>
     </section>
     <!-- IA -->
     <section id="abaIa" class="hidden">
@@ -572,7 +570,7 @@ main.app{padding-top:28px;padding-bottom:64px}
 
     <!-- CRÉDITOS -->
     <section id="abaCreditos" class="hidden">
-      <div class="page-h"><div><h1>Créditos de IA</h1><p>Recarregue quando precisar. Créditos não vencem.</p></div></div>
+      <div class="page-h"><div><h1>Plano e créditos</h1></div></div><div class="panel plano" id="planoBox"></div>
       <div class="panel bal"><div><div class="lbl">Seu saldo</div><div class="big num" id="saldoGrande">—</div></div>
         <div class="eq"><div><b>10 créditos</b>1 foto profissional</div><div><b>2 créditos</b>título + descrição</div></div></div>
       <div class="packs" id="pacotes"></div>
@@ -580,7 +578,7 @@ main.app{padding-top:28px;padding-bottom:64px}
     </section>
     <!-- RAIO-X -->
     <section id="abaRaiox" class="hidden">
-      <div class="page-h"><div><h1>Raio-<span class="serif">X</span> do anúncio</h1><p>Descubra o que está travando as vendas do seu anúncio. A IA olha as fotos de verdade e confere as regras de cada marketplace.</p></div></div>
+      <div class="page-h"><div><h1>Raio-X do anúncio</h1><p>Descubra o que está travando as vendas do seu anúncio. A IA olha as fotos de verdade e confere as regras de cada marketplace.</p></div></div>
       <div id="rxForm" class="rx-grid">
         <div class="panel">
           <div class="step"><div class="step-h"><b>1</b><div><h3>Onde está o anúncio?</h3><p>Cada marketplace tem regra própria de título e foto.</p></div></div>
@@ -615,7 +613,7 @@ main.app{padding-top:28px;padding-bottom:64px}
         <aside class="panel gen">
           <h3>O Raio-X confere</h3>
           <div class="rx-lista-p"><span>Capa</span><span>Fotos</span><span>Título</span><span>Descrição</span><span>Preço e oferta</span><span>Estoque</span><span>Prova social</span></div>
-          <button class="btn gold lg" style="width:100%;margin-top:14px" id="btnRx" type="button">Fazer Raio-X — 5 créditos</button>
+          <button class="btn gold lg" style="width:100%;margin-top:14px" id="btnRx" type="button">Fazer Raio-X por 5 créditos</button>
           <p class="erro" id="avisoRx"></p>
           <div class="rules">
             <div>{{CHECK}}Nota de 0 a 100 e o que mais mexe nas vendas</div>
@@ -631,7 +629,7 @@ main.app{padding-top:28px;padding-bottom:64px}
 
     <!-- MINHA LOJA -->
     <section id="abaLoja" class="hidden">
-      <div class="page-h"><div><h1>Minha <span class="serif">loja</span></h1><p>Preencha uma vez. Vira o padrão de todo cálculo, e você só digita o custo e o lucro.</p></div></div>
+      <div class="page-h"><div><h1>Minha loja</h1><p>Preencha uma vez. Vira o padrão de todo cálculo, e você só digita o custo e o lucro.</p></div></div>
       <div class="loja-grid">
         <div class="panel">
           <div class="fs">
@@ -648,7 +646,7 @@ main.app{padding-top:28px;padding-bottom:64px}
           </div>
           <div class="fs">
             <div class="fs-h"><b>3</b>Objetivo de sempre</div>
-            <div class="seg" id="pModo"><button type="button" data-m="lucro" class="on">Quero lucrar</button><button type="button" data-m="receber">Quero receber</button><button type="button" data-m="preco">Já tenho o preço</button></div>
+            <div class="seg" id="pModo"><button type="button" data-m="lucro" class="on">Quero lucrar</button><button type="button" data-m="receber">Quero receber</button><button type="button" data-m="preco">Tenho o preço</button></div>
             <label class="f" id="pMetaCampo"><span>Lucro desejado</span><div class="inp"><input id="pMeta" type="number" inputmode="decimal" min="0" step="0.5"><select id="pMetaTipo" style="width:142px;flex:none;border-left:1px solid var(--line)"><option value="pct">% da venda</option><option value="rs">R$ fixo</option></select></div></label>
           </div>
           <div class="fs">
@@ -775,7 +773,7 @@ $("formCadastro").onsubmit = async (e) => {
 // ---------- App ----------
 function pintarSaldo() {
   const t = perfil.iaIlimitada ? "IA ilimitada" : `${perfil.creditos ?? 0} créditos`;
-  $("saldo").innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m12 3 1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></svg>${t}`;
+  $("saldo").innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 10h6M9 14h6"/></svg>${perfil.iaIlimitada ? "IA ilimitada" : `${perfil.creditos ?? 0}<span class="rot">&nbsp;créditos</span>`}`;
   $("saldoGrande").textContent = perfil.iaIlimitada ? "Ilimitado" : String(perfil.creditos ?? 0);
   $("saldoSide").textContent = perfil.iaIlimitada ? "Ilimitado" : String(perfil.creditos ?? 0);
 }
@@ -795,15 +793,18 @@ async function carregarPerfil() {
 async function abrirApp() {
   mostrar("telaApp");
   try { await carregarPerfil(); } catch (e) { if (e.message !== "sessao") toast("Não deu pra carregar sua conta. Tente de novo em instantes."); return; }
+  irAba(perfil.calculadora ? "inicio" : "calc");
   await rxRetornoMl();
   const pago = new URLSearchParams(location.search).get("paid");
   if (pago) { history.replaceState(null, "", location.pathname); esperarPagamento(pago); }
   calcular();
 }
 function irAba(aba) {
+  if (perfil && !perfil.calculadora && (aba === "inicio" || aba === "calculos")) aba = "calc"; // sem plano: só a tela de assinatura
   document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("on", x.dataset.aba === aba));
-  for (const [a, sec] of [["calc", "abaCalc"], ["calculos", "abaCalculos"], ["ia", "abaIa"], ["raiox", "abaRaiox"], ["loja", "abaLoja"], ["creditos", "abaCreditos"]]) $(sec).classList.toggle("hidden", a !== aba);
-  if (aba === "calculos") carregarCalculos();
+  for (const [a, sec] of [["inicio", "abaInicio"], ["calc", "abaCalc"], ["calculos", "abaCalculos"], ["ia", "abaIa"], ["raiox", "abaRaiox"], ["loja", "abaLoja"], ["creditos", "abaCreditos"]]) $(sec).classList.toggle("hidden", a !== aba);
+  if (aba === "calculos" || aba === "inicio") carregarCalculos();
+  if (aba === "creditos") pintarPlano();
   if (aba === "loja") preencherLoja();
   if (aba === "raiox") { rxPintarHist(); rxMlStatus(); }
   window.scrollTo(0, 0);
@@ -836,13 +837,13 @@ function montarTrava() {
   $("btnComprarAcesso").onclick = () => comprar("mensal", "", $("avisoAcesso"), $("btnComprarAcesso"));
 }
 function montarPacotes() {
-  const lista = [["c100", ""], ["c300", "Mais escolhido"], ["c700", "Melhor preço"]];
+  const lista = [["c100", ""], ["c300", "Recomendado"], ["c700", "Melhor preço"]];
   $("pacotes").innerHTML = lista.map(([k, tag]) => { const p = precos?.[k]; if (!p) return "";
-    return `<div class="panel pack ${tag === "Mais escolhido" ? "pop" : ""}">${tag ? `<span class="tag">${tag}</span>` : ""}
+    return `<div class="panel pack ${tag === "Recomendado" ? "pop" : ""}">${tag ? `<span class="tag">${tag}</span>` : ""}
       <div class="q num">${p.creditos}</div><div class="ql">créditos</div>
       <div class="eqv">${Math.floor(p.creditos / 10)} fotos ou ${Math.floor(p.creditos / 2)} textos</div>
       <div class="pr">${brl(p.valor)}</div>
-      <button class="btn ${tag === "Mais escolhido" ? "gold" : "prim"}" data-pacote="${k}">Comprar</button>
+      <button class="btn ${tag === "Recomendado" ? "gold" : "prim"}" data-pacote="${k}">Comprar</button>
       <div class="unit">${brl(p.valor / (p.creditos / 10))} por foto</div></div>`; }).join("");
 }
 function mascaraDoc(e) { const d = e.target.value.replace(/\D/g, "").slice(0, 14);
@@ -907,34 +908,25 @@ function calcular() {
   ultimoRes = res;
   const validos = Object.entries(res).filter(([, t]) => t);
   const melhor = !validos.length ? null : modo === "preco" ? validos.sort((a, b) => b[1].lucro - a[1].lucro)[0] : validos.sort((a, b) => a[1].P - b[1].P)[0];
-  const mb = $("melhor");
-  if (melhor) {
-    const [mp, t] = melhor;
-    mb.innerHTML = `<div><div class="lbl">${modo === "preco" ? "Mais lucro" : "Menor preço"}</div><div class="mpn">${LOGO[mp](28)}${NOMES[mp]}</div></div><div class="sep"></div>
-      <div><div class="lbl">Preço</div><div class="val num">${brl(t.P)}</div></div><div class="sep"></div>
-      <div><div class="lbl">Lucro por venda</div><div class="val num" style="color:${t.lucro < 0 ? "#ff8a75" : "#7fe0a8"}">${brl(t.lucro)}</div></div>`;
-    mb.classList.remove("hidden");
-  } else mb.classList.add("hidden");
-  $("resultados").dataset.n = mpsAtivos().length;
+  $("melhor").textContent = melhor ? (modo === "preco" ? `${NOMES[melhor[0]]} deixa mais lucro: ${brl(melhor[1].lucro)} por venda` : `${NOMES[melhor[0]]} tem o menor preço: ${brl(melhor[1].P)}`) : "Resultado";
+  $("melhorSub").textContent = melhor ? "Clique numa linha pra ver taxa por taxa." : modo === "preco" ? "Digite o preço de venda pra ver quanto sobra." : modo === "receber" ? "Digite quanto você quer receber por venda." : "Preencha o custo pra ver o preço em cada marketplace.";
+  const abertos = [...$("resultados").querySelectorAll("details[open]")].map((d) => d.dataset.mp);
   $("resultados").innerHTML = mpsAtivos().map((mp) => {
-    const t = res[mp];
-    const head = `<div class="res-h">${LOGO[mp](36)}<div><h3>${NOMES[mp]}</h3><small>${SUBT(mp, R)}</small></div>${melhor && melhor[0] === mp ? `<span class="badge">${modo === "preco" ? "Mais lucro" : "Melhor preço"}</span>` : ""}</div>`;
-    if (!t) return `<div class="res">${head}<div class="res-b"><p class="empty">${modo === "preco" ? "Digite o preço de venda pra ver quanto sobra." : modo === "receber" ? "Digite quanto quer receber por venda." : "Preencha o custo do produto pra calcular o preço."}</p></div></div>`;
-    const arm = TAXAS.armadilha(mp, t.P, R);
-    const de = R.de > 0 ? ate99(t.P * (1 + R.de)) : null;
-    const pc = (v) => Math.max(0, v) / t.P * 100;
-    const seg = [[CORES.taxa, t.comissao + t.fixa], [CORES.frete, t.frete], [CORES.promo, t.promo], [CORES.imp, t.imposto], [CORES.custo, Math.min(t.custos, Math.max(0, t.recebe))], [CORES.lucro, t.lucro]];
-    const ln = (r, v, k = "") => v ? `<span class="k">${r}</span><span class="v neg">− ${brl(v)}</span>` : "";
-    const comRot = `Comissão ${String(Math.round(t.pct * 1000) / 10).replace(".", ",")}%`;
-    return `<div class="res ${melhor && melhor[0] === mp ? "top" : ""}">${head}<div class="res-b">
-      <div class="price"><b class="num">${brl(t.P)}</b>${de ? `<s class="num">${brl(de)}</s>` : ""}</div>
-      <div><div class="stack">${seg.map(([c, v]) => v > 0 ? `<i style="width:${pc(v)}%;background:${c}"></i>` : "").join("")}</div>
-        <div class="legend" style="margin-top:8px"><span><i style="background:${CORES.taxa}"></i>Taxas</span>${t.frete ? `<span><i style="background:${CORES.frete}"></i>Frete</span>` : ""}${t.promo ? `<span><i style="background:${CORES.promo}"></i>Promoções</span>` : ""}${t.imposto ? `<span><i style="background:${CORES.imp}"></i>Imposto</span>` : ""}${t.custos ? `<span><i style="background:${CORES.custo}"></i>Custos</span>` : ""}<span><i style="background:${CORES.lucro}"></i>Lucro</span></div></div>
-      <div class="lines">${ln(comRot, t.comissao)}${ln("Taxa por item", t.fixa)}${ln(mp === "tiktok" ? "Programa de frete" : mp === "ml" ? `Frete do vendedor (${TAXAS.pesoCobrado(R.peso, R.dims).toLocaleString("pt-BR", { maximumFractionDigits: 2 })} kg)` : "Frete (estimado)", t.frete)}${ln("Cupom, oferta, Ads e afiliados", t.promo)}${ln("Imposto", t.imposto)}
-        <span class="sub">Você recebe</span><span class="v sub">${brl(t.recebe)}</span>${ln("Produto, embalagem e operação", t.custos)}</div>
-      <div class="profit ${t.lucro < 0 ? "neg" : ""}"><span>${t.lucro < 0 ? "Prejuízo" : "Lucro"} por venda</span><span><b class="num">${brl(t.lucro)}</b><em>${(t.margem * 100).toFixed(1)}%</em></span></div>
-      ${arm ? `<p class="arm">A <b>${brl(arm.P)}</b> você recebe <b>${brl(arm.ganho)} a mais</b>: esse preço passou de uma faixa de taxa.</p>` : ""}
-    </div></div>`;
+    const t = res[mp], eMelhor = melhor && melhor[0] === mp;
+    const quem = `<span class="quem">${LOGO[mp](36)}<span><b>${NOMES[mp]}</b><small class="${eMelhor ? "mel" : ""}">${eMelhor ? (modo === "preco" ? "Mais lucro" : "Menor preço") : SUBT(mp, R)}</small></span></span>`;
+    if (!t) return `<details class="lr" data-mp="${mp}"><summary>${quem}<span class="vaz">—</span></summary></details>`;
+    const arm = TAXAS.armadilha(mp, t.P, R), de = R.de > 0 ? ate99(t.P * (1 + R.de)) : null;
+    const partes = [["taxa", t.comissao + t.fixa], ["frete", t.frete], ["promo", t.promo], ["imp", t.imposto], ["custo", Math.min(t.custos, Math.max(0, t.recebe))], ["lucro", t.lucro]];
+    const ln = (c, r, v) => v > 0.004 ? `<i style="background:var(--c-${c})"></i><span class="k">${r}</span><span class="v">− ${brl(v)}</span>` : "";
+    const kg = TAXAS.pesoCobrado(R.peso, R.dims).toLocaleString("pt-BR", { maximumFractionDigits: 2 });
+    return `<details class="lr" data-mp="${mp}" ${abertos.includes(mp) ? "open" : ""}><summary>${quem}
+      <span class="pr"><b class="num">${brl(t.P)}</b>${de ? `<s class="num">${brl(de)}</s>` : ""}</span>
+      <span class="stack" aria-hidden="true">${partes.map(([c, v]) => v > 0 ? `<i style="width:${v / t.P * 100}%;background:var(--c-${c})"></i>` : "").join("")}</span>
+      <span class="lu ${t.lucro < 0 ? "neg" : ""}"><b class="num">${brl(t.lucro)}</b><small>${t.lucro < 0 ? "prejuízo" : "lucro"} · ${(t.margem * 100).toFixed(1).replace(".", ",")}%</small></span>
+      <svg class="seta" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="det"><div class="lines num">${ln("taxa", `Comissão ${String(Math.round(t.pct * 1000) / 10).replace(".", ",")}%`, t.comissao)}${ln("taxa", "Taxa por item", t.fixa)}${ln("frete", mp === "tiktok" ? "Programa de frete" : mp === "ml" ? `Frete do vendedor, ${kg} kg` : "Frete estimado", t.frete)}${ln("promo", "Cupom, oferta, Ads e afiliados", t.promo)}${ln("imp", "Imposto", t.imposto)}
+        <span class="sub"></span><span class="sub">Você recebe</span><span class="v sub">${brl(t.recebe)}</span>${ln("custo", "Produto, embalagem e operação", t.custos)}</div>
+        ${arm ? `<p class="arm">A <b>${brl(arm.P)}</b> você recebe <b>${brl(arm.ganho)} a mais</b>. Esse preço passou de uma faixa de taxa.</p>` : ""}</div></details>`;
   }).join("");
 }
 document.querySelectorAll("#calcForm input, #calcForm select").forEach((el) => { el.addEventListener("input", calcular); el.addEventListener("change", calcular); });
@@ -964,7 +956,7 @@ function aplicarCor(c) { document.body.dataset.cor = CORES_TEMA[c] ? c : "dourad
 function aplicarPrefs() {
   const p = prefs; if (!p) return;
   aplicarCor(p.cor);
-  $("sideLojaNome").textContent = p.loja || "Configurar minha loja";
+  $("sideLojaNome").textContent = p.loja || "Configurar minha loja"; $("sideIni").textContent = (p.loja || "L")[0].toUpperCase();
   $("calcSaud").innerHTML = `<span class="dotc"></span>${p.loja ? `Calculadora da <b>${esc(p.loja)}</b>` : "Calculadora da sua loja"}`;
   $("calcModo").querySelector(`[data-m="${p.modo}"]`)?.click();
   setV("cMeta", p.meta); setV("cMetaTipo", p.metaTipo);
@@ -1057,40 +1049,18 @@ $("btnSalvarCalc").onclick = async () => {
     resultado: Object.fromEntries(validos.map(([m, t]) => [m, { P: t.P, lucro: t.lucro, recebe: t.recebe }])) };
   $("btnSalvarCalc").disabled = true;
   try { const { d } = await api("/api/minha-loja", { method: "POST", body: JSON.stringify({ acao: "salvar_calculo", calculo }) });
-    if (!d.success) throw new Error(d.error); calculos = d.calculos; toast(`“${nome}” salvo em Meus cálculos.`); }
+    if (!d.success) throw new Error(d.error); calculos = d.calculos; toast(`“${nome}” salvo em Produtos.`); }
   catch (e) { if (e.message !== "sessao") toast("Não deu pra salvar agora. Tente de novo."); }
   finally { $("btnSalvarCalc").disabled = false; }
 };
-async function carregarCalculos() {
-  if (!calculos) $("listaCalculos").innerHTML = `<div class="loading"><span class="spin"></span>Carregando…</div>`;
-  try { const { d } = await api("/api/minha-loja"); if (d.success) calculos = d.calculos || []; } catch {}
-  pintarCalculos();
-}
-function pintarCalculos() {
-  const l = calculos || [];
-  if (!l.length) { $("listaCalculos").innerHTML = `<div class="panel vazio"><h3>Nenhum cálculo salvo ainda</h3><p>Na calculadora, dê um nome ao produto e clique em <b>Salvar cálculo</b>.</p><button class="btn gold" type="button" data-ir="calc">Ir pra calculadora</button></div>`; return; }
-  $("listaCalculos").innerHTML = l.map((c) => {
-    const e = c.entradas || {}, quando = c.em ? new Date(c.em).toLocaleDateString("pt-BR") : "";
-    const obj = e.modo === "receber" ? `Receber ${brl(e.receber)}` : e.modo === "preco" ? `Preço ${brl(e.preco)}` : e.metaTipo === "rs" ? `Lucro ${brl(e.meta)}` : `Lucro ${e.meta}%`;
-    return `<div class="panel cl"><div class="cl-h"><div><h3>${esc(c.nome)}</h3><small>${quando} · custo ${brl(e.custo)} · ${obj}</small></div>
-      <div class="cl-a"><button class="btn sm gold" type="button" data-abrir="${esc(c.id)}">Abrir</button><button class="btn sm ghost" type="button" data-apagar="${esc(c.id)}" aria-label="Apagar">Apagar</button></div></div>
-      <div class="cl-mps">${MP4.filter((m) => c.resultado?.[m]).map((m) => { const r = c.resultado[m];
-        return `<div class="cl-mp">${LOGO[m](26)}<div><b class="num">${brl(r.P)}</b><small class="${r.lucro < 0 ? "neg" : "pos"}">${r.lucro < 0 ? "prejuízo" : "lucro"} ${brl(r.lucro)}</small></div></div>`; }).join("")}</div></div>`;
-  }).join("");
-}
-$("listaCalculos").onclick = async (e) => {
-  if (e.target.closest("[data-ir]")) return irAba("calc");
-  const ab = e.target.closest("[data-abrir]"), ap = e.target.closest("[data-apagar]");
-  if (ab) {
-    const c = calculos.find((x) => x.id === ab.dataset.abrir); if (!c) return; const en = c.entradas || {};
-    irAba("calc"); $("calcModo").querySelector(`[data-m="${en.modo || "lucro"}"]`)?.click();
-    setV("cProduto", en.produto || c.nome); setV("cCusto", en.custo || ""); setV("cMeta", en.meta); setV("cMetaTipo", en.metaTipo || "pct");
-    setV("cReceber", en.receber || ""); setV("cPreco", en.preco || ""); setV("cEmb", en.emb || ""); setV("cOper", en.oper || ""); setV("cImp", en.imp || ""); setV("cPeso", en.peso || 0.5); ["cC", "cL", "cA"].forEach((id, i) => setV(id, en.dims?.[i] || ""));
-    buscarTaxaMl(); toast("Recalculado com as taxas de hoje.");
-  }
+/*INICIO*/
+$("listaCalculos").onclick = $("iniCorpo").onclick = async (e) => {
+  const ap = e.target.closest("[data-apagar]"), ab = !ap && e.target.closest("[data-abrir]");
+  if (ab) return abrirProduto(ab.dataset.abrir);
   if (ap) {
+    if (ap.dataset.certeza !== "1") { ap.dataset.certeza = "1"; ap.textContent = "Apagar?"; setTimeout(() => { if (ap.isConnected) { ap.dataset.certeza = ""; ap.innerHTML = LIXO; } }, 3500); return; }
     ap.disabled = true;
-    try { const { d } = await api("/api/minha-loja", { method: "POST", body: JSON.stringify({ acao: "apagar_calculo", id: ap.dataset.apagar }) }); if (d.success) { calculos = d.calculos; pintarCalculos(); } }
+    try { const { d } = await api("/api/minha-loja", { method: "POST", body: JSON.stringify({ acao: "apagar_calculo", id: ap.dataset.apagar }) }); if (d.success) { calculos = d.calculos; pintarCalculos(); pintarInicio(); } }
     catch (er) { ap.disabled = false; }
   }
 };

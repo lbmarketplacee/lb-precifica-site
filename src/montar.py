@@ -26,15 +26,16 @@ rep=[
  (".lock .blur{filter:blur(5px);pointer-events:none;user-select:none;opacity:.6}",".lock .blur{filter:blur(6px);pointer-events:none;user-select:none;opacity:.45}"),
  (".chip.on{border-color:var(--gold);background:var(--goldbg);box-shadow:0 0 0 1px var(--gold) inset}",".chip.on{border-color:var(--gold);background:var(--goldbg);color:var(--gold2);box-shadow:0 0 0 1px var(--gold) inset}"),
  ('CORES = { taxa: "#9a9384", frete: "#5b7fbf", promo: "#e0a24a", imp: "#a074c4", custo: "#5d5a52", lucro: "#2f9e63" }','CORES = { taxa: "#8d8576", frete: "#5b8fd6", promo: "#e8a948", imp: "#b48ae0", custo: "#4d4840", lucro: "#3fbf7a" }'),
- ('style="color:${t.lucro < 0 ? "#ff8a75" : "#7fe0a8"}"','style="color:${t.lucro < 0 ? "var(--bad)" : "var(--ok)"}"'),
 ]
 for a,b in rep:
   if a not in app_css and a not in rest: raise SystemExit('nao achei: '+a[:60])
   app_css=app_css.replace(a,b); rest=rest.replace(a,b)
-js=open('parts/landing.js').read()
+js=open('parts/landing2.js').read()
 rest=rest.replace('// ---------- Início ----------','// ---------- Início ----------\nmontarLanding();')
 assert rest.count('/*TAXAS*/')==1
+assert rest.count('/*INICIO*/')==1
+rest=rest.replace('/*INICIO*/',open('parts/inicio.js').read())
 rest=rest.replace('/*TAXAS*/',open('parts/taxas.js').read())
 rest=rest.replace('// ---------- Calculadora (todas',js+'\n// ---------- Calculadora (todas',1)
-out=open('parts/head.html').read()+open('parts/landing.css').read()+'\n'+app_css+'\n'+open('parts/studio.css').read()+'\n</style>\n</head>\n<body>\n\n'+open('parts/landing.html').read()+rest
+out=open('parts/head.html').read()+app_css+'\n'+open('parts/studio.css').read()+'\n'+open('parts/app2.css').read()+'\n'+open('parts/landing2.css').read()+'\n</style>\n</head>\n<body>\n\n'+open('parts/landing2.html').read()+rest
 open('index.tpl.html','w').write(out); print('ok')

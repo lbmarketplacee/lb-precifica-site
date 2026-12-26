@@ -1,0 +1,55 @@
+<!-- ================= PÁGINA DE VENDA ================= -->
+<div id="telaEntrar" class="lp hidden">
+  <header class="lp-nav"><div class="wrap">
+    <a class="marca" href="#topo"><img src="data:image/jpeg;base64,{{LOGO}}" alt=""><b>LB <span>Precifica</span></b></a>
+    <nav><a href="#comparar">Comparar</a><a href="#painel">O painel</a><a href="#precos">Preço</a><a href="#duvidas">Dúvidas</a></nav>
+    <button class="lnk" data-entrar>Entrar</button><button class="btn gold" data-entrar>Assinar</button>
+  </div></header>
+
+  <section class="lp-ab" id="topo"><div class="wrap">
+    <div><h1>Um centavo a mais e você recebe <em>R$&nbsp;6,69 a&nbsp;menos.</em></h1>
+      <p class="p">Na Shopee, vender a <b>R$ 79,99</b> deixa R$ 59,49 com você. A <b>R$ 80,00</b>, só R$ 52,80. Cada marketplace tem degraus assim. A LB Precifica acha o preço certo antes de você anunciar.</p>
+      <button class="btn gold lg" data-entrar>Assinar por R$ 19,99</button><p class="val">30 dias de acesso, sem fidelidade.</p></div>
+    <div class="sim" id="sim"><div class="sim-mp" id="simMp"></div>
+      <div class="sim-n"><div><span>Você vende por</span><b class="num" id="simP"></b></div><div><span>Fica com você</span><b class="num" id="simR"></b></div></div>
+      <svg id="simG" viewBox="0 0 520 170" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <input type="range" id="simV" min="5000" max="12000" step="1" value="8000" aria-label="Preço de venda">
+      <p class="sim-d" id="simD" aria-live="polite"></p></div>
+  </div></section>
+
+  <section class="lp-s lp-c" id="comparar"><div class="wrap">
+    <div><h2>O mesmo produto, quatro preços diferentes</h2><p class="sub">Mexa no custo e no lucro. Os preços já saem com as taxas de cada marketplace descontadas.</p>
+      <div class="ctl"><label><span>Custo do produto <b class="num" id="cmpCt"></b></span><input type="range" id="cmpC" min="10" max="120" step="1" value="30"></label><label><span>Lucro sobre a venda <b class="num" id="cmpLt"></b></span><input type="range" id="cmpL" min="5" max="35" step="1" value="20"></label></div></div>
+    <div class="cmp num" id="cmp"></div>
+  </div></section>
+
+  <section class="lp-t" id="painel"><div class="wrap"><h2>A taxa mudou? O painel mostra qual preço ficou velho</h2><p class="sub">Salve seus produtos e veja a margem em cada marketplace, pra onde vai cada R$ 100 vendidos e quais preços precisam subir.</p>
+    <figure><figcaption>Tela do painel com produtos de exemplo.</figcaption><img src="painel.jpg" width="1280" height="800" loading="lazy" alt="Painel da LB Precifica com margem por marketplace, divisão do preço e preços pra ajustar"></figure></div></section>
+
+  <section class="lp-s lp-i"><div class="wrap"><h2>Do preço ao anúncio pronto</h2>
+    <article><h3>Frete do Mercado Livre pelo peso</h3><p>Entra na conta em qualquer preço, pelo peso ou pelo tamanho da caixa e pela sua reputação. É uma taxa fácil de esquecer.</p></article>
+    <article><h3>Cupom, relâmpago, Ads e afiliado</h3><p>Ligue o que você usa e o preço já sobe o necessário pra promoção não comer o lucro.</p></article>
+    <article><h3>Título, descrição e fotos com IA</h3><p>A partir da sua foto e do que você contar do produto, nas regras da Shopee, do Mercado Livre e do TikTok Shop.</p></article>
+    <article><h3>Raio-X do anúncio</h3><p>Nota de 0 a 100 pra capa, fotos, título, descrição e oferta, com o que mudar primeiro.</p></article>
+  </div></section>
+
+  <section class="lp-s lp-p" id="precos"><div class="wrap">
+    <div><h2>Um plano só</h2><p class="preco num"><sup>R$</sup>19,99</p><p class="sub" style="margin:0">por 30 dias. Você renova se quiser.</p>
+      <ul><li>{{CHECK}}Calculadora dos 4 marketplaces, sem limite</li><li>{{CHECK}}Painel com seus produtos e aviso de preço velho</li><li>{{CHECK}}30 créditos de IA todo mês</li></ul>
+      <button class="btn gold lg" data-entrar>Assinar agora</button></div>
+    <div class="rec"><h3>Mais créditos de IA, só se precisar</h3><p>Foto usa 10 créditos, título com descrição usa 2 e o Raio-X usa 5. Não vencem.</p>
+      <div><span><b>100 créditos</b><small>10 fotos ou 50 textos</small></span><b>R$ 19,90</b></div><div><span><b>300 créditos</b><small>30 fotos ou 150 textos</small></span><b>R$ 49,90</b></div><div><span><b>700 créditos</b><small>70 fotos ou 350 textos</small></span><b>R$ 99,90</b></div></div>
+  </div></section>
+
+  <section class="lp-s lp-f" id="duvidas"><div class="wrap"><h2>Dúvidas</h2><div>
+    <details open><summary>De onde vêm as taxas?</summary><p>Das tabelas que a Shopee, o TikTok Shop e a Shein publicam para os vendedores. No Mercado Livre, a comissão da categoria e o frete vêm da API oficial. Última conferência: 26/12/2026. O frete por peça da Shein é uma estimativa que você pode trocar pelo valor do seu painel.</p></details>
+    <details><summary>Tem fidelidade?</summary><p>Não. São R$ 19,99 por 30 dias, com 30 créditos de IA. Quando vence, você renova se quiser.</p></details>
+    <details><summary>Preciso de CNPJ?</summary><p>Não. A calculadora tem as regras de vendedor CPF e CNPJ da Shopee, e o pagamento aceita os dois.</p></details>
+    <details><summary>Posso usar no celular e no computador?</summary><p>Sim, um de cada vez. Ao entrar em outro aparelho, o anterior é desconectado.</p></details>
+    <details><summary>E se a IA falhar?</summary><p>Os créditos voltam pra sua conta na hora.</p></details>
+  </div></div></section>
+
+  <section class="lp-z"><div class="wrap"><h2>Confira o preço antes de anunciar.</h2><div><button class="g-btn" data-entrar style="width:auto;padding:14px 22px;box-shadow:none">{{GOOGLE}}Entrar com Google</button><p class="erro" id="avisoEntrar" style="margin:10px 0 0"></p></div></div></section>
+  <footer><div class="wrap"><span>LB Precifica é um produto da LB Marketplace Assessoria. CNPJ 58.943.847/0001-90</span><span>Shopee, Mercado Livre, TikTok Shop e Shein são marcas de seus donos.</span></div></footer>
+</div>
+

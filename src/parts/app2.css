@@ -1,0 +1,94 @@
+/* ======== PAINEL (26/12/2026): mesma moldura aprovada no sistema da LB. Vem depois de tudo. ======== */
+:root{color-scheme:light;--bg:#f3f2ee;--surface:#fff;--surface2:#f7f6f3;--ink:#1b1a17;--ink2:#3d3b36;--muted:#64625c;--line:#e6e4de;--line2:#d6d3cb;
+  --gold:#c9a24a;--gold2:#765a18;--gold3:#a9832f;--goldbg:rgba(201,162,74,.13);--goldln:rgba(201,162,74,.5);--on:#15130e;--ok:#2a7446;--okbg:rgba(47,125,76,.1);--bad:#b83427;--badbg:rgba(192,57,43,.09);
+  --topo:#1a1917;--topo2:#33312d;--topotxt:#efede8;--topomut:#a8a59d;--lat:#ebe9e4;--laton:#fff;
+  --c-taxa:#e08a2e;--c-frete:#4a7fd0;--c-promo:#b0568f;--c-imp:#7d6bd0;--c-custo:#cdc9bd;--c-lucro:#2f8f57;
+  --disp:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--r:12px;--sh:0 1px 2px rgba(27,26,23,.05);--sh2:0 16px 40px -10px rgba(27,26,23,.25)}
+html[data-tema=escuro]{color-scheme:dark;--bg:#0c0c0b;--surface:#141413;--surface2:#1c1b19;--ink:#ecebe7;--ink2:#cfcdc6;--muted:#a3a19a;--line:#262523;--line2:#3a3833;
+  --gold2:#dcbb6c;--ok:#5cbf83;--okbg:rgba(79,174,115,.12);--bad:#ec7b70;--badbg:rgba(224,98,88,.12);--topo:#0a0a09;--topo2:#242321;--lat:#10100f;--laton:#22211f;
+  --c-taxa:#cf7c26;--c-frete:#4f86d8;--c-promo:#bd6399;--c-imp:#8574d6;--c-custo:#4b4841;--c-lucro:#36975f;--sh:none;--sh2:0 16px 40px -10px rgba(0,0,0,.7)}
+body[data-cor=rosa]{--gold:#d63d78;--gold2:#a82358;--gold3:#a82358;--goldbg:rgba(214,61,120,.1);--goldln:rgba(214,61,120,.45);--on:#fff}
+body[data-cor=azul]{--gold:#2f66d6;--gold2:#234fab;--gold3:#234fab;--goldbg:rgba(47,102,214,.1);--goldln:rgba(47,102,214,.45);--on:#fff}
+body[data-cor=verde]{--gold:#237a4a;--gold2:#1c6039;--gold3:#1c6039;--goldbg:rgba(35,122,74,.1);--goldln:rgba(35,122,74,.45);--on:#fff}
+body[data-cor=roxo]{--gold:#6d42d1;--gold2:#5531a8;--gold3:#5531a8;--goldbg:rgba(109,66,209,.1);--goldln:rgba(109,66,209,.45);--on:#fff}
+html[data-tema=escuro] body[data-cor=rosa]{--gold2:#f58db4}html[data-tema=escuro] body[data-cor=azul]{--gold2:#8fb3ff}html[data-tema=escuro] body[data-cor=verde]{--gold2:#7bd3a0}html[data-tema=escuro] body[data-cor=roxo]{--gold2:#b9a0f7}
+body{font-size:14px}h1,h2,h3,h4{font-weight:600;letter-spacing:-.015em;line-height:1.25}
+.btn{border-radius:9px;padding:9px 14px;font-size:13.5px;background:var(--surface);border-color:var(--line2);color:var(--ink);box-shadow:none}
+.btn:hover{background:var(--surface2);border-color:var(--line2)}.btn.lg{padding:12px 18px;font-size:14.5px;border-radius:10px}.btn.ghost{background:transparent}
+.btn.prim{background:var(--ink);border-color:var(--ink);color:var(--surface)}.btn.prim:hover{background:var(--ink2)}
+.btn.gold,body[data-cor]:not([data-cor=dourado]) #telaApp .btn.gold{background:var(--gold);color:var(--on);border:0;box-shadow:none}.btn.gold:hover{filter:brightness(1.05);transform:none;box-shadow:none;background:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.inp{background:var(--surface);border-radius:9px}.inp input,.inp select,.inp textarea{padding:9px 11px;font-size:14px}.inp input:focus-visible,.inp select:focus-visible,.inp textarea:focus-visible{outline:0}
+.inp select{padding-right:30px!important}.inp select option{background:var(--surface);color:var(--ink)}
+.chip,.chip.on{border-radius:9px;color:var(--ink)}.chip.on{color:var(--gold2)}
+.toast{background:var(--topo);color:var(--topotxt);border:0;border-radius:10px}
+.center-page{background:var(--bg)}.card{border-radius:14px}.cad h2{font-size:22px}
+.marca img{box-shadow:none;border-radius:8px;width:30px;height:30px}.marca b{font-weight:600;font-size:15.5px;letter-spacing:-.01em}.marca b span{color:inherit;font-weight:400}
+/* topo */
+#telaApp .app-top{position:fixed;inset:0 0 auto 0;height:54px;z-index:60;background:var(--topo);color:var(--topotxt)}
+#telaApp .app-top .wrap{max-width:none;height:54px;display:grid;grid-template-columns:224px minmax(0,1fr) auto;gap:16px;padding:0 16px 0 18px}
+.busca{position:relative;width:100%;max-width:520px;margin:0 auto}
+.busca input{width:100%;height:36px;padding:0 12px 0 36px;border-radius:9px;border:1px solid var(--topo2);background:var(--topo2);color:var(--topotxt);font-size:13.5px;outline:0}
+.busca input::placeholder{color:var(--topomut)}.busca input:focus{border-color:var(--gold)}.busca>svg{position:absolute;left:11px;top:10px;color:var(--topomut)}
+.achados{position:absolute;top:42px;left:0;right:0;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:var(--sh2);padding:6px}
+.achados button{display:flex;justify-content:space-between;width:100%;padding:9px 10px;border:0;border-radius:7px;background:none;cursor:pointer;font-size:13.5px;text-align:left}.achados button:hover{background:var(--surface2)}.achados small,.achados p{color:var(--muted);margin:0;padding:0}.achados p{padding:10px}
+#telaApp .user{gap:8px;margin:0}.ic-b{width:36px;height:36px;display:grid;place-items:center;border:0;border-radius:9px;background:none;color:var(--topomut);cursor:pointer}.ic-b:hover{background:var(--topo2);color:var(--topotxt)}
+#telaApp .creds{background:none;border:0;color:var(--topotxt);font-weight:500;border-radius:9px;padding:8px 10px}#telaApp .creds:hover{background:var(--topo2)}#telaApp .creds svg{color:var(--gold)}
+#telaApp .avatar{width:28px;height:28px;border-radius:8px;border:0;box-shadow:none}#telaApp #btnMenu:hover{background:none}.menu-box{color:var(--ink);background:var(--surface);top:40px}
+/* menu */
+.studio{grid-template-columns:232px minmax(0,1fr);padding-top:54px}.studio-main:before{display:none}
+.side{top:54px;height:calc(100vh - 54px);background:var(--lat);border:0;padding:14px 10px;gap:12px;overflow:auto}
+.side .marca{display:none}.side-loja{border:0;background:none;border-radius:9px;padding:8px 10px}.side-loja:hover{background:var(--laton)}
+.side-loja small{text-transform:none;letter-spacing:0;font-size:12px}.side-loja b{font-weight:600}
+#telaApp .side-loja .dotc{width:30px;height:30px;border-radius:8px;box-shadow:none;display:grid;place-items:center;color:var(--on);font:600 13px var(--disp)}
+.side .tab{padding:8px 10px;font-size:13.5px;font-weight:500;color:var(--ink);border-radius:8px}.side .tab svg{color:var(--muted)}.side .tab:hover{background:color-mix(in srgb,var(--laton) 55%,transparent)}
+.side .tab.on{background:var(--laton);box-shadow:var(--sh);font-weight:600}.side .tab.on svg{color:var(--gold2)}
+.side-lbl{text-transform:none;letter-spacing:0;font-size:12px;padding:14px 10px 4px}
+.side-cred{border:0;background:none;padding:10px;border-top:1px solid var(--line);border-radius:0;gap:2px}.side-cred b{font:600 18px/1.3 var(--disp)}.side-cred .btn{margin-top:8px}
+main.app{max-width:1240px;padding:24px 28px 56px}.page-h{margin-bottom:16px;align-items:center}.page-h h1{font-size:20px;font-weight:600;letter-spacing:-.015em}.page-h p{font-size:13.5px;margin-top:2px}
+.panel{border-radius:12px;box-shadow:var(--sh);background:var(--surface)}#telaApp footer.site{border-top:1px solid var(--line);background:none;font-size:12.5px}
+/* quadros */
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:14px}.q{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh);padding:16px 18px;min-width:0}
+.q h2{font-size:13px;font-weight:600}.q .n{font:600 24px/1.2 var(--disp);letter-spacing:-.02em;margin:8px 0 0}.q .s{color:var(--muted);font-size:12.5px;margin:2px 0 0}
+.barras{display:grid;gap:12px;margin-top:18px}.barras div{display:grid;grid-template-columns:24px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:13px}.barras .t{height:8px;background:var(--surface2);border-radius:4px;overflow:hidden}.barras .t i{display:block;height:100%;background:var(--c-lucro);border-radius:0 4px 4px 0}.barras .t i.neg{background:var(--bad)}.barras span:last-child{text-align:right;white-space:nowrap}.barras small{color:var(--muted)}
+.comp{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:center;margin-top:14px}.comp svg{display:block;width:132px;height:132px}.comp ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:12.5px}.comp li{display:grid;grid-template-columns:9px 1fr auto;gap:8px;align-items:center}.comp li i{width:9px;height:9px;border-radius:3px}.comp li b{font-weight:600}
+.ajl{display:grid;gap:2px;margin:12px -8px 0}.ajl button{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;align-items:center;border:0;background:none;padding:8px;border-radius:8px;text-align:left;cursor:pointer;font-size:13px}.ajl button:hover{background:var(--surface2)}.ajl b{font-weight:500;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ajl small{color:var(--muted)}.ajl em{font-style:normal;font-weight:600;text-align:right}
+.tb{width:100%;border-collapse:collapse;font-size:13.5px}.tb-w{padding:0;overflow:auto}.tb-c{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:10px}.tb th{font-weight:500;font-size:12.5px;color:var(--muted);text-align:right;background:var(--surface2);padding:9px 14px;white-space:nowrap;border-block:1px solid var(--line)}.tb th .mp-logo{vertical-align:middle;margin-right:6px}
+.tb td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}.tb tr:last-child td{border-bottom:0}.tb th:first-child,.tb td:first-child{text-align:left;padding-left:18px}.tb tbody tr{cursor:pointer}.tb tbody tr:hover{background:var(--surface2)}.tb td small{display:block;font-size:12px;color:var(--ok)}.tb td small.neg{color:var(--bad)}.tb td small.aj{color:var(--gold2)}.tb td:first-child b{font-weight:600}.tb td:first-child small{color:var(--muted)}
+.tb .del{border:0;background:none;color:var(--muted);cursor:pointer;padding:6px;border-radius:7px}.tb .del:hover{color:var(--bad);background:var(--badbg)}
+.comeco{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:28px;align-items:center}.comeco h2{font-size:22px}.comeco p{color:var(--muted);margin:8px 0 18px;max-width:46ch}.comeco form{display:flex;gap:8px}.comeco form .inp{flex:1;max-width:230px}.comeco .inp input{font-size:18px;font-weight:600}
+/* calculadora */
+.calc{display:grid;grid-template-columns:356px minmax(0,1fr);gap:14px;align-items:start}
+.prompt{max-width:none;margin:0;padding:16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--sh)}
+#telaApp .seg{border-radius:9px;background:var(--surface2);max-width:none;margin:0 0 14px;padding:3px}#telaApp .seg button{border-radius:7px;font-size:12.5px;font-weight:500;padding:7px 4px}#telaApp .seg button.on{background:var(--surface);color:var(--ink);box-shadow:0 0 0 1px var(--line2);font-weight:600}
+.prompt-g{grid-template-columns:1fr;gap:12px}.f.big>span,.f>span{text-transform:none;letter-spacing:0;font-size:13px;font-weight:500;color:var(--ink2)}.f.big .inp{background:var(--surface);border-radius:9px}.f.big .inp input{font:600 18px/1.2 var(--disp);padding:10px 11px}.f.big .inp em{font:500 15px var(--disp);color:var(--muted)}.f.big.wide .inp input{font:400 14px var(--disp)}
+.pills-row{margin-top:14px;padding-top:12px;align-items:flex-start}.pill-b{border-radius:7px;font-size:12px;padding:4px 8px;background:var(--surface2);border-color:transparent}
+#btnAjustes{border-radius:8px}.ajustes{max-width:none;margin:12px 0 0;border-radius:12px}.aj-grid{grid-template-columns:1fr}.aj-grid .fs,.aj-grid .fs:last-child{grid-column:auto;border-right:0;border-top:0;border-bottom:1px solid var(--line)}.fs{padding:16px}
+.fs-h{text-transform:none;letter-spacing:0;font-size:13.5px;font-weight:600;color:var(--ink)}.fs-h b{display:none}.sub-r .nm{padding-left:0}.ajustes .mpcfg .inp,.mpcfg .inp{width:164px}.tog span{background:var(--line2)}.sw+.sw{border-top-style:solid}
+.res-area{margin:0}.res-bar{display:none}.quadro-res{padding:0}.qr-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}.qr-h h2{font-size:14px}.qr-h p{margin:1px 0 0;color:var(--muted);font-size:12.5px}
+.lr{border-bottom:1px solid var(--line)}.lr:last-child{border-bottom:0}.lr>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(150px,1.1fr) 130px minmax(90px,1fr) 116px 16px;gap:16px;align-items:center;padding:16px 18px}.lr>summary::-webkit-details-marker{display:none}.lr>summary:hover{background:var(--surface2)}
+.lr .quem{display:flex;gap:11px;align-items:center;min-width:0}.lr .quem b{display:block;font-weight:600}.lr .quem small,.lr .lu small{color:var(--muted);font-size:12.5px;display:block}.lr .quem small.mel{color:var(--ok);font-weight:600}
+.lr .pr b{font:600 23px/1.15 var(--disp);letter-spacing:-.02em;display:block}.lr .pr s{color:var(--muted);font-size:12.5px}.lr .stack{height:10px;border-radius:4px;gap:2px;background:none}.lr .stack i{border-radius:2px}.lr .lu{text-align:right}.lr .lu b{font-weight:600;font-size:15px;color:var(--ok)}.lr .lu.neg b{color:var(--bad)}.lr .seta{color:var(--muted);transition:transform .15s}.lr[open] .seta{transform:rotate(180deg)}
+.lr .det{padding:2px 18px 18px;display:grid;gap:12px}.lr .lines{grid-template-columns:9px minmax(0,1fr) auto;max-width:460px;margin-left:47px;font-size:13.5px;align-items:center}.lr .lines i{width:9px;height:9px;border-radius:3px}.lr .lines .sub{padding-top:7px;font-weight:600}.lr .arm{margin-left:47px}.lr .vaz{color:var(--muted);font-size:13px;grid-column:2/-1}
+.arm{border:0;padding:10px 12px;background:var(--goldbg);border-radius:9px;font-size:13px;color:var(--ink)}
+.note{font-size:12.5px;margin:12px 4px 0}.faixa-gratis{display:none}
+/* demais telas */
+.step{padding:18px}.step-h b{display:none}.step-h h3{font-size:14.5px}.mp-opt{border-radius:10px;padding:11px 12px;background:var(--surface)}.mp-opt b{font-size:13.5px;font-weight:600}.drop{border-radius:12px}.cost{border-radius:7px;font-weight:600}.opt{border-radius:10px}
+.pack .q,.bal .big{background:none;border:0;padding:0;box-shadow:none;font:600 30px/1.1 var(--disp)}.pack .tag{background:var(--gold);color:var(--on);border-radius:7px}.pack.pop{box-shadow:var(--sh)}.pack{padding:22px}
+.lock .blur{filter:blur(5px);opacity:.5}#telaApp .lock-card{padding-top:40px}.lock-box .valor{font:600 36px/1 var(--disp)}.lock-box{border-radius:14px}.lock-box .pill{display:none}
+.plano{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px;margin-bottom:14px;flex-wrap:wrap}.plano h2{font-size:15px}.plano p{margin:2px 0 0;color:var(--muted)}
+.rx-hist,.rx-lista-p span{background:var(--surface);border-radius:9px}.badge-top{border-radius:8px;background:var(--goldbg);color:var(--gold2)}.out-h b{text-transform:none;letter-spacing:0}
+#abaLoja .seg,#abaLoja .seg button{border-radius:8px}#pVende .chip{border-radius:9px}.sw-c.on{box-shadow:0 0 0 2px var(--c)}
+@media(max-width:1180px){.grade{grid-template-columns:1fr 1fr}.grade .q:last-child{grid-column:1/-1}.lr>summary{grid-template-columns:minmax(130px,1fr) 112px 104px 16px}.lr .stack{display:none}}
+@media(max-width:900px){
+ #telaApp .app-top .wrap{grid-template-columns:auto minmax(0,1fr) auto;padding:0 10px;gap:8px}#telaApp .marca.mob b{display:none}#telaApp .creds{padding:8px 4px;font-size:12.5px}
+ .side{top:auto;height:auto;background:var(--surface);backdrop-filter:none;padding:4px 4px calc(4px + env(safe-area-inset-bottom));overflow:visible}.side .tab{font-size:10.5px;padding:6px 2px;color:var(--muted)}.side .tab.on{color:var(--ink)}.side .tab.so-pc{display:none}
+ main.app{padding:16px 14px 90px}.calc,.grade,.comeco{grid-template-columns:minmax(0,1fr)}.comeco{padding:20px;gap:16px}.lr>summary{padding:14px;gap:10px;grid-template-columns:minmax(0,1fr) auto auto}.lr .seta{display:none}.lr .det{padding:0 14px 16px}.lr .lines,.lr .arm{margin-left:0}.lr .pr b{font-size:19px}.lr .quem small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:120px}
+}
+@media(max-width:520px){#telaApp .creds .rot{display:none}.lr .quem .mp-logo{transform:scale(.85)}}
+
+#telaApp .marca.mob{display:flex;margin:0}#telaApp .marca.mob img{width:28px;height:28px}
+#telaApp footer.site{padding:18px 0}#telaApp footer.site .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1240px;padding:0 28px;color:var(--muted)}
+#telaApp .creds .rot{margin-left:-4px}.aceite{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink2)}.aceite input{margin-top:3px;accent-color:var(--gold)}
+@media(max-width:900px){#telaApp footer.site{padding-bottom:84px}}
+@media(max-width:900px){.studio{grid-template-columns:minmax(0,1fr)}.page-h{flex-wrap:nowrap}.page-h h1{min-width:0}.tb th,.tb td{padding-left:10px;padding-right:10px}.tb td:first-child b{white-space:normal;display:block;min-width:130px}}

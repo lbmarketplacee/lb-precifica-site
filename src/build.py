@@ -33,5 +33,8 @@ STAR = '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><pat
 t = t.replace('{{ARROW}}', ARROW).replace('{{STAR}}', STAR)
 t = t.replace('{{LOGO}}', LOGO).replace('{{GOOGLE}}', GOOGLE).replace('{{CHECK}}', CHECK)
 assert '{{' not in t, re.findall(r'\{\{[^}]+\}\}', t)
-open(os.path.join(D, '..', 'index.html'), 'w').write(t)
+import sys
+SAIDA = sys.argv[1] if len(sys.argv) > 1 else 'index.html'  # python3 build.py teste.html = prévia
+if SAIDA != 'index.html': t = t.replace('<head>', '<head>\n<meta name="robots" content="noindex">', 1)
+open(os.path.join(D, '..', SAIDA), 'w').write(t)
 print('ok', len(t))

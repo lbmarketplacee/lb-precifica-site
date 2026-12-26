@@ -5,13 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>LB Precifica — Preço certo e anúncio pronto para marketplaces</title>
 <meta name="description" content="Calcule o preço de venda na Shopee, Mercado Livre, TikTok Shop e Shein com as taxas oficiais de 2026 e crie título, descrição e fotos do anúncio com IA.">
-<meta name="theme-color" content="#0a0908">
+<meta name="theme-color" content="#e0b04a">
 <link rel="icon" href="data:image/jpeg;base64,{{LOGO}}">
 <!-- Meta Pixel (18/10/2026): pixel da conta LB (2748919952152076). Eventos: PageView · InitiateCheckout (botão comprar) · Purchase (só depois do pagamento confirmar) -->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2748919952152076');fbq('track','PageView');
 window.lbPixel=function(ev,dados,id){try{fbq('track',ev,dados||{},id?{eventID:id}:undefined)}catch(e){}};</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.tema=localStorage.getItem("lbp_tema")||"claro"}catch(e){}</script>
 <style>
 :root{
   --bg:#0a0908;--surface:#13110f;--surface2:#1a1815;--ink:#f6f2e9;--ink2:#d8d2c4;--muted:#958e80;--line:rgba(255,255,255,.08);--line2:rgba(255,255,255,.14);
@@ -57,156 +58,6 @@ a{color:inherit}
 .mp-logo.tiktok{background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.16) inset}
 .mp-logo.ml{background:var(--mly)}
 .mp-logo.shein{background:#000;color:#fff;font:800 9px/1 Inter,sans-serif;letter-spacing:.02em;box-shadow:0 0 0 1px rgba(255,255,255,.16) inset}
-/* ======== LANDING ======== */
-.lp{position:relative}
-.lp:before{content:"";position:absolute;inset:0 0 auto 0;height:900px;pointer-events:none;
-  background:radial-gradient(700px 420px at 50% -60px,rgba(217,174,82,.28),transparent 70%),radial-gradient(500px 300px at 15% 20%,rgba(217,174,82,.07),transparent 70%),radial-gradient(500px 300px at 85% 30%,rgba(240,207,122,.06),transparent 70%)}
-.grid-bg{position:absolute;inset:0 0 auto 0;height:820px;pointer-events:none;opacity:.5;
-  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;
-  -webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 20%,#000 30%,transparent 75%);mask-image:radial-gradient(ellipse 70% 60% at 50% 20%,#000 30%,transparent 75%)}
-.nav{position:sticky;top:0;z-index:30;transition:.2s}
-.nav.sc{background:rgba(10,9,8,.72);backdrop-filter:blur(14px) saturate(1.3);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
-.nav-links{display:flex;gap:32px;font-size:14.5px;color:var(--muted)}
-.nav-links a{text-decoration:none;transition:.15s}.nav-links a:hover{color:var(--ink)}
-.nav-r{display:flex;align-items:center;gap:18px}
-.nav-r .lnk{background:none;border:0;color:var(--muted);cursor:pointer;font-weight:500}
-.nav-r .lnk:hover{color:var(--ink)}
-@media(max-width:860px){.nav-links{display:none}}
-@media(max-width:480px){.nav-r .lnk{display:none}}
-.hero{position:relative;text-align:center;padding:70px 0 40px}
-.badge-top{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--goldln);background:rgba(217,174,82,.06);color:var(--gold2);border-radius:99px;padding:8px 16px;font-size:13.5px;font-weight:500;box-shadow:0 0 30px rgba(217,174,82,.12)}
-.badge-top .dot{display:flex;gap:4px}
-.hero h1{font-size:clamp(44px,8.6vw,112px);line-height:.98;letter-spacing:-.045em;margin:34px auto 26px;max-width:1100px}
-.hero h1 .serif{font-size:1.08em;letter-spacing:-.02em}
-.hero .sub{font-size:clamp(16px,1.6vw,19.5px);color:var(--muted);max-width:720px;margin:0 auto 38px;line-height:1.65}
-.hero .sub b{color:var(--ink);font-weight:600}
-.hero-ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.hero-ctas .btn.lg{padding:17px 30px;font-size:17px}
-.trust{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
-.trust span{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:99px;padding:8px 14px;font-size:13.5px;color:var(--muted)}
-.trust svg{color:var(--gold)}
-/* Faixas animadas */
-.marq{position:relative;overflow:hidden;padding:10px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
-.marq-track{display:flex;gap:16px;width:max-content;animation:marq 60s linear infinite}
-.marq.rev .marq-track{animation-direction:reverse;animation-duration:70s}
-.marq:hover .marq-track{animation-play-state:paused}
-@keyframes marq{to{transform:translateX(-50%)}}
-.mc{width:250px;flex:none;background:linear-gradient(180deg,#171512,#110f0d);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:var(--sh)}
-.mc-top{display:flex;align-items:center;gap:10px}
-.mc-top b{font-size:13.5px;display:block;line-height:1.2}.mc-top small{color:var(--muted);font-size:12px}
-.mc-p{font:800 30px/1 var(--disp);letter-spacing:-.03em;margin:14px 0 10px}
-.mc-p s{font:500 13px Inter;color:var(--muted);margin-left:6px;letter-spacing:0}
-.mc-bar{height:6px;border-radius:9px;display:flex;overflow:hidden;background:#24211d}
-.mc-f{display:flex;justify-content:space-between;margin-top:10px;font-size:12.5px;color:var(--muted)}
-.mc-f b{color:var(--ok)}
-.mc.ai{padding:0;overflow:hidden;width:220px}
-.mc.ai .ph{height:200px;display:grid;place-items:center;position:relative;overflow:hidden}
-.mc.ai .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.55))}
-.mc.ai .cap{padding:12px 14px;font-size:12.5px;color:var(--ink2);line-height:1.4}
-.mc.ai .tg{position:absolute;left:10px;top:10px;z-index:2;background:rgba(10,9,8,.7);border:1px solid var(--goldln);color:var(--gold2);font-size:11px;font-weight:600;border-radius:99px;padding:3px 9px;backdrop-filter:blur(6px)}
-/* Seções */
-section.sec{position:relative;padding:110px 0}
-.sec-h{text-align:center;max-width:760px;margin:0 auto 56px}
-.kick{display:inline-flex;align-items:center;gap:8px;color:var(--gold2);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-.sec-h h2{font-size:clamp(34px,5vw,62px);letter-spacing:-.04em;margin:16px 0 16px;line-height:1.02}
-.sec-h p{color:var(--muted);font-size:17.5px;margin:0}
-/* Como funciona */
-.cf-video{border-radius:24px;overflow:hidden;border:1px solid var(--goldln);box-shadow:0 30px 90px rgba(0,0,0,.5),0 0 60px rgba(217,174,82,.12);margin:0 0 22px;aspect-ratio:16/9;background:#0a0908}
-.cf-video{position:relative}
-.cf-som{position:absolute;right:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;background:rgba(10,9,8,.72);border:1px solid var(--goldln);color:var(--gold2);border-radius:99px;padding:9px 16px;font:600 14px Inter,sans-serif;cursor:pointer;backdrop-filter:blur(8px)}
-.cf-som:hover{background:rgba(217,174,82,.15)}
-.cf-video video{width:100%;height:100%;display:block;object-fit:cover}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.stp{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:30px;overflow:hidden}
-.stp .n{font:400 88px/1 var(--serif);font-style:italic;color:transparent;-webkit-text-stroke:1px var(--goldln);position:absolute;right:20px;top:10px}
-.stp .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--goldbg);color:var(--gold2);border:1px solid var(--goldln);margin-bottom:22px}
-.stp h3{font-size:21px;margin-bottom:10px}
-.stp p{color:var(--muted);margin:0}
-/* Bento */
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
-.bx{position:relative;background:linear-gradient(180deg,#15130f,#100e0c);border:1px solid var(--line);border-radius:26px;padding:30px;overflow:hidden}
-.bx:before{content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;background:linear-gradient(140deg,rgba(217,174,82,.45),transparent 40%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
-.bx h3{font-size:24px;margin:14px 0 10px;letter-spacing:-.03em}
-.bx p{color:var(--muted);margin:0;max-width:46ch}
-.bx.w4{grid-column:span 4}.bx.w2{grid-column:span 2}.bx.w3{grid-column:span 3}
-.bx .demo{margin-top:26px}
-.bx .glow{position:absolute;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(217,174,82,.18),transparent 70%);right:-80px;bottom:-120px;pointer-events:none}
-.demo-rows{display:grid;gap:10px}
-.demo-row{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.demo-row .nm{flex:1;font-weight:600;font-size:14px}
-.demo-row .pr{font:800 20px var(--disp);letter-spacing:-.02em}
-.demo-row .lc{font-size:12.5px;color:var(--ok);font-weight:600;min-width:86px;text-align:right}
-.demo-row.win{border-color:var(--goldln);background:var(--goldbg)}
-.big-num{font:800 clamp(54px,7vw,84px)/1 var(--disp);letter-spacing:-.05em;margin-top:18px}
-.big-num .serif{font-size:.9em}
-.mplogos{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
-.ai-demo{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
-.ai-demo .t{grid-column:span 2;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13.5px;color:var(--ink2)}
-.ai-demo .t small{display:block;color:var(--gold2);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
-@media(max-width:960px){.steps{grid-template-columns:1fr}.bento{grid-template-columns:1fr}.bx.w4,.bx.w2,.bx.w3{grid-column:auto}}
-/* Preço */
-.pricing{display:grid;grid-template-columns:1.1fr 1fr;gap:18px;max-width:1040px;margin:0 auto}
-.plan{position:relative;border-radius:28px;padding:38px;background:radial-gradient(500px 300px at 100% 0,rgba(217,174,82,.22),transparent 70%),linear-gradient(180deg,#1a1610,#110f0c);border:1px solid var(--goldln);box-shadow:0 0 0 6px rgba(217,174,82,.05),0 30px 80px rgba(0,0,0,.5)}
-.plan .tag{display:inline-flex;align-items:center;gap:6px;background:linear-gradient(180deg,#f0cf7a,#d9ae52);color:#1d1606;font-weight:700;font-size:12px;border-radius:99px;padding:5px 12px}
-.plan h3{font-size:26px;margin:20px 0 4px}
-.plan .valor{font:800 76px/1 var(--disp);letter-spacing:-.05em;margin:18px 0 4px}
-.plan .valor small{font:500 15px Inter;color:var(--muted);letter-spacing:0;margin-left:8px}
-.plan ul{list-style:none;padding:0;margin:26px 0 30px;display:grid;gap:12px;color:var(--ink2)}
-.plan li{display:flex;gap:12px;align-items:flex-start}
-.plan li svg{flex:none;margin-top:4px;color:var(--gold2)}
-.packs-lp{border-radius:28px;padding:34px;background:var(--surface);border:1px solid var(--line)}
-.packs-lp h3{font-size:22px;margin-bottom:6px}
-.packs-lp>p{color:var(--muted);margin:0 0 22px}
-.pk-line{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--line);background:rgba(255,255,255,.02);border-radius:16px;padding:16px 18px;margin-bottom:10px;transition:.15s}
-.pk-line:hover{border-color:var(--goldln)}
-.pk-line b{font-size:16px}.pk-line span{color:var(--muted);font-size:13px;display:block}
-.pk-line .v{font:800 22px var(--disp);letter-spacing:-.02em}
-.custos{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
-.custos div{flex:1;min-width:140px;border:1px dashed var(--line2);border-radius:14px;padding:12px 14px;font-size:13px;color:var(--muted)}
-.custos b{display:block;color:var(--gold2);font-size:16px}
-@media(max-width:900px){.pricing{grid-template-columns:1fr}}
-/* FAQ */
-.faq{max-width:800px;margin:0 auto;display:grid;gap:12px}
-.faq details{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:20px 22px;transition:.15s}
-.faq details[open]{border-color:var(--goldln)}
-.faq summary{font-weight:600;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";color:var(--gold2);font-size:22px;line-height:1;transition:.2s}
-.faq details[open] summary:after{transform:rotate(45deg)}
-.faq p{color:var(--muted);margin:12px 0 0}
-.cta-final{position:relative;text-align:center;border-radius:32px;padding:80px 24px;overflow:hidden;border:1px solid var(--goldln);background:radial-gradient(600px 300px at 50% 0,rgba(217,174,82,.25),transparent 70%),#100e0b}
-.cta-final h2{font-size:clamp(34px,5.4vw,66px);letter-spacing:-.045em;line-height:1}
-.cta-final p{color:var(--muted);font-size:18px;margin:18px 0 32px}
-footer.site{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:13px;margin-top:80px}
-footer.site .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-@media(max-width:560px){section.sec{padding:76px 0}.hero{padding:44px 0 24px}.plan,.packs-lp{padding:26px}.cta-final{padding:56px 20px}.bx{padding:24px}}
-@media(prefers-reduced-motion:reduce){.marq-track{animation:none}.reveal{opacity:1;transform:none}}
-.demo-row .pr,.plan .valor,.mc-p{white-space:nowrap}
-.plan .valor{font-size:clamp(52px,12vw,76px)}
-@media(max-width:560px){.demo-row{gap:10px;padding:10px 12px}.demo-row .nm{font-size:13px}.demo-row .pr{font-size:17px}.demo-row .lc{min-width:0;font-size:12px}.plan .valor small{display:block;margin:8px 0 0}.badge-top{font-size:12px;padding:7px 12px}}
-
-/* Raio-X na landing */
-.bx.w6{grid-column:1/-1}
-.rx-lp{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center}
-.rx-lp-demo{display:flex;align-items:center;gap:26px}
-.rx-lp-ring{position:relative;width:120px;height:120px}.rx-lp-ring svg{width:100%;height:100%}
-.rx-lp-ring b{position:absolute;inset:0;display:grid;place-items:center;font:800 40px var(--disp);color:#e8a948;letter-spacing:-.04em}
-.rx-lp-bars{display:grid;gap:10px;width:240px}
-.rx-lp-bars span{display:grid;grid-template-columns:56px 1fr;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
-.rx-lp-bars i{font-style:normal}.rx-lp-bars em{display:block;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--c) var(--w),rgba(255,255,255,.07) var(--w))}
-@media(max-width:960px){.rx-lp{grid-template-columns:1fr}.rx-lp-demo{flex-wrap:wrap}}
-
-/* Grátis em novembro (13/11/2026) */
-.gratis-pill{font-size:15px;padding:9px 18px}
-.gratis-pill b{color:#fff;font-weight:800;letter-spacing:.02em}
-.gratis-pill .pisca{width:9px;height:9px;border-radius:50%;background:#5fd394;box-shadow:0 0 0 0 rgba(95,211,148,.7);animation:gPisca 1.6s infinite}
-@keyframes gPisca{70%{box-shadow:0 0 0 10px rgba(95,211,148,0)}100%{box-shadow:0 0 0 0 rgba(95,211,148,0)}}
-.plan .valor s.de{font-size:.42em;color:var(--muted);font-weight:600;margin-right:6px;vertical-align:middle}
-@media(prefers-reduced-motion:reduce){.gratis-pill .pisca{animation:none}}
-
 /* ======== CADASTRO ======== */
 .center-page{min-height:100vh;display:grid;place-items:center;padding:40px 16px;background:radial-gradient(800px 400px at 50% -10%,rgba(217,174,82,.22),transparent),var(--bg)}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;box-shadow:var(--sh2)}
@@ -651,117 +502,182 @@ main.app{max-width:1180px;padding-top:4px}
 .sub-r .nm{font-weight:400!important;color:var(--muted);padding-left:36px}
 .dims{margin-top:14px}.dims .c3{grid-template-columns:repeat(3,1fr);gap:8px}
 
+/* ======== PAINEL (26/12/2026): mesma moldura aprovada no sistema da LB. Vem depois de tudo. ======== */
+:root{color-scheme:light;--bg:#f3f2ee;--surface:#fff;--surface2:#f7f6f3;--ink:#1b1a17;--ink2:#3d3b36;--muted:#64625c;--line:#e6e4de;--line2:#d6d3cb;
+  --gold:#c9a24a;--gold2:#765a18;--gold3:#a9832f;--goldbg:rgba(201,162,74,.13);--goldln:rgba(201,162,74,.5);--on:#15130e;--ok:#2a7446;--okbg:rgba(47,125,76,.1);--bad:#b83427;--badbg:rgba(192,57,43,.09);
+  --topo:#1a1917;--topo2:#33312d;--topotxt:#efede8;--topomut:#a8a59d;--lat:#ebe9e4;--laton:#fff;
+  --c-taxa:#e08a2e;--c-frete:#4a7fd0;--c-promo:#b0568f;--c-imp:#7d6bd0;--c-custo:#cdc9bd;--c-lucro:#2f8f57;
+  --disp:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--r:12px;--sh:0 1px 2px rgba(27,26,23,.05);--sh2:0 16px 40px -10px rgba(27,26,23,.25)}
+html[data-tema=escuro]{color-scheme:dark;--bg:#0c0c0b;--surface:#141413;--surface2:#1c1b19;--ink:#ecebe7;--ink2:#cfcdc6;--muted:#a3a19a;--line:#262523;--line2:#3a3833;
+  --gold2:#dcbb6c;--ok:#5cbf83;--okbg:rgba(79,174,115,.12);--bad:#ec7b70;--badbg:rgba(224,98,88,.12);--topo:#0a0a09;--topo2:#242321;--lat:#10100f;--laton:#22211f;
+  --c-taxa:#cf7c26;--c-frete:#4f86d8;--c-promo:#bd6399;--c-imp:#8574d6;--c-custo:#4b4841;--c-lucro:#36975f;--sh:none;--sh2:0 16px 40px -10px rgba(0,0,0,.7)}
+body[data-cor=rosa]{--gold:#d63d78;--gold2:#a82358;--gold3:#a82358;--goldbg:rgba(214,61,120,.1);--goldln:rgba(214,61,120,.45);--on:#fff}
+body[data-cor=azul]{--gold:#2f66d6;--gold2:#234fab;--gold3:#234fab;--goldbg:rgba(47,102,214,.1);--goldln:rgba(47,102,214,.45);--on:#fff}
+body[data-cor=verde]{--gold:#237a4a;--gold2:#1c6039;--gold3:#1c6039;--goldbg:rgba(35,122,74,.1);--goldln:rgba(35,122,74,.45);--on:#fff}
+body[data-cor=roxo]{--gold:#6d42d1;--gold2:#5531a8;--gold3:#5531a8;--goldbg:rgba(109,66,209,.1);--goldln:rgba(109,66,209,.45);--on:#fff}
+html[data-tema=escuro] body[data-cor=rosa]{--gold2:#f58db4}html[data-tema=escuro] body[data-cor=azul]{--gold2:#8fb3ff}html[data-tema=escuro] body[data-cor=verde]{--gold2:#7bd3a0}html[data-tema=escuro] body[data-cor=roxo]{--gold2:#b9a0f7}
+body{font-size:14px}h1,h2,h3,h4{font-weight:600;letter-spacing:-.015em;line-height:1.25}
+.btn{border-radius:9px;padding:9px 14px;font-size:13.5px;background:var(--surface);border-color:var(--line2);color:var(--ink);box-shadow:none}
+.btn:hover{background:var(--surface2);border-color:var(--line2)}.btn.lg{padding:12px 18px;font-size:14.5px;border-radius:10px}.btn.ghost{background:transparent}
+.btn.prim{background:var(--ink);border-color:var(--ink);color:var(--surface)}.btn.prim:hover{background:var(--ink2)}
+.btn.gold,body[data-cor]:not([data-cor=dourado]) #telaApp .btn.gold{background:var(--gold);color:var(--on);border:0;box-shadow:none}.btn.gold:hover{filter:brightness(1.05);transform:none;box-shadow:none;background:var(--gold)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.inp{background:var(--surface);border-radius:9px}.inp input,.inp select,.inp textarea{padding:9px 11px;font-size:14px}.inp input:focus-visible,.inp select:focus-visible,.inp textarea:focus-visible{outline:0}
+.inp select{padding-right:30px!important}.inp select option{background:var(--surface);color:var(--ink)}
+.chip,.chip.on{border-radius:9px;color:var(--ink)}.chip.on{color:var(--gold2)}
+.toast{background:var(--topo);color:var(--topotxt);border:0;border-radius:10px}
+.center-page{background:var(--bg)}.card{border-radius:14px}.cad h2{font-size:22px}
+.marca img{box-shadow:none;border-radius:8px;width:30px;height:30px}.marca b{font-weight:600;font-size:15.5px;letter-spacing:-.01em}.marca b span{color:inherit;font-weight:400}
+/* topo */
+#telaApp .app-top{position:fixed;inset:0 0 auto 0;height:54px;z-index:60;background:var(--topo);color:var(--topotxt)}
+#telaApp .app-top .wrap{max-width:none;height:54px;display:grid;grid-template-columns:224px minmax(0,1fr) auto;gap:16px;padding:0 16px 0 18px}
+.busca{position:relative;width:100%;max-width:520px;margin:0 auto}
+.busca input{width:100%;height:36px;padding:0 12px 0 36px;border-radius:9px;border:1px solid var(--topo2);background:var(--topo2);color:var(--topotxt);font-size:13.5px;outline:0}
+.busca input::placeholder{color:var(--topomut)}.busca input:focus{border-color:var(--gold)}.busca>svg{position:absolute;left:11px;top:10px;color:var(--topomut)}
+.achados{position:absolute;top:42px;left:0;right:0;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:var(--sh2);padding:6px}
+.achados button{display:flex;justify-content:space-between;width:100%;padding:9px 10px;border:0;border-radius:7px;background:none;cursor:pointer;font-size:13.5px;text-align:left}.achados button:hover{background:var(--surface2)}.achados small,.achados p{color:var(--muted);margin:0;padding:0}.achados p{padding:10px}
+#telaApp .user{gap:8px;margin:0}.ic-b{width:36px;height:36px;display:grid;place-items:center;border:0;border-radius:9px;background:none;color:var(--topomut);cursor:pointer}.ic-b:hover{background:var(--topo2);color:var(--topotxt)}
+#telaApp .creds{background:none;border:0;color:var(--topotxt);font-weight:500;border-radius:9px;padding:8px 10px}#telaApp .creds:hover{background:var(--topo2)}#telaApp .creds svg{color:var(--gold)}
+#telaApp .avatar{width:28px;height:28px;border-radius:8px;border:0;box-shadow:none}#telaApp #btnMenu:hover{background:none}.menu-box{color:var(--ink);background:var(--surface);top:40px}
+/* menu */
+.studio{grid-template-columns:232px minmax(0,1fr);padding-top:54px}.studio-main:before{display:none}
+.side{top:54px;height:calc(100vh - 54px);background:var(--lat);border:0;padding:14px 10px;gap:12px;overflow:auto}
+.side .marca{display:none}.side-loja{border:0;background:none;border-radius:9px;padding:8px 10px}.side-loja:hover{background:var(--laton)}
+.side-loja small{text-transform:none;letter-spacing:0;font-size:12px}.side-loja b{font-weight:600}
+#telaApp .side-loja .dotc{width:30px;height:30px;border-radius:8px;box-shadow:none;display:grid;place-items:center;color:var(--on);font:600 13px var(--disp)}
+.side .tab{padding:8px 10px;font-size:13.5px;font-weight:500;color:var(--ink);border-radius:8px}.side .tab svg{color:var(--muted)}.side .tab:hover{background:color-mix(in srgb,var(--laton) 55%,transparent)}
+.side .tab.on{background:var(--laton);box-shadow:var(--sh);font-weight:600}.side .tab.on svg{color:var(--gold2)}
+.side-lbl{text-transform:none;letter-spacing:0;font-size:12px;padding:14px 10px 4px}
+.side-cred{border:0;background:none;padding:10px;border-top:1px solid var(--line);border-radius:0;gap:2px}.side-cred b{font:600 18px/1.3 var(--disp)}.side-cred .btn{margin-top:8px}
+main.app{max-width:1240px;padding:24px 28px 56px}.page-h{margin-bottom:16px;align-items:center}.page-h h1{font-size:20px;font-weight:600;letter-spacing:-.015em}.page-h p{font-size:13.5px;margin-top:2px}
+.panel{border-radius:12px;box-shadow:var(--sh);background:var(--surface)}#telaApp footer.site{border-top:1px solid var(--line);background:none;font-size:12.5px}
+/* quadros */
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:14px}.q{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh);padding:16px 18px;min-width:0}
+.q h2{font-size:13px;font-weight:600}.q .n{font:600 24px/1.2 var(--disp);letter-spacing:-.02em;margin:8px 0 0}.q .s{color:var(--muted);font-size:12.5px;margin:2px 0 0}
+.barras{display:grid;gap:12px;margin-top:18px}.barras div{display:grid;grid-template-columns:24px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:13px}.barras .t{height:8px;background:var(--surface2);border-radius:4px;overflow:hidden}.barras .t i{display:block;height:100%;background:var(--c-lucro);border-radius:0 4px 4px 0}.barras .t i.neg{background:var(--bad)}.barras span:last-child{text-align:right;white-space:nowrap}.barras small{color:var(--muted)}
+.comp{display:grid;grid-template-columns:132px minmax(0,1fr);gap:18px;align-items:center;margin-top:14px}.comp svg{display:block;width:132px;height:132px}.comp ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:12.5px}.comp li{display:grid;grid-template-columns:9px 1fr auto;gap:8px;align-items:center}.comp li i{width:9px;height:9px;border-radius:3px}.comp li b{font-weight:600}
+.ajl{display:grid;gap:2px;margin:12px -8px 0}.ajl button{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:10px;align-items:center;border:0;background:none;padding:8px;border-radius:8px;text-align:left;cursor:pointer;font-size:13px}.ajl button:hover{background:var(--surface2)}.ajl b{font-weight:500;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ajl small{color:var(--muted)}.ajl em{font-style:normal;font-weight:600;text-align:right}
+.tb{width:100%;border-collapse:collapse;font-size:13.5px}.tb-w{padding:0;overflow:auto}.tb-c{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;gap:10px}.tb th{font-weight:500;font-size:12.5px;color:var(--muted);text-align:right;background:var(--surface2);padding:9px 14px;white-space:nowrap;border-block:1px solid var(--line)}.tb th .mp-logo{vertical-align:middle;margin-right:6px}
+.tb td{padding:11px 14px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}.tb tr:last-child td{border-bottom:0}.tb th:first-child,.tb td:first-child{text-align:left;padding-left:18px}.tb tbody tr{cursor:pointer}.tb tbody tr:hover{background:var(--surface2)}.tb td small{display:block;font-size:12px;color:var(--ok)}.tb td small.neg{color:var(--bad)}.tb td small.aj{color:var(--gold2)}.tb td:first-child b{font-weight:600}.tb td:first-child small{color:var(--muted)}
+.tb .del{border:0;background:none;color:var(--muted);cursor:pointer;padding:6px;border-radius:7px}.tb .del:hover{color:var(--bad);background:var(--badbg)}
+.comeco{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:28px;align-items:center}.comeco h2{font-size:22px}.comeco p{color:var(--muted);margin:8px 0 18px;max-width:46ch}.comeco form{display:flex;gap:8px}.comeco form .inp{flex:1;max-width:230px}.comeco .inp input{font-size:18px;font-weight:600}
+/* calculadora */
+.calc{display:grid;grid-template-columns:356px minmax(0,1fr);gap:14px;align-items:start}
+.prompt{max-width:none;margin:0;padding:16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--sh)}
+#telaApp .seg{border-radius:9px;background:var(--surface2);max-width:none;margin:0 0 14px;padding:3px}#telaApp .seg button{border-radius:7px;font-size:12.5px;font-weight:500;padding:7px 4px}#telaApp .seg button.on{background:var(--surface);color:var(--ink);box-shadow:0 0 0 1px var(--line2);font-weight:600}
+.prompt-g{grid-template-columns:1fr;gap:12px}.f.big>span,.f>span{text-transform:none;letter-spacing:0;font-size:13px;font-weight:500;color:var(--ink2)}.f.big .inp{background:var(--surface);border-radius:9px}.f.big .inp input{font:600 18px/1.2 var(--disp);padding:10px 11px}.f.big .inp em{font:500 15px var(--disp);color:var(--muted)}.f.big.wide .inp input{font:400 14px var(--disp)}
+.pills-row{margin-top:14px;padding-top:12px;align-items:flex-start}.pill-b{border-radius:7px;font-size:12px;padding:4px 8px;background:var(--surface2);border-color:transparent}
+#btnAjustes{border-radius:8px}.ajustes{max-width:none;margin:12px 0 0;border-radius:12px}.aj-grid{grid-template-columns:1fr}.aj-grid .fs,.aj-grid .fs:last-child{grid-column:auto;border-right:0;border-top:0;border-bottom:1px solid var(--line)}.fs{padding:16px}
+.fs-h{text-transform:none;letter-spacing:0;font-size:13.5px;font-weight:600;color:var(--ink)}.fs-h b{display:none}.sub-r .nm{padding-left:0}.ajustes .mpcfg .inp,.mpcfg .inp{width:164px}.tog span{background:var(--line2)}.sw+.sw{border-top-style:solid}
+.res-area{margin:0}.res-bar{display:none}.quadro-res{padding:0}.qr-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}.qr-h h2{font-size:14px}.qr-h p{margin:1px 0 0;color:var(--muted);font-size:12.5px}
+.lr{border-bottom:1px solid var(--line)}.lr:last-child{border-bottom:0}.lr>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(150px,1.1fr) 130px minmax(90px,1fr) 116px 16px;gap:16px;align-items:center;padding:16px 18px}.lr>summary::-webkit-details-marker{display:none}.lr>summary:hover{background:var(--surface2)}
+.lr .quem{display:flex;gap:11px;align-items:center;min-width:0}.lr .quem b{display:block;font-weight:600}.lr .quem small,.lr .lu small{color:var(--muted);font-size:12.5px;display:block}.lr .quem small.mel{color:var(--ok);font-weight:600}
+.lr .pr b{font:600 23px/1.15 var(--disp);letter-spacing:-.02em;display:block}.lr .pr s{color:var(--muted);font-size:12.5px}.lr .stack{height:10px;border-radius:4px;gap:2px;background:none}.lr .stack i{border-radius:2px}.lr .lu{text-align:right}.lr .lu b{font-weight:600;font-size:15px;color:var(--ok)}.lr .lu.neg b{color:var(--bad)}.lr .seta{color:var(--muted);transition:transform .15s}.lr[open] .seta{transform:rotate(180deg)}
+.lr .det{padding:2px 18px 18px;display:grid;gap:12px}.lr .lines{grid-template-columns:9px minmax(0,1fr) auto;max-width:460px;margin-left:47px;font-size:13.5px;align-items:center}.lr .lines i{width:9px;height:9px;border-radius:3px}.lr .lines .sub{padding-top:7px;font-weight:600}.lr .arm{margin-left:47px}.lr .vaz{color:var(--muted);font-size:13px;grid-column:2/-1}
+.arm{border:0;padding:10px 12px;background:var(--goldbg);border-radius:9px;font-size:13px;color:var(--ink)}
+.note{font-size:12.5px;margin:12px 4px 0}.faixa-gratis{display:none}
+/* demais telas */
+.step{padding:18px}.step-h b{display:none}.step-h h3{font-size:14.5px}.mp-opt{border-radius:10px;padding:11px 12px;background:var(--surface)}.mp-opt b{font-size:13.5px;font-weight:600}.drop{border-radius:12px}.cost{border-radius:7px;font-weight:600}.opt{border-radius:10px}
+.pack .q,.bal .big{background:none;border:0;padding:0;box-shadow:none;font:600 30px/1.1 var(--disp)}.pack .tag{background:var(--gold);color:var(--on);border-radius:7px}.pack.pop{box-shadow:var(--sh)}.pack{padding:22px}
+.lock .blur{filter:blur(5px);opacity:.5}#telaApp .lock-card{padding-top:40px}.lock-box .valor{font:600 36px/1 var(--disp)}.lock-box{border-radius:14px}.lock-box .pill{display:none}
+.plano{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px;margin-bottom:14px;flex-wrap:wrap}.plano h2{font-size:15px}.plano p{margin:2px 0 0;color:var(--muted)}
+.rx-hist,.rx-lista-p span{background:var(--surface);border-radius:9px}.badge-top{border-radius:8px;background:var(--goldbg);color:var(--gold2)}.out-h b{text-transform:none;letter-spacing:0}
+#abaLoja .seg,#abaLoja .seg button{border-radius:8px}#pVende .chip{border-radius:9px}.sw-c.on{box-shadow:0 0 0 2px var(--c)}
+@media(max-width:1180px){.grade{grid-template-columns:1fr 1fr}.grade .q:last-child{grid-column:1/-1}.lr>summary{grid-template-columns:minmax(130px,1fr) 112px 104px 16px}.lr .stack{display:none}}
+@media(max-width:900px){
+ #telaApp .app-top .wrap{grid-template-columns:auto minmax(0,1fr) auto;padding:0 10px;gap:8px}#telaApp .marca.mob b{display:none}#telaApp .creds{padding:8px 4px;font-size:12.5px}
+ .side{top:auto;height:auto;background:var(--surface);backdrop-filter:none;padding:4px 4px calc(4px + env(safe-area-inset-bottom));overflow:visible}.side .tab{font-size:10.5px;padding:6px 2px;color:var(--muted)}.side .tab.on{color:var(--ink)}.side .tab.so-pc{display:none}
+ main.app{padding:16px 14px 90px}.calc,.grade,.comeco{grid-template-columns:minmax(0,1fr)}.comeco{padding:20px;gap:16px}.lr>summary{padding:14px;gap:10px;grid-template-columns:minmax(0,1fr) auto auto}.lr .seta{display:none}.lr .det{padding:0 14px 16px}.lr .lines,.lr .arm{margin-left:0}.lr .pr b{font-size:19px}.lr .quem small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:120px}
+}
+@media(max-width:520px){#telaApp .creds .rot{display:none}.lr .quem .mp-logo{transform:scale(.85)}}
+
+#telaApp .marca.mob{display:flex;margin:0}#telaApp .marca.mob img{width:28px;height:28px}
+#telaApp footer.site{padding:18px 0}#telaApp footer.site .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1240px;padding:0 28px;color:var(--muted)}
+#telaApp .creds .rot{margin-left:-4px}.aceite{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink2)}.aceite input{margin-top:3px;accent-color:var(--gold)}
+@media(max-width:900px){#telaApp footer.site{padding-bottom:84px}}
+@media(max-width:900px){.studio{grid-template-columns:minmax(0,1fr)}.page-h{flex-wrap:nowrap}.page-h h1{min-width:0}.tb th,.tb td{padding-left:10px;padding-right:10px}.tb td:first-child b{white-space:normal;display:block;min-width:130px}}
+
+/* ======== PÁGINA DE VENDA (26/12/2026) ======== */
+.lp{color-scheme:light;--ink:#171613;--ink2:#3d3b36;--muted:#5f5c54;--line:#e2dfd6;--line2:#cfcbc0;--surface:#fff;--surface2:#f4f2ec;--gold:#e0b04a;--on:#171613;background:#fff;color:var(--ink);font-size:16px;overflow-x:clip}
+.lp .wrap{max-width:1180px;padding:0 24px}.lp h1,.lp h2{font-weight:700;letter-spacing:-.035em;line-height:1.06;text-wrap:balance}
+.lp .btn{border-radius:10px;padding:12px 18px;font-size:15px;font-weight:600}.lp .btn.gold{background:var(--ink);color:#fff}.lp .btn.gold:hover{background:#33312b;filter:none}
+.lp-nav{position:sticky;top:0;z-index:30;background:#171613;color:#f2efe7}.lp-nav .wrap{display:flex;align-items:center;height:68px;gap:28px}.lp-nav nav{display:flex;gap:24px;margin-left:auto;font-size:15px}.lp-nav nav a{text-decoration:none}.lp-nav nav a:hover{text-decoration:underline;text-underline-offset:4px}.lp-nav .lnk{background:none;border:0;cursor:pointer;font-weight:600;padding:10px 0}
+.lp-ab{background:#171613;color:#f2efe7;padding:52px 0 72px}.lp-ab .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:56px;align-items:center}.lp-ab h1{font-size:clamp(38px,5vw,64px)}.lp-ab .p{font-size:18px;line-height:1.55;margin:22px 0 28px;max-width:44ch}.lp-ab .p{color:#c9c4b7}.lp-ab .p b{font-weight:600;color:#fff}.lp-ab h1 em{font-style:normal;color:var(--gold)}.lp-ab .btn.gold,.lp-nav .btn.gold,.lp-z .btn.gold{background:var(--gold);color:var(--on)}.lp-ab .btn.gold:hover,.lp-nav .btn.gold:hover{background:#ecc163}.lp-ab .val{color:#c9c4b7;margin:14px 0 0;font-size:14.5px}
+.sim{background:#fff;color:var(--ink);border-radius:18px;padding:24px;box-shadow:none}.sim-mp{display:flex;gap:6px;flex-wrap:wrap}.sim-mp button{display:flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:7px 12px 7px 7px;font-size:13.5px;font-weight:600;cursor:pointer}.sim-mp button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.sim-n{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0 6px}.sim-n span{display:block;font-size:14px;color:var(--muted)}.sim-n b{font-size:clamp(30px,3.6vw,44px);font-weight:700;letter-spacing:-.04em;line-height:1.1}.sim-n div:last-child b{color:#1f6b3f}
+.sim>svg{display:block;width:100%;height:170px;overflow:visible;touch-action:none;cursor:ew-resize}.sim input[type=range]{width:100%;height:32px;margin:4px 0 0;accent-color:var(--ink);cursor:pointer}
+.sim-d{min-height:66px;margin:10px 0 0;padding:12px 14px;border-radius:10px;background:var(--surface2);font-size:14.5px;line-height:1.45;display:flex;align-items:center}.sim-d.cai{background:#fbe4df;color:#7c1f13}.sim-d button{border:0;background:none;padding:0;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer;color:inherit}
+.lp-s{padding:96px 0}.lp-s h2,.lp-t h2{font-size:clamp(30px,3.9vw,48px)}.lp-s .sub,.lp-t .sub{color:var(--muted);font-size:17px;margin:14px 0 0;max-width:58ch}
+.lp-c .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:center}.lp-c .ctl{display:grid;gap:18px;margin-top:28px;max-width:340px}.lp-c label{font-size:15px;font-weight:600;display:grid;gap:4px}.lp-c label span{display:flex;justify-content:space-between}.lp-c input{width:100%;height:30px;accent-color:var(--ink)}
+.cmp{border-top:2px solid var(--ink)}.cmp div{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:16px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}.cmp b{font-size:17px}.cmp small{display:block;color:var(--muted);font-size:14px}.cmp strong{font-size:clamp(24px,3vw,34px);font-weight:700;letter-spacing:-.035em}
+.lp-t{background:#efe9da;padding:96px 0 0;overflow:hidden}.lp-t figure{margin:44px 0 0}.lp-t img{display:block;width:100%;height:auto;border-radius:14px 14px 0 0;box-shadow:0 0 0 1px rgba(23,22,19,.12)}.lp-t figcaption{color:var(--muted);font-size:13.5px;margin-bottom:12px}
+.lp-i .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0 72px}.lp-i h2{grid-column:1/-1;margin-bottom:28px}.lp-i article{border-top:1px solid var(--line2);padding:22px 0 30px}.lp-i h3{font-size:20px;font-weight:700}.lp-i p{color:var(--muted);margin:8px 0 0;line-height:1.55}
+.lp-p{background:var(--surface2)}.lp-p .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:start}.lp-p .preco{font-size:clamp(64px,10vw,124px);font-weight:700;letter-spacing:-.06em;line-height:.95;margin:10px 0 22px}.lp-p .preco sup{font-size:.36em;letter-spacing:-.03em;vertical-align:1.25em;margin-right:4px}.lp-p ul{list-style:none;padding:0;margin:24px 0 28px;display:grid;gap:10px}.lp-p li{display:flex;gap:10px;align-items:flex-start}.lp-p li svg{flex:none;margin-top:4px}
+.rec h3{font-size:18px;font-weight:700}.rec p{color:var(--muted);margin:6px 0 16px;font-size:15px}.rec div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid var(--line2)}.rec small{display:block;color:var(--muted);font-size:14px}.rec div>b{white-space:nowrap}
+.lp-f .wrap{display:grid;grid-template-columns:.7fr 1.3fr;gap:64px}.lp-f details{border-top:1px solid var(--line2);padding:18px 0}.lp-f details:last-child{border-bottom:1px solid var(--line2)}.lp-f summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}.lp-f summary::-webkit-details-marker{display:none}.lp-f summary:after{content:"+";font-weight:400;font-size:22px;line-height:1}.lp-f details[open] summary:after{content:"–"}.lp-f details p{color:var(--muted);line-height:1.6;margin:10px 0 0;max-width:62ch}
+.lp-z{background:#171613;color:#f2efe7;padding:80px 0}.lp-z .wrap{display:flex;align-items:center;justify-content:space-between;gap:32px;flex-wrap:wrap}.lp-z h2{font-size:clamp(30px,4.4vw,54px);max-width:15ch}.lp footer{padding:28px 0 40px;color:var(--muted);font-size:13.5px}.lp footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.lp :focus-visible{outline-color:var(--gold)}
+@media(max-width:900px){.lp-nav nav{display:none}.lp-nav .lnk{margin-left:auto}.lp-ab{padding:28px 0 48px}.lp-ab .wrap,.lp-c .wrap,.lp-p .wrap,.lp-f .wrap,.lp-i .wrap{grid-template-columns:minmax(0,1fr);gap:32px}.lp-i .wrap{gap:0}.lp-s{padding:64px 0}.lp-t{padding-top:64px}.lp-t figure{width:190%;margin-top:28px}.sim{padding:18px}.sim-mp button span:last-child{display:none}.sim-mp button{padding:7px}.lp-ab .p{font-size:17px;margin:16px 0 22px}}
+@media(max-width:480px){.lp .wrap{padding:0 18px}.lp-nav .btn{padding:10px 14px}}
+.lp-t h2{max-width:22ch}.sim.cai .sim-n div:last-child b{color:#b83427}
+
 </style>
 </head>
 <body>
 
-<!-- ================= LANDING ================= -->
+<!-- ================= PÁGINA DE VENDA ================= -->
 <div id="telaEntrar" class="lp hidden">
-  <div class="grid-bg"></div>
-  <header class="nav" id="nav"><div class="wrap">
-    <a class="marca" href="#topo"><img src="data:image/jpeg;base64,{{LOGO}}" alt="LB Marketplace"><b>LB <span>Precifica</span></b></a>
-    <nav class="nav-links"><a href="#recursos">Recursos</a><a href="#como">Como funciona</a><a href="#precos">Preços</a><a href="#duvidas">Dúvidas</a></nav>
-    <div class="nav-r"><button class="lnk" data-entrar>Entrar</button><button class="btn gold pill" data-entrar>Assinar {{ARROW}}</button></div>
+  <header class="lp-nav"><div class="wrap">
+    <a class="marca" href="#topo"><img src="data:image/jpeg;base64,{{LOGO}}" alt=""><b>LB <span>Precifica</span></b></a>
+    <nav><a href="#comparar">Comparar</a><a href="#painel">O painel</a><a href="#precos">Preço</a><a href="#duvidas">Dúvidas</a></nav>
+    <button class="lnk" data-entrar>Entrar</button><button class="btn gold" data-entrar>Assinar</button>
   </div></header>
 
-  <section class="hero" id="topo"><div class="wrap">
-    <h1>Descubra o <span class="serif">preço certo</span><br>antes de anunciar.</h1>
-    <p class="sub">Coloque seu custo e veja na hora quanto cobrar em cada marketplace, com <b>todas as taxas de 2026</b> já descontadas. E crie título, descrição e fotos do anúncio com IA. R$ 19,99 por mês, sem fidelidade.</p>
-    <div class="hero-ctas">
-      <button class="btn gold pill lg" data-entrar>Assinar por R$ 19,99/mês {{ARROW}}</button>
-      <a class="btn pill lg" href="#como" style="background:rgba(255,255,255,.04)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 4 14 8-14 8z"/></svg>Ver como funciona</a>
-    </div>
-    <div class="trust">
-      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M13 2 3 14h9l-1 8 10-12h-9z"/></svg>Pix, boleto ou cartão</span>
-      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>Taxas oficiais atualizadas</span>
-      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m12 3 1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></svg>IA pra criar o anúncio</span>
-    </div>
+  <section class="lp-ab" id="topo"><div class="wrap">
+    <div><h1>Um centavo a mais e você recebe <em>R$&nbsp;6,69 a&nbsp;menos.</em></h1>
+      <p class="p">Na Shopee, vender a <b>R$ 79,99</b> deixa R$ 59,49 com você. A <b>R$ 80,00</b>, só R$ 52,80. Cada marketplace tem degraus assim. A LB Precifica acha o preço certo antes de você anunciar.</p>
+      <button class="btn gold lg" data-entrar>Assinar por R$ 19,99</button><p class="val">30 dias de acesso, sem fidelidade.</p></div>
+    <div class="sim" id="sim"><div class="sim-mp" id="simMp"></div>
+      <div class="sim-n"><div><span>Você vende por</span><b class="num" id="simP"></b></div><div><span>Fica com você</span><b class="num" id="simR"></b></div></div>
+      <svg id="simG" viewBox="0 0 520 170" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <input type="range" id="simV" min="5000" max="12000" step="1" value="8000" aria-label="Preço de venda">
+      <p class="sim-d" id="simD" aria-live="polite"></p></div>
   </div></section>
 
-  <div class="marq" style="margin-top:40px"><div class="marq-track" id="marq1"></div></div>
-  <div class="marq rev"><div class="marq-track" id="marq2"></div></div>
-
-  <section class="sec" id="como"><div class="wrap">
-    <div class="sec-h reveal"><span class="kick">Como funciona</span><h2>Do custo ao anúncio em <span class="serif">3 passos</span></h2><p>Sem planilha, sem conta de cabeça, sem descobrir o prejuízo no extrato.</p></div>
-    <div class="cf-video reveal"><video id="cfVideo" muted playsinline loop preload="none" poster="como-funciona.jpg" aria-label="Vídeo: como funciona o LB Precifica em 3 passos"><source src="como-funciona.mp4" type="video/mp4"></video><button type="button" class="cf-som" id="cfSom" aria-label="Ligar o som"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4z"/><path id="cfSomX" d="m23 9-6 6M17 9l6 6"/></svg><span>Ligar som</span></button></div>
-    <div class="steps">
-      <div class="stp reveal"><span class="n">1</span><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3>Coloque seus custos</h3><p>Custo do produto, embalagem, imposto e quanto quer ganhar. Liga cupom, oferta relâmpago, Ads e afiliados se usar.</p></div>
-      <div class="stp reveal"><span class="n">2</span><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><h3>Veja o preço em cada canal</h3><p>Os 4 marketplaces lado a lado, com cada taxa descontada e o lucro real que sobra. O melhor canal aparece em destaque.</p></div>
-      <div class="stp reveal"><span class="n">3</span><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3 1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></svg></div><h3>Crie o anúncio com IA</h3><p>Mande a foto e a descrição: a IA devolve título, descrição e fotos profissionais nas regras de cada marketplace.</p></div>
-    </div>
+  <section class="lp-s lp-c" id="comparar"><div class="wrap">
+    <div><h2>O mesmo produto, quatro preços diferentes</h2><p class="sub">Mexa no custo e no lucro. Os preços já saem com as taxas de cada marketplace descontadas.</p>
+      <div class="ctl"><label><span>Custo do produto <b class="num" id="cmpCt"></b></span><input type="range" id="cmpC" min="10" max="120" step="1" value="30"></label><label><span>Lucro sobre a venda <b class="num" id="cmpLt"></b></span><input type="range" id="cmpL" min="5" max="35" step="1" value="20"></label></div></div>
+    <div class="cmp num" id="cmp"></div>
   </div></section>
 
-  <section class="sec" id="recursos" style="padding-top:0"><div class="wrap">
-    <div class="sec-h reveal"><span class="kick">Recursos</span><h2>Feita por quem <span class="serif">vive</span> de marketplace</h2><p>As mesmas regras que a LB Marketplace usa pra gerir dezenas de lojas, numa ferramenta simples.</p></div>
-    <div class="bento">
-      <div class="bx w4 reveal"><span class="kick">Comparação</span><h3>Os 4 marketplaces lado a lado</h3><p>Vestido com custo de R$ 30, 6% de imposto e 20% de lucro. Veja quanto cobrar em cada um:</p>
-        <div class="demo demo-rows">
-          <div class="demo-row win">{{L_TIKTOK_30}}<span class="nm">TikTok Shop</span><span class="pr">R$ 52,99</span><span class="lc">+ R$ 10,63</span></div>
-          <div class="demo-row">{{L_SHEIN_30}}<span class="nm">Shein</span><span class="pr">R$ 62,99</span><span class="lc">+ R$ 12,61</span></div>
-          <div class="demo-row">{{L_ML_30}}<span class="nm">Mercado Livre</span><span class="pr">R$ 63,99</span><span class="lc">+ R$ 12,94</span></div>
-          <div class="demo-row">{{L_SHOPEE_30}}<span class="nm">Shopee</span><span class="pr">R$ 63,99</span><span class="lc">+ R$ 12,85</span></div>
-        </div><div class="glow"></div></div>
-      <div class="bx w2 reveal"><span class="kick">Do jeito certo</span><h3>Taxa descontada, nunca somada</h3><p>O marketplace cobra em cima do preço de venda. Somar a taxa ao custo faz você vender barato. Aqui o preço já sai certo.</p><div class="big-num"><span class="serif">100%</span></div><p style="margin-top:6px;font-size:13.5px">das taxas descontadas do preço de venda</p></div>
-      <div class="bx w2 reveal"><span class="kick">Atualizada</span><h3>Taxas oficiais de 2026</h3><p>Comissão por faixa de preço da Shopee (CNPJ e CPF), comissão real da categoria no Mercado Livre, TikTok Shop e Shein.</p><div class="mplogos">{{L_SHOPEE_44}}{{L_ML_44}}{{L_TIKTOK_44}}{{L_SHEIN_44}}</div></div>
-      <div class="bx w4 reveal"><span class="kick">Inteligência artificial</span><h3>Anúncio pronto em segundos</h3><p>Título com as palavras que o cliente busca, descrição completa e fotos profissionais a partir da sua foto, sem inventar o que o produto não tem.</p>
-        <div class="ai-demo">
-          <div class="t"><small>Título · Shopee</small>Vestido Midi Feminino Tule Com Forro Alça Regulável Elegante Festa Casamento Madrinha</div>
-          <div class="t" style="grid-column:auto"><small>Mercado Livre</small>Vestido Midi Feminino Tule Forro Alça Regulável</div>
-          <div class="t" style="grid-column:auto"><small>Fotos</small>Modelo, detalhe do tecido e capa no formato de cada marketplace</div>
-        </div><div class="glow"></div></div>
-      <div class="bx w6 reveal rx-lp"><div><span class="kick">Raio-X do anúncio</span><h3>Descubra o que está travando as vendas do seu anúncio</h3><p>A IA olha a capa, as fotos, o título, a descrição, o preço e o estoque e dá uma nota de 0 a 100, com as 3 mudanças que mais aumentam as vendas e o título certo pro seu marketplace.</p></div>
-        <div class="rx-lp-demo"><div class="rx-lp-ring"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="10"/><circle cx="60" cy="60" r="50" fill="none" stroke="#e8a948" stroke-width="10" stroke-linecap="round" stroke-dasharray="314.2" stroke-dashoffset="119.4" transform="rotate(-90 60 60)"/></svg><b>62</b></div>
-          <div class="rx-lp-bars"><span><i>Capa</i><em style="--w:48%;--c:#ff6b5b"></em></span><span><i>Título</i><em style="--w:82%;--c:#9be07a"></em></span><span><i>Fotos</i><em style="--w:55%;--c:#e8a948"></em></span><span><i>Oferta</i><em style="--w:90%;--c:#3fbf7a"></em></span></div></div>
-        <div class="glow"></div></div>
-    </div>
+  <section class="lp-t" id="painel"><div class="wrap"><h2>A taxa mudou? O painel mostra qual preço ficou velho</h2><p class="sub">Salve seus produtos e veja a margem em cada marketplace, pra onde vai cada R$ 100 vendidos e quais preços precisam subir.</p>
+    <figure><figcaption>Tela do painel com produtos de exemplo.</figcaption><img src="painel.jpg" width="1280" height="800" loading="lazy" alt="Painel da LB Precifica com margem por marketplace, divisão do preço e preços pra ajustar"></figure></div></section>
+
+  <section class="lp-s lp-i"><div class="wrap"><h2>Do preço ao anúncio pronto</h2>
+    <article><h3>Frete do Mercado Livre pelo peso</h3><p>Entra na conta em qualquer preço, pelo peso ou pelo tamanho da caixa e pela sua reputação. É uma taxa fácil de esquecer.</p></article>
+    <article><h3>Cupom, relâmpago, Ads e afiliado</h3><p>Ligue o que você usa e o preço já sobe o necessário pra promoção não comer o lucro.</p></article>
+    <article><h3>Título, descrição e fotos com IA</h3><p>A partir da sua foto e do que você contar do produto, nas regras da Shopee, do Mercado Livre e do TikTok Shop.</p></article>
+    <article><h3>Raio-X do anúncio</h3><p>Nota de 0 a 100 pra capa, fotos, título, descrição e oferta, com o que mudar primeiro.</p></article>
   </div></section>
 
-  <section class="sec" id="precos" style="padding-top:0"><div class="wrap">
-    <div class="sec-h reveal"><span class="kick">Preço</span><h2>Um plano só</h2><p>A calculadora completa e 30 créditos de IA todo mês.</p></div>
-    <div class="pricing">
-      <div class="plan reveal">
-        <h3>LB Precifica completa</h3>
-        <div class="valor">R$ 19,99<small>por mês · sem fidelidade</small></div>
-        <ul>
-          <li>{{CHECK}}Calculadora dos 4 marketplaces, sem limite de uso</li>
-          <li>{{CHECK}}Taxas oficiais de 2026, sempre atualizadas</li>
-                    <li>{{CHECK}}30 créditos de IA por mês</li>
-          <li>{{CHECK}}Renova só quando você pagar</li>
-        </ul>
-        <button class="btn gold pill lg" style="width:100%" data-entrar>Assinar {{ARROW}}</button>
-      </div>
-      <div class="packs-lp reveal">
-        <h3>Recarga de créditos de IA</h3>
-        <p>Pra criar fotos, textos e Raio-X do anúncio. Compra quando quiser, os créditos não vencem.</p>
-        <div class="pk-line"><div><b>100 créditos</b><span>10 fotos ou 50 textos</span></div><div class="v">R$ 19,90</div></div>
-        <div class="pk-line"><div><b>300 créditos</b><span>30 fotos ou 150 textos</span></div><div class="v">R$ 49,90</div></div>
-        <div class="pk-line"><div><b>700 créditos</b><span>70 fotos ou 350 textos</span></div><div class="v">R$ 99,90</div></div>
-        <div class="custos"><div><b>10 créditos</b>por foto profissional</div><div><b>2 créditos</b>por título + descrição</div></div>
-      </div>
-    </div>
+  <section class="lp-s lp-p" id="precos"><div class="wrap">
+    <div><h2>Um plano só</h2><p class="preco num"><sup>R$</sup>19,99</p><p class="sub" style="margin:0">por 30 dias. Você renova se quiser.</p>
+      <ul><li>{{CHECK}}Calculadora dos 4 marketplaces, sem limite</li><li>{{CHECK}}Painel com seus produtos e aviso de preço velho</li><li>{{CHECK}}30 créditos de IA todo mês</li></ul>
+      <button class="btn gold lg" data-entrar>Assinar agora</button></div>
+    <div class="rec"><h3>Mais créditos de IA, só se precisar</h3><p>Foto usa 10 créditos, título com descrição usa 2 e o Raio-X usa 5. Não vencem.</p>
+      <div><span><b>100 créditos</b><small>10 fotos ou 50 textos</small></span><b>R$ 19,90</b></div><div><span><b>300 créditos</b><small>30 fotos ou 150 textos</small></span><b>R$ 49,90</b></div><div><span><b>700 créditos</b><small>70 fotos ou 350 textos</small></span><b>R$ 99,90</b></div></div>
   </div></section>
 
-  <section class="sec" id="duvidas" style="padding-top:0"><div class="wrap">
-    <div class="sec-h reveal"><span class="kick">Dúvidas</span><h2>Perguntas <span class="serif">frequentes</span></h2></div>
-    <div class="faq">
-      <details open><summary>Tem fidelidade?</summary><p>Não. São R$ 19,99 por 30 dias, com 30 créditos de IA. Quando vence, você renova se quiser.</p></details>
-      <details><summary>O que são os créditos de IA?</summary><p>São usados pra criar fotos profissionais (10 créditos), título e descrição (2 créditos) e o Raio-X do anúncio (5 créditos). A calculadora não usa créditos.</p></details>
-      <details><summary>As taxas são confiáveis?</summary><p>Seguimos as tabelas publicadas pelos marketplaces. No Mercado Livre a comissão vem direto da API oficial, pela categoria do seu produto. Quando um marketplace muda a regra, atualizamos a calculadora sem custo pra você.</p></details>
-      <details><summary>Por que as taxas são descontadas e não somadas?</summary><p>Porque o marketplace cobra em cima do preço de venda. Somar a taxa ao custo faz você vender barato demais. A LB Precifica acha o preço em que, depois de tirar todas as taxas, sobra exatamente o que você quer.</p></details>
-      <details><summary>Posso usar em mais de um aparelho?</summary><p>Sim, mas um de cada vez. Ao entrar em outro aparelho, o anterior é desconectado. Isso protege sua conta contra compartilhamento.</p></details>
-      <details><summary>E se a IA falhar?</summary><p>Os créditos voltam pra sua conta na hora. Você só paga pelo que foi gerado.</p></details>
-      <details><summary>Preciso de CNPJ?</summary><p>Não. A cobrança aceita CPF ou CNPJ, e a calculadora tem as regras de vendedor CPF e CNPJ da Shopee.</p></details>
-    </div>
-  </div></section>
+  <section class="lp-s lp-f" id="duvidas"><div class="wrap"><h2>Dúvidas</h2><div>
+    <details open><summary>De onde vêm as taxas?</summary><p>Das tabelas que a Shopee, o TikTok Shop e a Shein publicam para os vendedores. No Mercado Livre, a comissão da categoria e o frete vêm da API oficial. Última conferência: 26/12/2026. O frete por peça da Shein é uma estimativa que você pode trocar pelo valor do seu painel.</p></details>
+    <details><summary>Tem fidelidade?</summary><p>Não. São R$ 19,99 por 30 dias, com 30 créditos de IA. Quando vence, você renova se quiser.</p></details>
+    <details><summary>Preciso de CNPJ?</summary><p>Não. A calculadora tem as regras de vendedor CPF e CNPJ da Shopee, e o pagamento aceita os dois.</p></details>
+    <details><summary>Posso usar no celular e no computador?</summary><p>Sim, um de cada vez. Ao entrar em outro aparelho, o anterior é desconectado.</p></details>
+    <details><summary>E se a IA falhar?</summary><p>Os créditos voltam pra sua conta na hora.</p></details>
+  </div></div></section>
 
-  <section class="wrap"><div class="cta-final reveal">
-    <h2>Seu próximo anúncio<br>com o <span class="serif">preço certo.</span></h2>
-    <p>Entre com o Google, assine por R$ 19,99 e comece a calcular.</p>
-    <div style="display:flex;justify-content:center"><button class="g-btn" data-entrar style="width:auto;padding:15px 26px;border-radius:99px">{{GOOGLE}}Entrar com Google</button></div>
-    <p class="erro" id="avisoEntrar" style="margin:18px 0 0"></p>
-  </div></section>
-
-  <footer class="site"><div class="wrap"><span>LB Precifica é um produto da LB Marketplace Assessoria · CNPJ 58.943.847/0001-90</span><span>Shopee, Mercado Livre, TikTok Shop e Shein são marcas de seus respectivos donos.</span></div></footer>
+  <section class="lp-z"><div class="wrap"><h2>Confira o preço antes de anunciar.</h2><div><button class="g-btn" data-entrar style="width:auto;padding:14px 22px;box-shadow:none">{{GOOGLE}}Entrar com Google</button><p class="erro" id="avisoEntrar" style="margin:10px 0 0"></p></div></div></section>
+  <footer><div class="wrap"><span>LB Precifica é um produto da LB Marketplace Assessoria. CNPJ 58.943.847/0001-90</span><span>Shopee, Mercado Livre, TikTok Shop e Shein são marcas de seus donos.</span></div></footer>
 </div>
 
 <!-- ================= CADASTRO ================= -->
@@ -793,49 +709,49 @@ main.app{max-width:1180px;padding-top:4px}
  <div class="studio">
   <aside class="side">
     <a class="marca"><img src="data:image/jpeg;base64,{{LOGO}}" alt=""><b>LB <span>Precifica</span></b></a>
-    <button class="side-loja" id="sideLoja" type="button"><span class="dotc"></span><span><small>Sua loja</small><b id="sideLojaNome">Configurar minha loja</b></span></button>
+    <button class="side-loja" id="sideLoja" type="button"><span class="dotc" id="sideIni">L</span><span><small>Sua loja</small><b id="sideLojaNome">Configurar minha loja</b></span></button>
     <nav class="tabs">
-      <small class="side-lbl">Preço</small>
-      <button class="tab on" data-aba="calc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h8M8 16h3"/></svg><span>Calculadora</span></button>
-      <button class="tab" data-aba="calculos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg><span>Meus cálculos</span></button>
+      <button class="tab on" data-aba="inicio"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Início</span></button>
+      <button class="tab" data-aba="calc"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h8M8 16h3"/></svg><span>Calculadora</span></button>
+      <button class="tab" data-aba="calculos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg><span>Produtos</span></button>
       <small class="side-lbl">Criar</small>
       <button class="tab" data-aba="ia"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3 1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></svg><span>Anúncio com IA</span></button>
       <button class="tab" data-aba="raiox"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M3 12h18"/></svg><span>Raio-X</span></button>
       <small class="side-lbl">Conta</small>
-      <button class="tab" data-aba="loja"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l1.5-5h15L21 9M3 9h18M3 9v11h18V9M9 20v-6h6v6"/></svg><span>Minha loja</span></button>
-      <button class="tab" data-aba="creditos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4"/></svg><span>Créditos</span></button>
+      <button class="tab so-pc" data-aba="loja"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l1.5-5h15L21 9M3 9h18M3 9v11h18V9M9 20v-6h6v6"/></svg><span>Minha loja</span></button>
+      <button class="tab so-pc" data-aba="creditos"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.5 1.5 0 0 1 0 3h-3a1.5 1.5 0 0 0 0 3h4"/></svg><span>Plano e créditos</span></button>
     </nav>
     <div class="side-cred"><small>Créditos de IA</small><b class="num" id="saldoSide">—</b><button class="btn gold sm" id="btnRecarregar" type="button">Recarregar</button></div>
   </aside>
   <div class="studio-main">
   <header class="app-top"><div class="wrap">
     <a class="marca mob"><img src="data:image/jpeg;base64,{{LOGO}}" alt=""><b>LB <span>Precifica</span></b></a>
+    <div class="busca" id="busca"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="buscaTxt" type="search" placeholder="Buscar produto" aria-label="Buscar produto salvo" autocomplete="off"><div class="achados hidden" id="achados"></div></div>
     <div class="user">
+      <button class="ic-b" id="btnTema" type="button" aria-label="Trocar entre claro e escuro"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z"/></svg></button>
       <span class="creds" id="saldo" title="Seus créditos de IA">—</span>
       <div class="menu"><button class="btn ghost" id="btnMenu" style="padding:0" aria-label="Conta"><img class="avatar" id="avatar" alt=""></button>
-        <div class="menu-box hidden" id="menuBox"><div class="who"><b id="menuNome"></b><span id="menuEmail" style="color:var(--muted)"></span></div><button id="btnSair">Sair da conta</button></div></div>
+        <div class="menu-box hidden" id="menuBox"><div class="who"><b id="menuNome"></b><span id="menuEmail" style="color:var(--muted)"></span></div><button id="mLoja">Minha loja</button><button id="mPlano">Plano e créditos</button><button id="btnSair">Sair da conta</button></div></div>
     </div>
   </div></header>
 
   <main class="app wrap">
+    <!-- INÍCIO -->
+    <section id="abaInicio" class="hidden"><div class="page-h"><h1 id="iniTit">Início</h1><button class="btn gold" type="button" data-novo>Calcular produto</button></div><div id="iniCorpo"></div></section>
     <!-- CALCULADORA -->
-    <section id="abaCalc">
-      <div class="st-hero">
-        <span class="badge-top" id="calcSaud"><span class="dotc"></span>Calculadora da sua loja</span>
-        <h1>Qual o preço <span class="serif">certo</span>?</h1>
-        <p>Shopee, Mercado Livre, TikTok Shop e Shein lado a lado. As taxas saem do preço, do jeito que o marketplace cobra.</p>
-      </div>
+    <section id="abaCalc" class="hidden">
+      <div class="page-h"><h1>Calculadora</h1></div><span class="hidden" id="calcSaud"></span>
       <div id="calcWrap">
       <div class="calc">
         <div id="calcForm">
           <div class="prompt">
-            <div class="seg" id="calcModo"><button data-m="lucro" class="on">Quero lucrar</button><button data-m="receber">Quero receber</button><button data-m="preco">Já tenho o preço</button></div>
+            <div class="seg" id="calcModo"><button data-m="lucro" class="on">Quero lucrar</button><button data-m="receber">Quero receber</button><button data-m="preco">Tenho o preço</button></div>
             <div class="prompt-g">
-              <label class="f big" id="campoMeta"><span id="metaRot">Lucro desejado</span><div class="inp"><input id="cMeta" type="number" inputmode="decimal" min="0" step="0.5" value="20"><select id="cMetaTipo" style="width:142px;flex:none;border-left:1px solid var(--line)"><option value="pct">% da venda</option><option value="rs">R$ fixo</option></select></div></label>
+              <label class="f big" id="campoMeta"><span id="metaRot">Quanto você quer lucrar</span><div class="inp"><input id="cMeta" type="number" inputmode="decimal" min="0" step="0.5" value="20"><select id="cMetaTipo" style="width:142px;flex:none;border-left:1px solid var(--line)"><option value="pct">% da venda</option><option value="rs">R$ fixo</option></select></div></label>
               <label class="f big hidden" id="campoReceber"><span>Quero receber por venda</span><div class="inp"><em>R$</em><input id="cReceber" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0,00"></div></label>
               <label class="f big hidden" id="campoPreco"><span>Preço de venda</span><div class="inp"><em>R$</em><input id="cPreco" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0,00"></div></label>
               <label class="f big"><span>Custo do produto</span><div class="inp"><em>R$</em><input id="cCusto" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0,00"></div></label>
-              <label class="f big wide"><span>Nome do produto <i>(acha a taxa do Mercado Livre)</i></span><div class="inp"><input id="cProduto" placeholder="Ex.: vestido midi tule"></div><div class="cat-ml" id="notaMl"></div></label>
+              <label class="f big wide"><span>Nome do produto <i>(acha a comissão do Mercado Livre)</i></span><div class="inp"><input id="cProduto" placeholder="Ex.: vestido midi tule"></div><div class="cat-ml" id="notaMl"></div></label>
             </div>
             <div class="pills-row"><div class="pills" id="calcPills"></div><button class="btn ghost sm" type="button" id="btnAjustes">Ajustes<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg></button></div>
           </div>
@@ -876,9 +792,7 @@ main.app{max-width:1180px;padding-top:4px}
           </div>
         </div>
         <div class="res-area">
-          <div class="res-bar"><b>Resultado</b><button class="btn sm" type="button" id="btnSalvarCalc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M19 21 12 16l-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>Salvar cálculo</button></div>
-          <div class="best hidden" id="melhor"></div>
-          <div class="res-grid" id="resultados"></div>
+          <div class="q quadro-res"><div class="qr-h"><div><h2 id="melhor">Resultado</h2><p id="melhorSub">Preencha o custo pra ver o preço em cada marketplace.</p></div><button class="btn" type="button" id="btnSalvarCalc">Salvar produto</button></div><div id="resultados"></div></div>
           <p class="note">Taxas conferidas em 26/12/2026. Shopee: 20% + R$ 4,50 até R$ 79,99 e 14% + R$ 16, R$ 20 ou R$ 26 acima. Mercado Livre: comissão da categoria mais o frete do vendedor, pelo peso e pelo preço. TikTok Shop: 10% + R$ 4 abaixo de R$ 50 e 6% + R$ 6 a partir daí. Shein: 20% em roupa feminina e 18% no resto; o frete por peça é uma estimativa, troque pelo valor do seu painel.</p>
         </div>
       </div>
@@ -887,8 +801,8 @@ main.app{max-width:1180px;padding-top:4px}
 
     <!-- MEUS CÁLCULOS -->
     <section id="abaCalculos" class="hidden">
-      <div class="page-h"><div><h1>Meus <span class="serif">cálculos</span></h1><p>Os preços que você salvou. Abra pra recalcular com as taxas de hoje.</p></div></div>
-      <div class="calc-list" id="listaCalculos"></div>
+      <div class="page-h"><div><h1>Produtos</h1></div><button class="btn gold" type="button" data-novo>Calcular produto</button></div>
+      <div id="listaCalculos"></div>
     </section>
     <!-- IA -->
     <section id="abaIa" class="hidden">
@@ -928,7 +842,7 @@ main.app{max-width:1180px;padding-top:4px}
 
     <!-- CRÉDITOS -->
     <section id="abaCreditos" class="hidden">
-      <div class="page-h"><div><h1>Créditos de IA</h1><p>Recarregue quando precisar. Créditos não vencem.</p></div></div>
+      <div class="page-h"><div><h1>Plano e créditos</h1></div></div><div class="panel plano" id="planoBox"></div>
       <div class="panel bal"><div><div class="lbl">Seu saldo</div><div class="big num" id="saldoGrande">—</div></div>
         <div class="eq"><div><b>10 créditos</b>1 foto profissional</div><div><b>2 créditos</b>título + descrição</div></div></div>
       <div class="packs" id="pacotes"></div>
@@ -936,7 +850,7 @@ main.app{max-width:1180px;padding-top:4px}
     </section>
     <!-- RAIO-X -->
     <section id="abaRaiox" class="hidden">
-      <div class="page-h"><div><h1>Raio-<span class="serif">X</span> do anúncio</h1><p>Descubra o que está travando as vendas do seu anúncio. A IA olha as fotos de verdade e confere as regras de cada marketplace.</p></div></div>
+      <div class="page-h"><div><h1>Raio-X do anúncio</h1><p>Descubra o que está travando as vendas do seu anúncio. A IA olha as fotos de verdade e confere as regras de cada marketplace.</p></div></div>
       <div id="rxForm" class="rx-grid">
         <div class="panel">
           <div class="step"><div class="step-h"><b>1</b><div><h3>Onde está o anúncio?</h3><p>Cada marketplace tem regra própria de título e foto.</p></div></div>
@@ -971,7 +885,7 @@ main.app{max-width:1180px;padding-top:4px}
         <aside class="panel gen">
           <h3>O Raio-X confere</h3>
           <div class="rx-lista-p"><span>Capa</span><span>Fotos</span><span>Título</span><span>Descrição</span><span>Preço e oferta</span><span>Estoque</span><span>Prova social</span></div>
-          <button class="btn gold lg" style="width:100%;margin-top:14px" id="btnRx" type="button">Fazer Raio-X — 5 créditos</button>
+          <button class="btn gold lg" style="width:100%;margin-top:14px" id="btnRx" type="button">Fazer Raio-X por 5 créditos</button>
           <p class="erro" id="avisoRx"></p>
           <div class="rules">
             <div>{{CHECK}}Nota de 0 a 100 e o que mais mexe nas vendas</div>
@@ -987,7 +901,7 @@ main.app{max-width:1180px;padding-top:4px}
 
     <!-- MINHA LOJA -->
     <section id="abaLoja" class="hidden">
-      <div class="page-h"><div><h1>Minha <span class="serif">loja</span></h1><p>Preencha uma vez. Vira o padrão de todo cálculo, e você só digita o custo e o lucro.</p></div></div>
+      <div class="page-h"><div><h1>Minha loja</h1><p>Preencha uma vez. Vira o padrão de todo cálculo, e você só digita o custo e o lucro.</p></div></div>
       <div class="loja-grid">
         <div class="panel">
           <div class="fs">
@@ -1004,7 +918,7 @@ main.app{max-width:1180px;padding-top:4px}
           </div>
           <div class="fs">
             <div class="fs-h"><b>3</b>Objetivo de sempre</div>
-            <div class="seg" id="pModo"><button type="button" data-m="lucro" class="on">Quero lucrar</button><button type="button" data-m="receber">Quero receber</button><button type="button" data-m="preco">Já tenho o preço</button></div>
+            <div class="seg" id="pModo"><button type="button" data-m="lucro" class="on">Quero lucrar</button><button type="button" data-m="receber">Quero receber</button><button type="button" data-m="preco">Tenho o preço</button></div>
             <label class="f" id="pMetaCampo"><span>Lucro desejado</span><div class="inp"><input id="pMeta" type="number" inputmode="decimal" min="0" step="0.5"><select id="pMetaTipo" style="width:142px;flex:none;border-left:1px solid var(--line)"><option value="pct">% da venda</option><option value="rs">R$ fixo</option></select></div></label>
           </div>
           <div class="fs">
@@ -1131,7 +1045,7 @@ $("formCadastro").onsubmit = async (e) => {
 // ---------- App ----------
 function pintarSaldo() {
   const t = perfil.iaIlimitada ? "IA ilimitada" : `${perfil.creditos ?? 0} créditos`;
-  $("saldo").innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m12 3 1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/></svg>${t}`;
+  $("saldo").innerHTML = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 10h6M9 14h6"/></svg>${perfil.iaIlimitada ? "IA ilimitada" : `${perfil.creditos ?? 0}<span class="rot">&nbsp;créditos</span>`}`;
   $("saldoGrande").textContent = perfil.iaIlimitada ? "Ilimitado" : String(perfil.creditos ?? 0);
   $("saldoSide").textContent = perfil.iaIlimitada ? "Ilimitado" : String(perfil.creditos ?? 0);
 }
@@ -1151,15 +1065,18 @@ async function carregarPerfil() {
 async function abrirApp() {
   mostrar("telaApp");
   try { await carregarPerfil(); } catch (e) { if (e.message !== "sessao") toast("Não deu pra carregar sua conta. Tente de novo em instantes."); return; }
+  irAba(perfil.calculadora ? "inicio" : "calc");
   await rxRetornoMl();
   const pago = new URLSearchParams(location.search).get("paid");
   if (pago) { history.replaceState(null, "", location.pathname); esperarPagamento(pago); }
   calcular();
 }
 function irAba(aba) {
+  if (perfil && !perfil.calculadora && (aba === "inicio" || aba === "calculos")) aba = "calc"; // sem plano: só a tela de assinatura
   document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("on", x.dataset.aba === aba));
-  for (const [a, sec] of [["calc", "abaCalc"], ["calculos", "abaCalculos"], ["ia", "abaIa"], ["raiox", "abaRaiox"], ["loja", "abaLoja"], ["creditos", "abaCreditos"]]) $(sec).classList.toggle("hidden", a !== aba);
-  if (aba === "calculos") carregarCalculos();
+  for (const [a, sec] of [["inicio", "abaInicio"], ["calc", "abaCalc"], ["calculos", "abaCalculos"], ["ia", "abaIa"], ["raiox", "abaRaiox"], ["loja", "abaLoja"], ["creditos", "abaCreditos"]]) $(sec).classList.toggle("hidden", a !== aba);
+  if (aba === "calculos" || aba === "inicio") carregarCalculos();
+  if (aba === "creditos") pintarPlano();
   if (aba === "loja") preencherLoja();
   if (aba === "raiox") { rxPintarHist(); rxMlStatus(); }
   window.scrollTo(0, 0);
@@ -1192,13 +1109,13 @@ function montarTrava() {
   $("btnComprarAcesso").onclick = () => comprar("mensal", "", $("avisoAcesso"), $("btnComprarAcesso"));
 }
 function montarPacotes() {
-  const lista = [["c100", ""], ["c300", "Mais escolhido"], ["c700", "Melhor preço"]];
+  const lista = [["c100", ""], ["c300", "Recomendado"], ["c700", "Melhor preço"]];
   $("pacotes").innerHTML = lista.map(([k, tag]) => { const p = precos?.[k]; if (!p) return "";
-    return `<div class="panel pack ${tag === "Mais escolhido" ? "pop" : ""}">${tag ? `<span class="tag">${tag}</span>` : ""}
+    return `<div class="panel pack ${tag === "Recomendado" ? "pop" : ""}">${tag ? `<span class="tag">${tag}</span>` : ""}
       <div class="q num">${p.creditos}</div><div class="ql">créditos</div>
       <div class="eqv">${Math.floor(p.creditos / 10)} fotos ou ${Math.floor(p.creditos / 2)} textos</div>
       <div class="pr">${brl(p.valor)}</div>
-      <button class="btn ${tag === "Mais escolhido" ? "gold" : "prim"}" data-pacote="${k}">Comprar</button>
+      <button class="btn ${tag === "Recomendado" ? "gold" : "prim"}" data-pacote="${k}">Comprar</button>
       <div class="unit">${brl(p.valor / (p.creditos / 10))} por foto</div></div>`; }).join("");
 }
 function mascaraDoc(e) { const d = e.target.value.replace(/\D/g, "").slice(0, 14);
@@ -1228,25 +1145,35 @@ async function esperarPagamento(id) {
   toast("Ainda não recebemos a confirmação. Se pagou por boleto, pode levar até 3 dias úteis.");
 }
 
-// ---------- Landing: faixas, menu e animações ----------
-const MQ1 = [["shopee","Vestido midi tule","Vendedor CNPJ",97.99],["ml","Tênis casual","Clássico · 1 kg",189.99,{peso:1}],["tiktok","Conjunto fitness","Sem programa de frete",79.99],["shein","Bolsa transversal","Comissão 18%",69.99,{shein:.18}],["shopee","Kit 3 camisetas","Vendedor CNPJ",119.99],["ml","Fone bluetooth","Premium",149.99,{ml:"premium",peso:.3}]];
-const MQ2 = [["tiktok","Body canelado","Com frete (+6%)",59.99,{ttFrete:true}],["shopee","Luminária LED","Vendedor CPF",64.99,{shopee:"cpf"}],["ml","Pijama americano","Clássico",89.99],["shein","Vestido estampado","Comissão 20%",74.99],["tiktok","Shorts linho","Sem programa de frete",54.99],["shopee","Capinha de celular","Vendedor CNPJ",29.99]];
-const mqCard = ([mp, nome, sub, p, x]) => { const t = TAXAS.calcular(mp, p, { custo: 0, peso: .5, shopee: "cnpj", ml: "classico", shein: .2, extras: 8, ...x }), w = (v) => (v / p * 100).toFixed(1); return `<div class="mc"><div class="mc-top">${LOGO[mp](34)}<div><b>${nome}</b><small>${NOMES[mp]} · ${sub}</small></div></div><div class="mc-p num">${brl(p)}<s>${brl(ate99(p * 1.3))}</s></div><div class="mc-bar"><i style="width:${w(t.comissao + t.fixa + t.frete)}%;background:#8d8576"></i><i style="width:${w(t.promo)}%;background:#e8a948"></i><i style="width:${w(t.recebe)}%;background:#3fbf7a"></i></div><div class="mc-f"><span>Recebe c/ cupom+oferta</span><b class="num">${brl(t.recebe)}</b></div></div>`; };
+// ---------- Página de venda: arrastar o preço e comparar ----------
+const LP_R = { custo: 0, emb: 0, oper: 0, imp: 0, extras: 0, peso: 0.5, shopee: "cnpj", ml: "classico", mlRep: "verde", shein: 0.2, sheinFrete: 4 };
 function montarLanding() {
-  $("marq1").innerHTML = [...MQ1, ...MQ1].map(mqCard).join(""); $("marq2").innerHTML = [...MQ2, ...MQ2].map(mqCard).join("");
-  const nav = $("nav"); addEventListener("scroll", () => nav.classList.toggle("sc", scrollY > 20), { passive: true });
-  const io = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 }) : null;
-  document.querySelectorAll(".reveal").forEach((el) => io ? io.observe(el) : el.classList.add("in"));
+  let mp = "shopee"; const MIN = 50, MAX = 120, W = 520, H = 170, rec = (P) => TAXAS.calcular(mp, P, LP_R).recebe;
+  const x = (P) => (P - MIN) / (MAX - MIN) * W, y = (v) => H - 14 - (v - rec(MIN)) / (rec(MAX) - rec(MIN)) * (H - 30);
+  const nomes = { shopee: "Shopee", ml: "Mercado Livre", tiktok: "TikTok Shop", shein: "Shein" };
+  $("simMp").innerHTML = MP4.map((m) => `<button type="button" data-mp="${m}" aria-pressed="${m === mp}" aria-label="${nomes[m]}">${LOGO[m](24)}<span>${nomes[m]}</span></button>`).join("");
+  const pintar = () => {
+    const P = Number($("simV").value) / 100, r = rec(P); let linha = "";
+    for (let c = MIN * 100; c <= MAX * 100; c += 25) { for (const k of c % 100 === 0 ? [c - 1, c] : [c]) if (k >= MIN * 100) linha += `${linha ? "L" : "M"}${x(k / 100).toFixed(1)} ${y(rec(k / 100)).toFixed(1)}`; }
+    $("simP").textContent = brl(P); $("simR").textContent = brl(r);
+    $("simG").innerHTML = `<path d="${linha}" fill="none" stroke="#171613" stroke-width="2.5" vector-effect="non-scaling-stroke"/><path d="M${x(P)} ${H}V${y(r)}" stroke="${TAXAS.armadilha(mp, P, LP_R) ? "#b83427" : "#1f6b3f"}" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M${x(P)} ${y(r)}h.01" stroke="${TAXAS.armadilha(mp, P, LP_R) ? "#b83427" : "#1f6b3f"}" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`;
+    const a = TAXAS.armadilha(mp, P, LP_R), d = $("simD"); d.classList.toggle("cai", !!a); $("sim").classList.toggle("cai", !!a);
+    d.innerHTML = a ? `<span>A <button type="button" data-p="${Math.round(a.P * 100)}">${brl(a.P)}</button> você receberia ${brl(a.ganho)} a mais. Esse preço passou de uma faixa de taxa.</span>` : `<span>${nomes[mp]}: taxas${mp === "ml" || mp === "shein" ? " e frete" : ""} levam ${brl(P - r)}, ${Math.round((P - r) / P * 100)}% da venda.</span>`;
+  };
+  $("simV").oninput = pintar;
+  $("simMp").onclick = (e) => { const b = e.target.closest("[data-mp]"); if (!b) return; mp = b.dataset.mp; [...$("simMp").children].forEach((k) => k.setAttribute("aria-pressed", k === b)); pintar(); };
+  $("simD").onclick = (e) => { const b = e.target.closest("[data-p]"); if (b) { $("simV").value = b.dataset.p; pintar(); $("simV").focus(); } };
+  const g = $("simG"), ir = (e) => { const q = g.getBoundingClientRect(), f = Math.min(1, Math.max(0, (e.clientX - q.left) / q.width)); $("simV").value = Math.round((MIN + f * (MAX - MIN)) * 100); pintar(); };
+  g.onpointerdown = (e) => { g.setPointerCapture(e.pointerId); ir(e); }; g.onpointermove = (e) => { if (g.hasPointerCapture(e.pointerId)) ir(e); };
+  pintar();
+  const comparar = () => {
+    const custo = Number($("cmpC").value), l = Number($("cmpL").value); $("cmpCt").textContent = brl(custo); $("cmpLt").textContent = `${l}%`;
+    const R = { ...LP_R, custo }, rs = MP4.map((m) => { const P = TAXAS.precoPara(m, R, { tipo: "pct", v: l / 100 }); return P == null ? null : { m, ...TAXAS.calcular(m, TAXAS.ate99(P), R) }; }).filter(Boolean).sort((a, b) => a.P - b.P);
+    $("cmp").innerHTML = rs.map((t) => `<div>${LOGO[t.m](44)}<span><b>${nomes[t.m]}</b><small>lucro de ${brl(t.lucro)}</small></span><strong>${brl(t.P)}</strong></div>`).join("");
+  };
+  $("cmpC").oninput = $("cmpL").oninput = comparar; comparar();
 }
 
-/* vídeo "Como funciona": só baixa/toca quando aparece na tela (11/11/2026) */
-(() => { const v = document.getElementById("cfVideo"); if (!v) return;
-  if (!("IntersectionObserver" in window)) { v.preload = "auto"; v.play().catch(() => {}); return; }
-  new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), { threshold: .3 }).observe(v); })();
-(() => { const v = document.getElementById("cfVideo"), b = document.getElementById("cfSom"); if (!v || !b) return;
-  b.addEventListener("click", () => { v.muted = !v.muted; if (!v.muted) { v.currentTime = 0; v.play().catch(() => {}); }
-    b.querySelector("span").textContent = v.muted ? "Ligar som" : "Desligar som"; b.setAttribute("aria-label", v.muted ? "Ligar o som" : "Desligar o som");
-    document.getElementById("cfSomX").style.display = v.muted ? "" : "none"; }); })();
 
 // ---------- Calculadora (todas as taxas como desconto sobre o preço de venda) ----------
 // ---------- Motor de taxas (26/12/2026) ----------
@@ -1354,34 +1281,25 @@ function calcular() {
   ultimoRes = res;
   const validos = Object.entries(res).filter(([, t]) => t);
   const melhor = !validos.length ? null : modo === "preco" ? validos.sort((a, b) => b[1].lucro - a[1].lucro)[0] : validos.sort((a, b) => a[1].P - b[1].P)[0];
-  const mb = $("melhor");
-  if (melhor) {
-    const [mp, t] = melhor;
-    mb.innerHTML = `<div><div class="lbl">${modo === "preco" ? "Mais lucro" : "Menor preço"}</div><div class="mpn">${LOGO[mp](28)}${NOMES[mp]}</div></div><div class="sep"></div>
-      <div><div class="lbl">Preço</div><div class="val num">${brl(t.P)}</div></div><div class="sep"></div>
-      <div><div class="lbl">Lucro por venda</div><div class="val num" style="color:${t.lucro < 0 ? "var(--bad)" : "var(--ok)"}">${brl(t.lucro)}</div></div>`;
-    mb.classList.remove("hidden");
-  } else mb.classList.add("hidden");
-  $("resultados").dataset.n = mpsAtivos().length;
+  $("melhor").textContent = melhor ? (modo === "preco" ? `${NOMES[melhor[0]]} deixa mais lucro: ${brl(melhor[1].lucro)} por venda` : `${NOMES[melhor[0]]} tem o menor preço: ${brl(melhor[1].P)}`) : "Resultado";
+  $("melhorSub").textContent = melhor ? "Clique numa linha pra ver taxa por taxa." : modo === "preco" ? "Digite o preço de venda pra ver quanto sobra." : modo === "receber" ? "Digite quanto você quer receber por venda." : "Preencha o custo pra ver o preço em cada marketplace.";
+  const abertos = [...$("resultados").querySelectorAll("details[open]")].map((d) => d.dataset.mp);
   $("resultados").innerHTML = mpsAtivos().map((mp) => {
-    const t = res[mp];
-    const head = `<div class="res-h">${LOGO[mp](36)}<div><h3>${NOMES[mp]}</h3><small>${SUBT(mp, R)}</small></div>${melhor && melhor[0] === mp ? `<span class="badge">${modo === "preco" ? "Mais lucro" : "Melhor preço"}</span>` : ""}</div>`;
-    if (!t) return `<div class="res">${head}<div class="res-b"><p class="empty">${modo === "preco" ? "Digite o preço de venda pra ver quanto sobra." : modo === "receber" ? "Digite quanto quer receber por venda." : "Preencha o custo do produto pra calcular o preço."}</p></div></div>`;
-    const arm = TAXAS.armadilha(mp, t.P, R);
-    const de = R.de > 0 ? ate99(t.P * (1 + R.de)) : null;
-    const pc = (v) => Math.max(0, v) / t.P * 100;
-    const seg = [[CORES.taxa, t.comissao + t.fixa], [CORES.frete, t.frete], [CORES.promo, t.promo], [CORES.imp, t.imposto], [CORES.custo, Math.min(t.custos, Math.max(0, t.recebe))], [CORES.lucro, t.lucro]];
-    const ln = (r, v, k = "") => v ? `<span class="k">${r}</span><span class="v neg">− ${brl(v)}</span>` : "";
-    const comRot = `Comissão ${String(Math.round(t.pct * 1000) / 10).replace(".", ",")}%`;
-    return `<div class="res ${melhor && melhor[0] === mp ? "top" : ""}">${head}<div class="res-b">
-      <div class="price"><b class="num">${brl(t.P)}</b>${de ? `<s class="num">${brl(de)}</s>` : ""}</div>
-      <div><div class="stack">${seg.map(([c, v]) => v > 0 ? `<i style="width:${pc(v)}%;background:${c}"></i>` : "").join("")}</div>
-        <div class="legend" style="margin-top:8px"><span><i style="background:${CORES.taxa}"></i>Taxas</span>${t.frete ? `<span><i style="background:${CORES.frete}"></i>Frete</span>` : ""}${t.promo ? `<span><i style="background:${CORES.promo}"></i>Promoções</span>` : ""}${t.imposto ? `<span><i style="background:${CORES.imp}"></i>Imposto</span>` : ""}${t.custos ? `<span><i style="background:${CORES.custo}"></i>Custos</span>` : ""}<span><i style="background:${CORES.lucro}"></i>Lucro</span></div></div>
-      <div class="lines">${ln(comRot, t.comissao)}${ln("Taxa por item", t.fixa)}${ln(mp === "tiktok" ? "Programa de frete" : mp === "ml" ? `Frete do vendedor (${TAXAS.pesoCobrado(R.peso, R.dims).toLocaleString("pt-BR", { maximumFractionDigits: 2 })} kg)` : "Frete (estimado)", t.frete)}${ln("Cupom, oferta, Ads e afiliados", t.promo)}${ln("Imposto", t.imposto)}
-        <span class="sub">Você recebe</span><span class="v sub">${brl(t.recebe)}</span>${ln("Produto, embalagem e operação", t.custos)}</div>
-      <div class="profit ${t.lucro < 0 ? "neg" : ""}"><span>${t.lucro < 0 ? "Prejuízo" : "Lucro"} por venda</span><span><b class="num">${brl(t.lucro)}</b><em>${(t.margem * 100).toFixed(1)}%</em></span></div>
-      ${arm ? `<p class="arm">A <b>${brl(arm.P)}</b> você recebe <b>${brl(arm.ganho)} a mais</b>: esse preço passou de uma faixa de taxa.</p>` : ""}
-    </div></div>`;
+    const t = res[mp], eMelhor = melhor && melhor[0] === mp;
+    const quem = `<span class="quem">${LOGO[mp](36)}<span><b>${NOMES[mp]}</b><small class="${eMelhor ? "mel" : ""}">${eMelhor ? (modo === "preco" ? "Mais lucro" : "Menor preço") : SUBT(mp, R)}</small></span></span>`;
+    if (!t) return `<details class="lr" data-mp="${mp}"><summary>${quem}<span class="vaz">—</span></summary></details>`;
+    const arm = TAXAS.armadilha(mp, t.P, R), de = R.de > 0 ? ate99(t.P * (1 + R.de)) : null;
+    const partes = [["taxa", t.comissao + t.fixa], ["frete", t.frete], ["promo", t.promo], ["imp", t.imposto], ["custo", Math.min(t.custos, Math.max(0, t.recebe))], ["lucro", t.lucro]];
+    const ln = (c, r, v) => v > 0.004 ? `<i style="background:var(--c-${c})"></i><span class="k">${r}</span><span class="v">− ${brl(v)}</span>` : "";
+    const kg = TAXAS.pesoCobrado(R.peso, R.dims).toLocaleString("pt-BR", { maximumFractionDigits: 2 });
+    return `<details class="lr" data-mp="${mp}" ${abertos.includes(mp) ? "open" : ""}><summary>${quem}
+      <span class="pr"><b class="num">${brl(t.P)}</b>${de ? `<s class="num">${brl(de)}</s>` : ""}</span>
+      <span class="stack" aria-hidden="true">${partes.map(([c, v]) => v > 0 ? `<i style="width:${v / t.P * 100}%;background:var(--c-${c})"></i>` : "").join("")}</span>
+      <span class="lu ${t.lucro < 0 ? "neg" : ""}"><b class="num">${brl(t.lucro)}</b><small>${t.lucro < 0 ? "prejuízo" : "lucro"} · ${(t.margem * 100).toFixed(1).replace(".", ",")}%</small></span>
+      <svg class="seta" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></summary>
+      <div class="det"><div class="lines num">${ln("taxa", `Comissão ${String(Math.round(t.pct * 1000) / 10).replace(".", ",")}%`, t.comissao)}${ln("taxa", "Taxa por item", t.fixa)}${ln("frete", mp === "tiktok" ? "Programa de frete" : mp === "ml" ? `Frete do vendedor, ${kg} kg` : "Frete estimado", t.frete)}${ln("promo", "Cupom, oferta, Ads e afiliados", t.promo)}${ln("imp", "Imposto", t.imposto)}
+        <span class="sub"></span><span class="sub">Você recebe</span><span class="v sub">${brl(t.recebe)}</span>${ln("custo", "Produto, embalagem e operação", t.custos)}</div>
+        ${arm ? `<p class="arm">A <b>${brl(arm.P)}</b> você recebe <b>${brl(arm.ganho)} a mais</b>. Esse preço passou de uma faixa de taxa.</p>` : ""}</div></details>`;
   }).join("");
 }
 document.querySelectorAll("#calcForm input, #calcForm select").forEach((el) => { el.addEventListener("input", calcular); el.addEventListener("change", calcular); });
@@ -1411,7 +1329,7 @@ function aplicarCor(c) { document.body.dataset.cor = CORES_TEMA[c] ? c : "dourad
 function aplicarPrefs() {
   const p = prefs; if (!p) return;
   aplicarCor(p.cor);
-  $("sideLojaNome").textContent = p.loja || "Configurar minha loja";
+  $("sideLojaNome").textContent = p.loja || "Configurar minha loja"; $("sideIni").textContent = (p.loja || "L")[0].toUpperCase();
   $("calcSaud").innerHTML = `<span class="dotc"></span>${p.loja ? `Calculadora da <b>${esc(p.loja)}</b>` : "Calculadora da sua loja"}`;
   $("calcModo").querySelector(`[data-m="${p.modo}"]`)?.click();
   setV("cMeta", p.meta); setV("cMetaTipo", p.metaTipo);
@@ -1504,40 +1422,108 @@ $("btnSalvarCalc").onclick = async () => {
     resultado: Object.fromEntries(validos.map(([m, t]) => [m, { P: t.P, lucro: t.lucro, recebe: t.recebe }])) };
   $("btnSalvarCalc").disabled = true;
   try { const { d } = await api("/api/minha-loja", { method: "POST", body: JSON.stringify({ acao: "salvar_calculo", calculo }) });
-    if (!d.success) throw new Error(d.error); calculos = d.calculos; toast(`“${nome}” salvo em Meus cálculos.`); }
+    if (!d.success) throw new Error(d.error); calculos = d.calculos; toast(`“${nome}” salvo em Produtos.`); }
   catch (e) { if (e.message !== "sessao") toast("Não deu pra salvar agora. Tente de novo."); }
   finally { $("btnSalvarCalc").disabled = false; }
 };
+const LIXO = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>`;
 async function carregarCalculos() {
-  if (!calculos) $("listaCalculos").innerHTML = `<div class="loading"><span class="spin"></span>Carregando…</div>`;
-  try { const { d } = await api("/api/minha-loja"); if (d.success) calculos = d.calculos || []; } catch {}
-  pintarCalculos();
+  if (!calculos) $("listaCalculos").innerHTML = $("iniCorpo").innerHTML = `<div class="panel loading"><span class="spin"></span>Carregando…</div>`;
+  let falhou = false;
+  try { const { d } = await api("/api/minha-loja"); if (d.success) calculos = d.calculos || []; else falhou = true; } catch (e) { if (e.message === "sessao") return; falhou = true; }
+  if (falhou && !calculos) { $("listaCalculos").innerHTML = $("iniCorpo").innerHTML = `<div class="panel vazio"><h3>Não deu pra carregar seus produtos</h3><p>Confira a internet e atualize a página.</p></div>`; return; }
+  pintarCalculos(); pintarInicio();
+}
+// Produto salvo refeito com as taxas de HOJE: lucro no preço salvo e o preço que atinge o objetivo dele
+function regrasSalvas(c) {
+  const p = prefs || {}, e = c.entradas || {}, g = c.regras;
+  const base = g || { extras: PROMOS.reduce((s, [k]) => s + (p[k]?.on ? Number(p[k].v) || 0 : 0), 0), shopee: p.shopee, ml: p.ml, mlRep: p.mlRep, mlComissao: null, ttFrete: p.ttFrete, shein: (p.shein === 16 ? 18 : p.shein || 20) / 100, sheinFrete: p.sheinFrete ?? 4 };
+  return { ...base, custo: e.custo || 0, emb: e.emb || 0, oper: e.oper || 0, imp: (e.imp || 0) / 100, peso: e.peso || 0.5, dims: e.dims };
+}
+function produtoHoje(c) {
+  const R = regrasSalvas(c), e = c.entradas || {}, mps = {};
+  for (const mp of mpsAtivos()) {
+    const P = c.resultado?.[mp]?.P; if (!(P > 0)) continue;
+    const t = taxas(mp, P, R);
+    const obj = e.modo === "preco" ? { tipo: "rs", v: 0 } : e.modo === "receber" ? { tipo: "receber", v: e.receber || 0 } : e.metaTipo === "rs" ? { tipo: "rs", v: e.meta || 0 } : { tipo: "pct", v: (e.meta || 0) / 100 };
+    const falta = (obj.tipo === "receber" ? obj.v - t.recebe : obj.tipo === "rs" ? obj.v - t.lucro : obj.v * P - t.lucro) > 0.01;
+    let novo = falta ? precoPara(mp, R, obj) : null; if (novo != null) novo = ate99(novo);
+    mps[mp] = { ...t, falta, novo };
+  }
+  return { c, mps };
+}
+const pct = (v) => `${(v * 100).toFixed(1).replace(".", ",")}%`;
+function tabelaProdutos(lista) {
+  const ms = mpsAtivos();
+  return `<table class="tb"><thead><tr><th>Produto</th>${ms.map((m) => `<th>${LOGO[m](20)}${NOMES[m]}</th>`).join("")}<th><span class="hidden">Apagar</span></th></tr></thead><tbody>${lista.map(({ c, mps }) => `<tr data-abrir="${esc(c.id)}" tabindex="0"><td><b>${esc(c.nome)}</b><small>custo ${brl(c.entradas?.custo)}</small></td>${ms.map((m) => { const t = mps[m];
+    return t ? `<td class="num">${brl(t.P)}<small class="${t.lucro < 0 ? "neg" : t.falta ? "aj" : ""}">${t.lucro < 0 ? "prejuízo" : "lucro"} ${brl(Math.abs(t.lucro))}</small></td>` : `<td style="color:var(--muted)">—</td>`; }).join("")}<td><button class="del" type="button" data-apagar="${esc(c.id)}" aria-label="Apagar ${esc(c.nome)}">${LIXO}</button></td></tr>`).join("")}</tbody></table>`;
 }
 function pintarCalculos() {
   const l = calculos || [];
-  if (!l.length) { $("listaCalculos").innerHTML = `<div class="panel vazio"><h3>Nenhum cálculo salvo ainda</h3><p>Na calculadora, dê um nome ao produto e clique em <b>Salvar cálculo</b>.</p><button class="btn gold" type="button" data-ir="calc">Ir pra calculadora</button></div>`; return; }
-  $("listaCalculos").innerHTML = l.map((c) => {
-    const e = c.entradas || {}, quando = c.em ? new Date(c.em).toLocaleDateString("pt-BR") : "";
-    const obj = e.modo === "receber" ? `Receber ${brl(e.receber)}` : e.modo === "preco" ? `Preço ${brl(e.preco)}` : e.metaTipo === "rs" ? `Lucro ${brl(e.meta)}` : `Lucro ${e.meta}%`;
-    return `<div class="panel cl"><div class="cl-h"><div><h3>${esc(c.nome)}</h3><small>${quando} · custo ${brl(e.custo)} · ${obj}</small></div>
-      <div class="cl-a"><button class="btn sm gold" type="button" data-abrir="${esc(c.id)}">Abrir</button><button class="btn sm ghost" type="button" data-apagar="${esc(c.id)}" aria-label="Apagar">Apagar</button></div></div>
-      <div class="cl-mps">${MP4.filter((m) => c.resultado?.[m]).map((m) => { const r = c.resultado[m];
-        return `<div class="cl-mp">${LOGO[m](26)}<div><b class="num">${brl(r.P)}</b><small class="${r.lucro < 0 ? "neg" : "pos"}">${r.lucro < 0 ? "prejuízo" : "lucro"} ${brl(r.lucro)}</small></div></div>`; }).join("")}</div></div>`;
-  }).join("");
+  $("listaCalculos").innerHTML = l.length ? `<div class="q tb-w">${tabelaProdutos(l.map(produtoHoje))}</div>` : `<div class="panel vazio"><h3>Nenhum produto salvo</h3><p>Calcule um produto e clique em Salvar produto.</p></div>`;
 }
-$("listaCalculos").onclick = async (e) => {
-  if (e.target.closest("[data-ir]")) return irAba("calc");
-  const ab = e.target.closest("[data-abrir]"), ap = e.target.closest("[data-apagar]");
-  if (ab) {
-    const c = calculos.find((x) => x.id === ab.dataset.abrir); if (!c) return; const en = c.entradas || {};
-    irAba("calc"); $("calcModo").querySelector(`[data-m="${en.modo || "lucro"}"]`)?.click();
-    setV("cProduto", en.produto || c.nome); setV("cCusto", en.custo || ""); setV("cMeta", en.meta); setV("cMetaTipo", en.metaTipo || "pct");
-    setV("cReceber", en.receber || ""); setV("cPreco", en.preco || ""); setV("cEmb", en.emb || ""); setV("cOper", en.oper || ""); setV("cImp", en.imp || ""); setV("cPeso", en.peso || 0.5); ["cC", "cL", "cA"].forEach((id, i) => setV(id, en.dims?.[i] || ""));
-    buscarTaxaMl(); toast("Recalculado com as taxas de hoje.");
+function pintarInicio() {
+  const box = $("iniCorpo"), l = (calculos || []).map(produtoHoje).filter((x) => Object.keys(x.mps).length);
+  $("iniTit").textContent = prefs?.loja || "Início";
+  if (!l.length) {
+    box.innerHTML = `<div class="q comeco"><div><h2>Quanto custa o seu produto?</h2><p>Digite o custo e veja por quanto vender em cada marketplace, já com todas as taxas.</p><form id="iniForm"><div class="inp"><em>R$</em><input id="iniCusto" type="number" inputmode="decimal" min="0" step="0.01" placeholder="30,00" aria-label="Custo do produto" required></div><button class="btn gold lg">Ver preços</button></form></div>
+      <div class="barras" id="iniEx"></div></div>`;
+    const ex = (v) => { const R = { ...regras(), custo: v }, ms = mpsAtivos().map((m) => [m, precoPara(m, R, { tipo: "pct", v: .2 })]), mx = Math.max(...ms.map((x) => x[1] || 0));
+      $("iniEx").innerHTML = ms.map(([m, P]) => `<div>${LOGO[m](24)}<span class="t"><i style="width:${P / mx * 100}%;background:var(--gold)"></i></span><span class="num"><b>${P ? brl(ate99(P)) : "—"}</b></span></div>`).join("") + `<p class="s">Com custo de ${brl(v)} e 20% de lucro.</p>`; };
+    ex(30); $("iniCusto").oninput = (e) => { const v = Number(e.target.value); if (v > 0) ex(v); };
+    $("iniForm").onsubmit = (e) => { e.preventDefault(); const v = $("iniCusto").value; novoProduto(); setV("cCusto", v); calcular(); $("cProduto").focus(); };
+    return;
   }
+  const ms = mpsAtivos(), med = ms.map((m) => { const ts = l.map((x) => x.mps[m]).filter(Boolean); return { m, n: ts.length, lucro: ts.reduce((s, t) => s + t.lucro, 0) / (ts.length || 1), margem: ts.reduce((s, t) => s + t.lucro, 0) / (ts.reduce((s, t) => s + t.P, 0) || 1) }; }).filter((x) => x.n);
+  const top = [...med].sort((a, b) => b.margem - a.margem)[0], mx = Math.max(...med.map((x) => Math.abs(x.margem)), .01);
+  const todos = l.flatMap((x) => Object.entries(x.mps).map(([m, t]) => ({ c: x.c, m, t }))), soma = (f) => todos.reduce((s, x) => s + Math.max(0, f(x.t)), 0), tot = soma((t) => t.P);
+  const partes = [["taxa", "Taxas do marketplace", soma((t) => t.comissao + t.fixa)], ["frete", "Frete", soma((t) => t.frete)], ["promo", "Promoções e Ads", soma((t) => t.promo)], ["imp", "Imposto", soma((t) => t.imposto)], ["custo", "Produto e operação", soma((t) => t.custos)], ["lucro", "Seu lucro", soma((t) => t.lucro)]].filter((x) => x[2] > 0);
+  const base = partes.reduce((s, x) => s + x[2], 0); let ac = 0; const C = 2 * Math.PI * 52;
+  const rosca = partes.map(([k, , v]) => { const f = v / base, a = `<circle cx="66" cy="66" r="52" fill="none" stroke="var(--c-${k})" stroke-width="17" stroke-dasharray="${Math.max(0, f * C - 2)} ${C}" stroke-dashoffset="${-ac * C}" transform="rotate(-90 66 66)"/>`; ac += f; return a; }).join("");
+  const aj = todos.filter((x) => x.t.falta).sort((a, b) => a.t.lucro - b.t.lucro), lucroPct = (partes.find((x) => x[0] === "lucro")?.[2] || 0) / base;
+  box.innerHTML = `<div class="grade">
+    <div class="q"><h2>Margem por marketplace</h2><p class="n">${NOMES[top.m]}</p><p class="s">sobra ${pct(top.margem)} do preço, a maior margem</p><div class="barras">${med.map((x) => `<div title="${NOMES[x.m]}: ${x.n} produto${x.n > 1 ? "s" : ""}">${LOGO[x.m](24)}<span class="t"><i class="${x.margem < 0 ? "neg" : ""}" style="width:${Math.abs(x.margem) / mx * 100}%"></i></span><span class="num"><b>${pct(x.margem)}</b> <small>${brl(x.lucro)}</small></span></div>`).join("")}</div></div>
+    <div class="q"><h2>Pra onde vai cada R$ 100 vendidos</h2><p class="n num">${brl(lucroPct * 100)}</p><p class="s">ficam de lucro, em média</p><div class="comp"><svg viewBox="0 0 132 132" role="img" aria-label="Divisão do preço de venda">${rosca}</svg><ul>${partes.map(([k, n, v]) => `<li><i style="background:var(--c-${k})"></i>${n}<b class="num">${brl(v / base * 100)}</b></li>`).join("")}</ul></div></div>
+    <div class="q"><h2>Preços pra ajustar</h2>${aj.length ? `<p class="n">${aj.length} ${aj.length > 1 ? "preços" : "preço"}</p><p class="s">não chegam mais no seu objetivo com as taxas de hoje</p><div class="ajl">${aj.slice(0, 4).map(({ c, m, t }) => `<button type="button" data-abrir="${esc(c.id)}">${LOGO[m](24)}<span><b>${esc(c.nome)}</b><small class="num">hoje ${brl(t.P)}, ${t.lucro < 0 ? "prejuízo" : "lucro"} ${brl(Math.abs(t.lucro))}</small></span><em class="num">${t.novo ? brl(t.novo) : "—"}</em></button>`).join("")}</div>` : `<p class="n">Tudo certo</p><p class="s">Todos os preços salvos chegam no seu objetivo com as taxas de ${TAXAS.CONFERIDO}.</p>`}</div>
+  </div><div class="q tb-w"><div class="tb-c"><h2>Produtos</h2>${l.length > 8 ? `<button class="btn sm ghost" type="button" id="iniTodos">Ver os ${l.length}</button>` : ""}</div>${tabelaProdutos(l.slice(0, 8))}</div>`;
+  if ($("iniTodos")) $("iniTodos").onclick = () => irAba("calculos");
+}
+function novoProduto() { irAba("calc"); aplicarPrefs(); for (const id of ["cProduto", "cCusto", "cReceber", "cPreco", "cC", "cL", "cA"]) setV(id, ""); buscarTaxaMl(); $("cCusto").focus(); }
+document.querySelectorAll("[data-novo]").forEach((b) => b.onclick = novoProduto);
+function abrirProduto(id) {
+  const c = calculos.find((x) => x.id === id); if (!c) return; const en = c.entradas || {}, g = c.regras;
+  irAba("calc"); $("calcModo").querySelector(`[data-m="${en.modo || "lucro"}"]`)?.click();
+  setV("cProduto", en.produto || c.nome); setV("cCusto", en.custo || ""); setV("cMeta", en.meta); setV("cMetaTipo", en.metaTipo || "pct");
+  setV("cReceber", en.receber || ""); setV("cPreco", en.preco || ""); setV("cEmb", en.emb || ""); setV("cOper", en.oper || ""); setV("cImp", en.imp || ""); setV("cPeso", en.peso || 0.5); ["cC", "cL", "cA"].forEach((x, i) => setV(x, en.dims?.[i] || ""));
+  if (g) { setV("rShopee", g.shopee); setV("rMl", g.ml); setV("rMlRep", g.mlRep); setV("rTt", g.ttFrete ? "1" : "0"); setV("rShein", String(Math.round(g.shein * 100))); setV("rSheinFrete", g.sheinFrete); }
+  buscarTaxaMl();
+}
+function pintarPlano() {
+  const fim = perfil.acessoAte ? new Date(perfil.acessoAte).toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }) : "", m = precos?.mensal || { valor: 19.99, creditos: 30 };
+  const txt = { equipe: ["Acesso da equipe LB", ""], vitalicio: ["Acesso vitalício", "Sua calculadora não vence."], mensal: [`Plano ativo até ${fim}`, `Renovando agora, os 30 dias entram depois dessa data.`], vencido: [`Seu plano venceu em ${fim}`, "Renove pra voltar a calcular."] }[perfil.acesso] || ["Sem plano ativo", "Assine pra liberar a calculadora."];
+  const vende = !["equipe", "vitalicio"].includes(perfil.acesso);
+  $("planoBox").innerHTML = `<div><h2>${txt[0]}</h2><p>${txt[1]}</p></div>${vende ? `<button class="btn gold" type="button" id="btnPlano">${perfil.acesso === "sem_acesso" ? "Assinar" : "Renovar"} por ${brl(m.valor)}</button>` : ""}`;
+  if (vende) $("btnPlano").onclick = () => comprar("mensal", "", $("avisoCreditos"), $("btnPlano"));
+}
+// Topo: tema, busca e atalhos
+$("btnTema").onclick = () => { const e = document.documentElement.dataset.tema === "escuro" ? "claro" : "escuro"; document.documentElement.dataset.tema = e; try { localStorage.setItem("lbp_tema", e); } catch {} };
+$("mLoja").onclick = () => irAba("loja"); $("mPlano").onclick = () => irAba("creditos");
+$("buscaTxt").oninput = $("buscaTxt").onfocus = async () => {
+  const q = $("buscaTxt").value.trim().toLowerCase(), a = $("achados"); if (!q) return a.classList.add("hidden");
+  const r = (calculos || []).filter((c) => c.nome.toLowerCase().includes(q)).slice(0, 6);
+  a.innerHTML = r.length ? r.map((c) => `<button type="button" data-id="${esc(c.id)}">${esc(c.nome)}<small>custo ${brl(c.entradas?.custo)}</small></button>`).join("") : `<p>Nenhum produto com esse nome.</p>`; a.classList.remove("hidden");
+};
+$("achados").onclick = (e) => { const b = e.target.closest("[data-id]"); if (!b) return; $("buscaTxt").value = ""; $("achados").classList.add("hidden"); abrirProduto(b.dataset.id); };
+document.addEventListener("click", (e) => { if (!e.target.closest("#busca")) $("achados").classList.add("hidden"); });
+document.addEventListener("keydown", (e) => { if (e.key === "Enter" && e.target.matches?.("tr[data-abrir]")) abrirProduto(e.target.dataset.abrir); });
+
+$("listaCalculos").onclick = $("iniCorpo").onclick = async (e) => {
+  const ap = e.target.closest("[data-apagar]"), ab = !ap && e.target.closest("[data-abrir]");
+  if (ab) return abrirProduto(ab.dataset.abrir);
   if (ap) {
+    if (ap.dataset.certeza !== "1") { ap.dataset.certeza = "1"; ap.textContent = "Apagar?"; setTimeout(() => { if (ap.isConnected) { ap.dataset.certeza = ""; ap.innerHTML = LIXO; } }, 3500); return; }
     ap.disabled = true;
-    try { const { d } = await api("/api/minha-loja", { method: "POST", body: JSON.stringify({ acao: "apagar_calculo", id: ap.dataset.apagar }) }); if (d.success) { calculos = d.calculos; pintarCalculos(); } }
+    try { const { d } = await api("/api/minha-loja", { method: "POST", body: JSON.stringify({ acao: "apagar_calculo", id: ap.dataset.apagar }) }); if (d.success) { calculos = d.calculos; pintarCalculos(); pintarInicio(); } }
     catch (er) { ap.disabled = false; }
   }
 };
